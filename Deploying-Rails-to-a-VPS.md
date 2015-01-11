@@ -55,3 +55,9 @@ bundle install
 
 Troubleshooting: finding the passenger/nginx error log: http://stackoverflow.com/a/27405591/341512
 
+### Using rails console on remote
+
+```
+cd <repo_path>/current
+bundle exec RAILS_ENV=production rails console
+```
