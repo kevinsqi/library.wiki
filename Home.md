@@ -1,1 +1,8 @@
-Welcome to the library wiki!
+## Upgrading ruby with an rvm/passenger/nginx deployment
+
+https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#rubygems_generic_install
+
+```
+gem install passenger
+rvmsudo passenger-install-nginx-module
+```
