@@ -1,4 +1,23 @@
-### Setting up config files
+# General VPS setup
+
+### Create a user, setup SSH, and disable root access
+
+https://library.linode.com/securing-your-server
+
+### Install applications
+
+```bash
+sudo apt-get update
+sudo apt-get install vim git
+```
+
+### Setup dotfiles
+
+https://github.com/iqnivek/dotfiles
+
+
+
+### Setup config files
 
 ```
 cd ~
@@ -35,3 +54,4 @@ bundle install
 ```
 
 Troubleshooting: finding the passenger/nginx error log: http://stackoverflow.com/a/27405591/341512
+
