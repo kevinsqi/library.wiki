@@ -1,4 +1,17 @@
-## Upgrading ruby with an rvm/passenger/nginx deployment
+### Setting up config files
+
+```
+cd ~
+git clone git@bitbucket.org:iqnivek/configs.git
+sudo rm /opt/nginx/conf/nginx.conf
+sudo ln -s configs/nginx.conf /opt/nginx/conf/nginx.conf
+
+# shortcuts
+ln -s /opt/nginx/conf/nginx.conf ~/nginx.conf
+ln -s /etc/postgresql/9.1/main/pg_hba.conf ~/pg_hba.conf
+```
+
+### Upgrading ruby with an rvm/passenger/nginx deployment
 
 https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#rubygems_generic_install
 
