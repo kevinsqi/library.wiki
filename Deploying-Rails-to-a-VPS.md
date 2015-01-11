@@ -23,8 +23,14 @@ rvm use <ruby version>
 gem install passenger
 rvmsudo passenger-install-nginx-module
 
+# in local:
+cd <repo_path>
+rvm --ruby-version --create use <ruby version>@<repo_name>
+
+# in remote:
 # edit nginx.conf to use new passenger_root and passenger_ruby
-# go to repo_path/current and run bundle install
+cd repo_path/current
+bundle install
 ```
 
 Troubleshooting: finding the passenger/nginx error log: http://stackoverflow.com/a/27405591/341512
