@@ -26,6 +26,7 @@ rvmsudo passenger-install-nginx-module
 # in local:
 cd <repo_path>
 rvm --ruby-version --create use <ruby version>@<repo_name>
+bundle install
 
 # in remote:
 # edit nginx.conf to use new passenger_root and passenger_ruby
