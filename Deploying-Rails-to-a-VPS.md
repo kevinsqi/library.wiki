@@ -59,5 +59,5 @@ Troubleshooting: finding the passenger/nginx error log: http://stackoverflow.com
 
 ```
 cd <repo_path>/current
-bundle exec RAILS_ENV=production rails console
+bundle exec rails console production
 ```
