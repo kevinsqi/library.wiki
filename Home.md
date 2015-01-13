@@ -2,8 +2,7 @@
 
 ## Guides
 
-| ---        |
-| [[Rails|Rails-Setup]] |
+* [[Rails|Rails-Setup]]
 
 
 Migrate docs:
