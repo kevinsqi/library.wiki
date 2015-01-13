@@ -11,3 +11,5 @@ See http://playbook.thoughtbot.com
 
 * on-the-fly staging deployments
 * dev db dump
+
+### Tools
