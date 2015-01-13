@@ -2,10 +2,14 @@
 
 ## Guides
 
-* [[Rails|Rails-Setup]]
+* [[Rails Setup|Rails-Setup]]
+* [[Deploying Rails to a VPS|Deploying-Rails-to-a-VPS]]
 
+## [[Dev Tips|Dev-Tips]]
 
-Migrate docs:
+* [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
+
+## TODO migrate
 
 * [dev resources](https://docs.google.com/document/d/1Rsj_fNOVfgjJspfmJ1ZJKHQpWkTYQYX4jWZtSqzZ_6g/edit#heading=h.t82q6w9mdyxq)
 * [dev tips](https://docs.google.com/document/d/1Fl5djNt9fjS6Isqh9yP3CMkiFZWdEsdqYivsgsAGmDk/edit)
