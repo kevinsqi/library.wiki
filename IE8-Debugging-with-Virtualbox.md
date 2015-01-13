@@ -8,3 +8,4 @@
 * Use the IE8 debugger (F12)
 * Set breakpoints and look at "Locals" tab - then do the same in Chrome debugger and compare state
 * Use interactive console to run snippets
+  * If console returns `{...}`, add a watch on the variable instead to inspect inside
