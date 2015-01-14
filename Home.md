@@ -9,6 +9,20 @@
 
 * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
 
+## Learn
+
+Pending:
+
+* https://github.com/haml/haml
+* http://coffeescript.org/
+* http://thesassway.com/advanced/modular-css-naming-conventions
+* https://smacss.com
+
+Done:
+
+* https://github.com/pry/pry
+
+
 ## TODO migrate
 
 * [dev resources](https://docs.google.com/document/d/1Rsj_fNOVfgjJspfmJ1ZJKHQpWkTYQYX4jWZtSqzZ_6g/edit#heading=h.t82q6w9mdyxq)
