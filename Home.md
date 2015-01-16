@@ -7,6 +7,7 @@
 
 ## [[Dev Tips|Dev-Tips]]
 
+* [[Rails Tips|Rails-Tips]]
 * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
 
 ## Learn
