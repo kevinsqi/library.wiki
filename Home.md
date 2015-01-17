@@ -16,6 +16,7 @@ Pending:
 
 * https://github.com/haml/haml
 * http://coffeescript.org/
+* http://www.jackcallister.com/2015/01/05/the-react-quick-start-guide.html
 * http://thesassway.com/advanced/modular-css-naming-conventions
 * https://smacss.com
 
