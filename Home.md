@@ -51,3 +51,12 @@ Style guides
 * [Github](https://github.com/styleguide)
 * [Creating living style guides presentation](http://www.stubbornella.org/content/2013/06/05/creating-living-style-guides-to-improve-performance/)
 * [Creating style guides (a list apart)](http://alistapart.com/article/creating-style-guides)
+
+Icons
+
+* FontAwesome
+* Glyphicons (more detailed)
+
+Colors
+
+* #81e9e4 green-blue
