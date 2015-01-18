@@ -27,6 +27,7 @@ Pending:
 * https://smacss.com
 * https://app.pixate.com
 * http://playbook.thoughtbot.com/
+* Try creating custom email with google apps https://www.linode.com/docs/email/using-google-apps-for-email/
 
 Done:
 
