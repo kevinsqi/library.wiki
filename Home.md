@@ -19,6 +19,8 @@ Pending:
 * http://www.jackcallister.com/2015/01/05/the-react-quick-start-guide.html
 * http://thesassway.com/advanced/modular-css-naming-conventions
 * https://smacss.com
+* https://app.pixate.com
+* http://playbook.thoughtbot.com/
 
 Done:
 
