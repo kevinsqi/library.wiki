@@ -45,11 +45,12 @@ Done:
 
 * https://github.com/pry/pry
 
-## Design Examples
+## Design
 
-[Land Book](http://land-book.com/) - really good gallery of landing pages
-[DesignModo](http://designmodo.com/startup/) - Startup landing page design framework
+#### Design examples and inspiration
 
+* [Land Book](http://land-book.com/) - really good gallery of landing pages
+* [DesignModo](http://designmodo.com/startup/) - Startup landing page design framework
 * http://www.conjure.io
 * http://www.pixate.com
 * http://cleverdeck.com
@@ -57,7 +58,7 @@ Done:
 * http://www.hackreactor.com
 * http://photos.zachholman.com/australia
 
-Style guides
+#### Style guides
 
 * [Yelp](http://engineeringblog.yelp.com/2014/02/yelps-got-style-and-the-guide-to-back-it-up.html)
 * [MailChimp](http://ux.mailchimp.com/patterns/)
@@ -65,16 +66,16 @@ Style guides
 * [Creating living style guides presentation](http://www.stubbornella.org/content/2013/06/05/creating-living-style-guides-to-improve-performance/)
 * [Creating style guides (a list apart)](http://alistapart.com/article/creating-style-guides)
 
-Icons
+#### Icons
 
 * FontAwesome
 * Glyphicons (more detailed)
 
-Colors
+#### Colors
 
 * #81e9e4 green-blue
 
-### Fonts
+#### Fonts
 
 Handwriting
 
