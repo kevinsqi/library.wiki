@@ -29,6 +29,11 @@ Pending:
 * http://playbook.thoughtbot.com/
 * Try creating custom email with google apps https://www.linode.com/docs/email/using-google-apps-for-email/
 
+Backend creation:
+
+* https://app.apiary.io/saytheword/editor
+* https://www.firebase.com
+
 Done:
 
 * https://github.com/pry/pry
