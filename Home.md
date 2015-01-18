@@ -46,8 +46,8 @@ Done:
 
 Style guides
 
-[Yelp](http://engineeringblog.yelp.com/2014/02/yelps-got-style-and-the-guide-to-back-it-up.html)
-[MailChimp](http://ux.mailchimp.com/patterns/)
-[Github](https://github.com/styleguide)
-[Creating living style guides presentation](http://www.stubbornella.org/content/2013/06/05/creating-living-style-guides-to-improve-performance/)
-[Creating style guides (a list apart)](http://alistapart.com/article/creating-style-guides)
+* [Yelp](http://engineeringblog.yelp.com/2014/02/yelps-got-style-and-the-guide-to-back-it-up.html)
+* [MailChimp](http://ux.mailchimp.com/patterns/)
+* [Github](https://github.com/styleguide)
+* [Creating living style guides presentation](http://www.stubbornella.org/content/2013/06/05/creating-living-style-guides-to-improve-performance/)
+* [Creating style guides (a list apart)](http://alistapart.com/article/creating-style-guides)
