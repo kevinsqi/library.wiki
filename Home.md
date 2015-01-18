@@ -61,3 +61,19 @@ Icons
 Colors
 
 * #81e9e4 green-blue
+
+### Fonts
+
+Handwriting
+
+* https://www.google.com/fonts/specimen/Tangerine
+* https://www.google.com/fonts/specimen/Great+Vibes
+* https://www.google.com/fonts/specimen/Kaushan+Script
+
+Serif
+
+* https://www.google.com/fonts/specimen/Merriweather
+
+Sans-serif
+
+* Maven Pro
