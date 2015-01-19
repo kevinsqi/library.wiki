@@ -9,6 +9,7 @@
 
 * [[Rails Setup|Rails-Setup]]
 * [[Deploying Rails to a VPS|Deploying-Rails-to-a-VPS]]
+* [[Ubuntu Setup|Ubuntu-Setup]]
 
 ## [[Dev Tips|Dev-Tips]]
 
