@@ -9,3 +9,31 @@
 * Set breakpoints and look at "Locals" tab - then do the same in Chrome debugger and compare state
 * Use interactive console to run snippets
   * If console returns `{...}`, add a watch on the variable instead to inspect inside
+
+## War Stories
+
+#### IE8 type checking inconsistency
+
+DOM Text nodes can't be identified with toString.
+
+On Chrome:
+
+```
+Object.prototype.toString.call(document.createTextNode('foo'))
+=> "[object Text]"
+```
+
+On IE8:
+
+```
+Object.prototype.toString.call(document.createTextNode('foo'))
+=> "[object Object]"
+```
+
+
+Instead, you can use this check, which is consistent in both browsers:
+
+```
+document.createTextNode('foo').nodeName
+=> "#text"
+```
