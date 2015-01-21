@@ -21,6 +21,7 @@
 
 * Presenters that store cache keys
 * gem to split stylesheet into 2 parts for IE8
+* progress_bar for rake tasks
 
 ## Learn
 
