@@ -17,6 +17,11 @@
 * [[Vim|Vim-Tips]]
 * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
 
+## Rails Gems / Techniques
+
+* Presenters with cache keys
+
+
 ## Learn
 
 Pending:
