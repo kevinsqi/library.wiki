@@ -19,8 +19,8 @@
 
 ## Rails Gems / Techniques
 
-* Presenters with cache keys
-
+* Presenters that store cache keys
+* gem to split stylesheet into 2 parts for IE8
 
 ## Learn
 
