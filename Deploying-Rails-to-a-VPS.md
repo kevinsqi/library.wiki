@@ -55,6 +55,13 @@ bundle install
 
 Troubleshooting: finding the passenger/nginx error log: http://stackoverflow.com/a/27405591/341512
 
+Cleaning up old rvm rubies:
+
+```
+rvm uninstall <old ruby version>
+rvm cleanup all
+```
+
 ### Using rails console on remote
 
 ```
