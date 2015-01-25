@@ -48,6 +48,7 @@ Done:
 
 * [[Rails Tips|Rails-Tips]]
 * [[Vim|Vim-Tips]]
+* [[Android Development|Android-Development]]
 * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
 
 ## Rails Gems / Techniques
