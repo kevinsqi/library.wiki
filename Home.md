@@ -10,6 +10,7 @@
 
 Pending:
 
+* http://www.vogella.com/tutorials/Android/article.html
 * https://github.com/haml/haml
 * http://coffeescript.org/
 * http://d3js.org/
