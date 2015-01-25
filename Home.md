@@ -1,28 +1,10 @@
 # Dev Library
 
-## TODO migrate
+## TODO
 
-* [dev tips](https://docs.google.com/document/d/1Fl5djNt9fjS6Isqh9yP3CMkiFZWdEsdqYivsgsAGmDk/edit)
-* [interviewing 2014 (partially)](https://docs.google.com/document/d/1eeQeC_6JBAwq5XHif9RDQsmoql9N9__3m-G7iLqr3VU/edit#heading=h.ey9evw8lbw8r)
-
-## Guides
-
-* [[Rails Setup|Rails-Setup]]
-* [[Deploying Rails to a VPS|Deploying-Rails-to-a-VPS]]
-* [[Ubuntu Setup|Ubuntu-Setup]]
-
-## [[Dev Tips|Dev-Tips]]
-
-* [[Rails Tips|Rails-Tips]]
-* [[Vim|Vim-Tips]]
-* [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
-
-## Rails Gems / Techniques
-
-* Timecop for changing time while testing
-* Presenters that store cache keys
-* gem to split stylesheet into 2 parts for IE8
-* progress_bar for rake tasks
+* migrate [dev tips](https://docs.google.com/document/d/1Fl5djNt9fjS6Isqh9yP3CMkiFZWdEsdqYivsgsAGmDk/edit)
+* migrate [interviewing 2014 (partially)](https://docs.google.com/document/d/1eeQeC_6JBAwq5XHif9RDQsmoql9N9__3m-G7iLqr3VU/edit#heading=h.ey9evw8lbw8r)
+* implement dotenv for personal projects? https://github.com/bkeepers/dotenv
 
 ## Learn
 
@@ -54,6 +36,27 @@ App prototyping:
 Done:
 
 * https://github.com/pry/pry
+
+
+## Guides
+
+* [[Rails Setup|Rails-Setup]]
+* [[Deploying Rails to a VPS|Deploying-Rails-to-a-VPS]]
+* [[Ubuntu Setup|Ubuntu-Setup]]
+
+## [[Dev Tips|Dev-Tips]]
+
+* [[Rails Tips|Rails-Tips]]
+* [[Vim|Vim-Tips]]
+* [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
+
+## Rails Gems / Techniques
+
+* Timecop for changing time while testing
+* Presenters that store cache keys
+* gem to split stylesheet into 2 parts for IE8
+* progress_bar for rake tasks
+
 
 ## Design
 
