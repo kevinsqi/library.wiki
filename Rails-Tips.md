@@ -1,3 +1,7 @@
+### Miscellaneous
+
+* `rails dbconsole` to drop into a psql console
+
 ### Getting a new project started fast
 
 * Use SQLite, no need to configure database/postgres roles (or use default postgres role initially?)
