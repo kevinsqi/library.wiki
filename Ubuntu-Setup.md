@@ -1,3 +1,14 @@
+## Packages
+
+#### Database
+
+```
+sudo apt-get install pgadmin3
+```
+
+
+## Misc 
+
 * save brightness setting in ubuntu 14.04
   http://askubuntu.com/questions/3841/desktop-doesnt-remember-brightness-settings-after-a-reboot
 * sublime text - make ctrl+tab go in order
