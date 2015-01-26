@@ -1,6 +1,12 @@
 ## Packages
 
-#### Database
+General:
+
+```
+sudo apt-get install curl git vim
+```
+
+Database:
 
 ```
 sudo apt-get install pgadmin3
