@@ -1,0 +1,1 @@
+* Bind an adjustment layer to only the layer beneath it: hold ALT and click between the 2 layers
