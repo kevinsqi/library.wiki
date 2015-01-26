@@ -11,7 +11,6 @@
 Pending:
 
 * http://www.vogella.com/tutorials/Android/article.html
-* https://github.com/haml/haml
 * http://coffeescript.org/
 * http://d3js.org/
 * http://www.jackcallister.com/2015/01/05/the-react-quick-start-guide.html
