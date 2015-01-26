@@ -10,6 +10,7 @@
 
 Pending:
 
+* http://pgexercises.com, learn pgadmin
 * http://www.vogella.com/tutorials/Android/article.html
 * http://d3js.org/
 * http://www.jackcallister.com/2015/01/05/the-react-quick-start-guide.html
