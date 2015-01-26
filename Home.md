@@ -45,10 +45,10 @@ Done:
 
 ## [[Dev Tips|Dev-Tips]]
 
-* [[Rails Tips|Rails-Tips]]
+* [[Rails|Rails-Tips]]
 * [[Vim|Vim-Tips]]
-* [[Android Development|Android-Development]]
-* [[Photoshop Tips|Photoshop-Tips]]
+* [[Android|Android-Development]]
+* [[Photoshop|Photoshop-Tips]]
 * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
 
 ## Rails Gems / Techniques
@@ -57,6 +57,7 @@ Done:
 * Presenters that store cache keys
 * gem to split stylesheet into 2 parts for IE8
 * progress_bar for rake tasks
+* [paper_trail](https://github.com/airblade/paper_trail) for versioning model data
 
 
 ## Design
