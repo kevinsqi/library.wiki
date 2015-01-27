@@ -19,6 +19,8 @@ Pending:
 * https://app.pixate.com
 * http://playbook.thoughtbot.com
 * http://redis.io/documentation
+
+* chef http://www.gotealeaf.com/blog/chef-basics-for-rails-developers
 * https://houndci.com/
 * Try creating custom email with google apps https://www.linode.com/docs/email/using-google-apps-for-email/
 
