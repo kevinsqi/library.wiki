@@ -33,11 +33,6 @@ App prototyping:
 * http://www.invisionapp.com/
 * https://www.flinto.com/
 
-Done:
-
-* https://github.com/pry/pry
-
-
 ## Guides
 
 * [[Rails Setup|Rails-Setup]]
@@ -54,6 +49,7 @@ Done:
 
 ## Rails Gems / Techniques
 
+* [binding.pry](https://github.com/pry/pry) in Rails code and tests
 * Timecop for changing time while testing
 * Presenters that store cache keys
 * gem to split stylesheet into 2 parts for IE8
