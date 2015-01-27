@@ -3,7 +3,7 @@
 General:
 
 ```
-sudo apt-get install curl git vim
+sudo apt-get install curl gcolor2 git vim
 ```
 
 Database:
