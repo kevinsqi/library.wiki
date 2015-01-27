@@ -27,7 +27,3 @@ App prototyping:
 * http://www.invisionapp.com/
 * https://www.flinto.com/
 
-## Guides
-
-* [[Rails Setup|Rails-Setup]]
-* [[Deploying Rails to a VPS|Deploying-Rails-to-a-VPS]]
