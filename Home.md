@@ -42,6 +42,7 @@ App prototyping:
 ## [[Dev Tips|Dev-Tips]]
 
 * [[Rails|Rails-Tips]]
+* [[Postgres|Postgres-Tips]]
 * [[Vim|Vim-Tips]]
 * [[Ubuntu|Ubuntu-Tips]]
 * [[Android|Android-Development]]
