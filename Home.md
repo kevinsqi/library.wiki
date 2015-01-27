@@ -10,6 +10,7 @@
 
 * [[Rails Setup|Rails-Setup]]
 * [[Deploying Rails to a VPS|Deploying-Rails-to-a-VPS]]
+* [[Jekyll Setup|Jekyll-Setup]]
 
 
 ## [[Dev Tips|Dev-Tips]]
