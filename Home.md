@@ -37,12 +37,13 @@ App prototyping:
 
 * [[Rails Setup|Rails-Setup]]
 * [[Deploying Rails to a VPS|Deploying-Rails-to-a-VPS]]
-* [[Ubuntu Setup|Ubuntu-Setup]]
+
 
 ## [[Dev Tips|Dev-Tips]]
 
 * [[Rails|Rails-Tips]]
 * [[Vim|Vim-Tips]]
+* [[Ubuntu|Ubuntu-Tips]]
 * [[Android|Android-Development]]
 * [[Photoshop|Photoshop-Tips]]
 * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
