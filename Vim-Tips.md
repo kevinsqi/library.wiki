@@ -3,6 +3,10 @@
 * inline git-blame - `:Gblame`
 
 
+#### Re-index ctrlp file list
+
+`ctrl+p`, then `F5`
+
 #### Do the same command in multiple open tabs
 ```
 :tabdo <command>
