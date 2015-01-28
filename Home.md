@@ -17,6 +17,7 @@
 
 * [[Rails|Rails-Tips]]
 * [[Postgres|Postgres-Tips]]
+* [[CSS|Css-Tips]]
 * [[Vim|Vim-Tips]]
 * [[Ubuntu|Ubuntu-Tips]]
 * [[Android|Android-Development]]
