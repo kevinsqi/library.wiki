@@ -29,11 +29,13 @@
 
 * [binding.pry](https://github.com/pry/pry) in Rails code and tests
 * Timecop for changing time while testing
-* Presenters that store cache keys
+
 * gem to split stylesheet into 2 parts for IE8
 * progress_bar for rake tasks
 * [paper_trail](https://github.com/airblade/paper_trail) for versioning model data
 
+* presenters that store cache keys
+* can use nested layouts, content_for
 
 ## [[Design Resources|Design-Resources]]
 
