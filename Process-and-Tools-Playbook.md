@@ -13,3 +13,5 @@ See http://playbook.thoughtbot.com
 * dev db dump
 
 ### Tools
+
+* join.me screenshare + conference calling for remote meetings
