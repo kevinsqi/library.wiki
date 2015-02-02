@@ -2,6 +2,7 @@
 
 ## TODO
 
+* html - table colgroup to dedupe grid width specification between thead and tbody
 * chrome dev tools - right click console.log object, "store as global variable"!!!
 * bonjour - access local development server with `your-computer-name.local:3000`
 * migrate [dev tips](https://docs.google.com/document/d/1Fl5djNt9fjS6Isqh9yP3CMkiFZWdEsdqYivsgsAGmDk/edit)
