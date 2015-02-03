@@ -1,5 +1,10 @@
 ## Learn
 
+iOS: 
+
+* https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/AutolayoutPG/Introduction/Introduction.html
+* https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Introduction/Introduction.html
+
 Pending:
 
 * http://pgexercises.com, learn pgadmin
@@ -10,6 +15,8 @@ Pending:
 * https://app.pixate.com
 * http://playbook.thoughtbot.com
 * http://redis.io/documentation
+
+Infrastructure:
 
 * chef http://www.gotealeaf.com/blog/chef-basics-for-rails-developers
 * https://houndci.com/
