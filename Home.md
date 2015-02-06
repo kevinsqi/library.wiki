@@ -2,6 +2,7 @@
 
 ## TODO
 
+* github diff ?w=1
 * git exclude *.swp locally instead of in gitignore https://help.github.com/articles/ignoring-files/#explicit-repository-excludes
 * html - table colgroup to dedupe grid width specification between thead and tbody
 * chrome dev tools - right click console.log object, "store as global variable"!!!
