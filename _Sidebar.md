@@ -20,7 +20,8 @@ Infrastructure:
 
 * chef http://www.gotealeaf.com/blog/chef-basics-for-rails-developers
 * https://houndci.com/
-* Try creating custom email with google apps https://www.linode.com/docs/email/using-google-apps-for-email/
+* Try creating custom email with google apps https://www.linode.com/docs/email/using-google-apps-for-email
+* implement dotenv for personal projects? https://github.com/bkeepers/dotenv
 
 Backend creation:
 
