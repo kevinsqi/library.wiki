@@ -1,4 +1,8 @@
-Configure database:
+### Setup pg_hba.conf
+
+[Setup pg_hba.conf as described here.](http://stackoverflow.com/questions/5817301/rake-dbcreate-fails-authentication-problem-with-postgresql-8-4)
+
+### Configure database.yml (no longer needed in Rails 4+)
 
 ```bash
 echo "config/database.yml" >> .gitignore
@@ -9,12 +13,10 @@ git commit -am "Move database.yml to database.yml.template and add database.yml 
 
 Edit config/database.yml - add `username: REPOSITORY_NAME` and `password` to defaults.
 
-## Postgres configuration
+### Create new role for app (optional)
 
 Create new user with password prompt, allow creating databases, no superuser, no role creation:
 
 ```bash
 sudo -u postgres createuser -P -d -R -S <username>
 ```
-
-[Setup pg_hba.conf as described here.](http://stackoverflow.com/questions/5817301/rake-dbcreate-fails-authentication-problem-with-postgresql-8-4)
