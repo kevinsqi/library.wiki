@@ -57,13 +57,6 @@ bundle install
 rails g rspec:install
 ```
 
-Ignore vim swp files:
-
-```bash
-echo "*.swp" >> .gitignore
-git commit -am "Ignore vim .swp files"
-```
-
 Configure database:
 
 ```bash
