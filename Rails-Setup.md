@@ -5,7 +5,7 @@ Guide: http://www.smashingmagazine.com/2011/06/21/set-up-an-ubuntu-local-develop
 Install rvm from https://rvm.io, then:
 
 ```bash
-rvm install 2.0.0
+rvm install 2.1.5
 ```
 
 Install postgres:
@@ -30,7 +30,7 @@ cd REPOSITORY_NAME
 ## Create gemset with rvm
 
 ```bash
-rvm --ruby-version --create use 2.0.0-p<patchlevel>@REPOSITORY_NAME
+rvm --ruby-version --create use 2.1.5@REPOSITORY_NAME
 git add .
 git commit -am "Add ruby-version and gemset"
 gem install bundler
@@ -41,7 +41,7 @@ Create rails project:
 
 ```bash
 cd ..
-rvm use 2.0.0-p<patchlevel>@REPOSITORY_NAME
+rvm use 2.1.5@REPOSITORY_NAME
 rails new REPOSITORY_NAME -d postgresql
 cd REPOSITORY_NAME
 
