@@ -28,6 +28,10 @@ Infrastructure:
 * Try creating custom email with google apps https://www.linode.com/docs/email/using-google-apps-for-email
 * implement dotenv for personal projects? https://github.com/bkeepers/dotenv
 
+ember.js:
+
+* example app: https://github.com/TayHobbs/movies
+
 Rails:
 
 * Test driven rails (thoughtbot upcase videos)
