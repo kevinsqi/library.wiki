@@ -49,13 +49,6 @@ git add .
 git commit -m "Initialize rails project"
 ```
 
-Set up rspec:
-
-```
-# Add gem 'rspec-rails' to Gemfile
-bundle install
-rails g rspec:install
-```
 
 [[Configure postgres|postgres-configuration]]
 
@@ -74,11 +67,23 @@ Test that you can boot rails server:
 rails s
 ```
 
-Install gems:
+## Things to do post-setup
+
+Install rspec:
+
+```
+# Add gem 'rspec-rails' to Gemfile
+bundle install
+rails g rspec:install
+```
+
+Install utility gems:
 
 ```
 gem 'dotenv-rails'
+gem 'pry'
 gem 'thin'
+bundle install
 ```
 
 ## TODO formatting
