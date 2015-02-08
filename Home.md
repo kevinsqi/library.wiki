@@ -2,6 +2,13 @@
 
 ## TODO
 
+dotenv production setup
+
+```
+set :linked_files, %w{config/database.yml .env}
+# on production, add /shared/.env
+```
+
 tips
 
 * github diff ?w=1
