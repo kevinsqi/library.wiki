@@ -74,6 +74,13 @@ Test that you can boot rails server:
 rails s
 ```
 
+Install gems:
+
+```
+gem 'dotenv-rails'
+gem 'thin'
+```
+
 ## TODO formatting
 
 ```
