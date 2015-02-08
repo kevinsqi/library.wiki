@@ -1,4 +1,6 @@
-Guide: http://www.smashingmagazine.com/2011/06/21/set-up-an-ubuntu-local-development-machine-for-ruby-on-rails/
+### Referenes
+
+* http://www.smashingmagazine.com/2011/06/21/set-up-an-ubuntu-local-development-machine-for-ruby-on-rails/
 
 ### Prerequisites
 
