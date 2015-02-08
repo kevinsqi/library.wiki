@@ -6,6 +6,12 @@
 
 * http://railscasts.com/episodes/415-upgrading-to-rails-4?view=asciicast
 
+Secret key stuff:
+
+* Install dotenv
+* Add .env to linked_files in capistrano
+* Generate secret_key_base for production: http://stackoverflow.com/a/26172408/341512
+
 ### Getting a new project started fast
 
 * Use SQLite, no need to configure database/postgres roles (or use default postgres role initially?)
