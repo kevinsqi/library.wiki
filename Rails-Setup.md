@@ -1,6 +1,6 @@
 Guide: http://www.smashingmagazine.com/2011/06/21/set-up-an-ubuntu-local-development-machine-for-ruby-on-rails/
 
-## Prerequisites
+### Prerequisites
 
 Install rvm from https://rvm.io, then:
 
@@ -20,14 +20,16 @@ Rails 4 requires a javascript runtime:
 sudo apt-get install nodejs
 ```
 
-## Initialize project
+### Clone git repo
+
+Create project in github/bitbucket, and then clone it:
 
 ```bash
 git clone git@github.com:iqnivek/REPOSITORY_NAME.git
 cd REPOSITORY_NAME
 ```
 
-## Create gemset with rvm
+### Create gemset with rvm
 
 ```bash
 rvm --ruby-version --create use 2.1.5@REPOSITORY_NAME
@@ -37,7 +39,7 @@ gem install bundler
 gem install rails  # if you want a new version of rails
 ```
 
-Create rails project with rspec and postgres:
+### Create rails project with rspec and postgres
 
 ```bash
 cd ..
@@ -49,6 +51,7 @@ git add .
 git commit -m "Initialize rails project"
 ```
 
+### Configure database
 
 [[Configure postgres|postgres-configuration]]
 
@@ -67,7 +70,7 @@ Test that you can boot rails server:
 rails s
 ```
 
-## Things to do post-setup
+### Optional post-install setup
 
 Install rspec:
 
