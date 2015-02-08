@@ -2,6 +2,10 @@
 
 * `rails dbconsole` to drop into a psql console
 
+### Upgrading from Rails 3 to Rails 4
+
+* http://railscasts.com/episodes/415-upgrading-to-rails-4?view=asciicast
+
 ### Getting a new project started fast
 
 * Use SQLite, no need to configure database/postgres roles (or use default postgres role initially?)
