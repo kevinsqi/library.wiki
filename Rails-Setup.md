@@ -37,16 +37,24 @@ gem install bundler
 gem install rails  # if you want a new version of rails
 ```
 
-Create rails project:
+Create rails project with rspec and postgres:
 
 ```bash
 cd ..
 rvm use 2.1.5@REPOSITORY_NAME
-rails new REPOSITORY_NAME -d postgresql
+rails new REPOSITORY_NAME -T -d postgresql
 cd REPOSITORY_NAME
 
 git add .
 git commit -m "Initialize rails project"
+```
+
+Set up rspec:
+
+```
+# Add gem 'rspec-rails' to Gemfile
+bundle install
+rails g rspec:install
 ```
 
 Ignore vim swp files:
