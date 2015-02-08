@@ -89,74 +89,33 @@ gem 'thin'
 bundle install
 ```
 
-## TODO formatting
+Install foundation:
 
 ```
-# add some useful gems (some are optional)
-# [DEPRECATED] patch -p0 < gemfile-additions.diff  # TODO fix path for real script
-#
-# ADD LINES TO GEMFILE
-# read http://foundation.zurb.com/docs/rails.html
-gem 'thin'
-gem 'compass'
-gem 'compass-rails'
-gem 'zurb-foundation'
-
+gem 'foundation-rails'
 bundle install
-git commit -am "Add a few useful gems"
-
-# configure foundation
 rails g foundation:install
-# merge changes to layout/application
+```
+[(see reference)](https://github.com/zurb/foundation-rails)
 
-# generate landing page
-# http://stackoverflow.com/a/11003820/341512
 
+### [[Setup capistrano deployment|Capistrano-Setup]]
+
+
+### Create a static landing page (outdated?)
+
+See http://stackoverflow.com/a/11003820/341512
+
+```
 # initial controller
 rails generate controller Pages index
 git add *
 git commit -am "Add scaffolded PagesController"
+```
 
+```
 # homepage
 git rm public/index.html
 # TODO add root :to => 'pages#index' to config/routes.rb
 git commit -am "Make pages#index homepage"
-
-# capistrano deployment
-# [OLD] capistrano 2: http://guides.beanstalkapp.com/deployments/deploy-with-capistrano.html
-# capistrano 3:
-# - http://www.capistranorb.com/documentation/getting-started/preparing-your-application/
-# - http://www.capistranorb.com/documentation/frameworks/rbenv-rvm-chruby/ 
-1. uncomment capistrano from Gemfile
-  - also add (???)
-    capistrano-rvm
-    capistrano-bundler
-    capistrano-rails
-2. cap install
-3. modify cap config
-  - Capfile
-  - config/deploy.rb
-  - config/deploy/production.rb
-4. on REMOTE machine
-  - install correct ruby
-  - prepare repo
-    - clone git repo
-    - setup database.yml
-      - http://stackoverflow.com/a/9686757/341512
-      - cap3 use linked_files? https://semaphoreapp.com/blog/2013/11/26/capistrano-3-upgrade-guide.html
-      - execute cap production deploy to create directories
-      - on LOCAL
-        - scp config/database.yml user@my_server.com:path_to_rails_app/shared/config/database.yml
-          - can use ssh aliases (linode:path_to_rails_app/...)
-        - scp config/database.yml user@my_server.com:path_to_rails_app/config/database.yml
-          - (used later for rake db:create:all)
-    - bundle install
-  - setup db
-    - create postgres user with password (see previous createuser command)
-    - create database
-      - rake db:create:all
-  - update nginx config
-    - sudo /etc/init.d/nginx reload
-
-5. cap production deploy
 ```
