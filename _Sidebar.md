@@ -9,6 +9,7 @@ react.js:
 
 * http://www.jackcallister.com/2015/01/05/the-react-quick-start-guide.html
 * https://medium.com/@ericflo/facebook-just-taught-us-all-how-to-build-websites-51f1e7e996f2
+* react native http://jlongster.com/First-Impressions-using-React-Native
 
 Pending:
 
