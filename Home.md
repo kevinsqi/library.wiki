@@ -11,6 +11,7 @@ set :linked_files, %w{config/database.yml .env}
 
 tips
 
+* chrome devtools - device mode top left icon
 * github diff ?w=1
 * git exclude *.swp locally instead of in gitignore https://help.github.com/articles/ignoring-files/#explicit-repository-excludes
 * html - table colgroup to dedupe grid width specification between thead and tbody
