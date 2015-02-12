@@ -11,6 +11,7 @@ set :linked_files, %w{config/database.yml .env}
 
 tips
 
+* rbenv: bundle install --path .bundle
 * chrome devtools - device mode top left icon
 * github diff ?w=1
 * git exclude *.swp locally instead of in gitignore https://help.github.com/articles/ignoring-files/#explicit-repository-excludes
