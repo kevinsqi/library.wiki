@@ -21,6 +21,7 @@ Pending:
 * https://app.pixate.com
 * http://playbook.thoughtbot.com
 * http://redis.io/documentation
+* https://github.com/tryghost/Ghost
 
 Infrastructure:
 
