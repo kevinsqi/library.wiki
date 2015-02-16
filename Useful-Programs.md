@@ -1,0 +1,18 @@
+### Linux
+
+
+### Windows
+
+* Screenpresso - instant save upon print screen
+* Eraser - disk wiping
+* SublimeText
+* Bvckup 2 - diff backup
+* Deluge - torrenting
+* HexChat - IRC
+* Flux - nighttime color adjustment
+* WinDirStat - showing where storage space is used
+
+Music
+
+* Reaper - DAW
+* Transcribe!
