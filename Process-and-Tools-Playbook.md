@@ -6,6 +6,7 @@ See http://playbook.thoughtbot.com
 * 11:45 standup into lunch, common lunch areas
 * AppleTV for connecting to projectors/TVs
 * full manual QA process checklist every sprint, allowing infrastructural upgrades (e.g. jquery/rails)
+* CI integration with github
 
 ### Technical
 
