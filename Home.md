@@ -53,6 +53,7 @@ migrate
 * [paper_trail](https://github.com/airblade/paper_trail) for versioning model data
 * presenters that store cache keys
 * can use nested layouts, content_for
+* pluck(:attribute)
 
 ## [[Design Resources|Design-Resources]]
 
