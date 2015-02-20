@@ -31,3 +31,14 @@ Nested arrays:
 put :update, comment_ids: {'123' => [4120, 4121]}
 => comment_ids[123]=4120&comment_ids[123]=4121
 ```
+
+### Ordering by count
+
+```
+objs = ModelName
+        .select('count(distinct user_id) as cnt')
+        .group('some_property')
+        .order('count(distinct user_id) desc')
+
+# objs will have cnt property
+```
