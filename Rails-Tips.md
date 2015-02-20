@@ -1,6 +1,7 @@
 ### Miscellaneous
 
 * `rails dbconsole` to drop into a psql console
+* add an explanatory string as last argument to `assert` statements in Test::Unit
 
 ### Upgrading from Rails 3 to Rails 4
 
