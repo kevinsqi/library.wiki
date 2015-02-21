@@ -36,6 +36,10 @@ ember.js:
 
 * example app: https://github.com/TayHobbs/movies
 
+UI libs:
+
+* bootstrap, semantic, etc
+
 Rails:
 
 * Test driven rails (thoughtbot upcase videos)
