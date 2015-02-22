@@ -2,6 +2,9 @@
 
 ## TODO
 
+good docs and presentations
+* google presentation - use new darkened background image for different "sections" of talk, [e.g. this](https://speakerdeck.com/notwaldorf/contributing-to-chromium)
+
 dotenv production setup
 
 ```
