@@ -53,8 +53,7 @@ migrate
 
 ## Rails Gems / Techniques
 
-* Copy raw SQL to rails dbconsole, add EXPLAIN ANALYZE
-  * Add `.explain` to an ActiveRecord query in console/pry?
+* Copy raw SQL to rails dbconsole, add EXPLAIN ANALYZE in front, then paste result to http://explain.depesz.com
 * [binding.pry](https://github.com/pry/pry) in Rails code and tests
 * Timecop for changing time while testing
 * gem to split stylesheet into 2 parts for IE8
