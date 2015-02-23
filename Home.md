@@ -53,6 +53,7 @@ migrate
 
 ## Rails Gems / Techniques
 
+* Add `.explain` to an ActiveRecord query in console/pry
 * [binding.pry](https://github.com/pry/pry) in Rails code and tests
 * Timecop for changing time while testing
 * gem to split stylesheet into 2 parts for IE8
