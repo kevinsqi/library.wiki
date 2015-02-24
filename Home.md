@@ -62,6 +62,7 @@ migrate
 * presenters that store cache keys
 * can use nested layouts, content_for
 * pluck(:attribute)
+* Use Rails.cache.clear in staging envs to refresh view caching
 
 ## [[Design Resources|Design-Resources]]
 
