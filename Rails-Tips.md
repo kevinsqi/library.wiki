@@ -1,5 +1,6 @@
 ### Miscellaneous
 
+* Use [object.presence](http://apidock.com/rails/Object/presence) instead of `object.present? ? object : nil`
 * `rails dbconsole` to drop into a psql console
 * add an explanatory string as last argument to `assert` statements in Test::Unit
 
