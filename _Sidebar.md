@@ -10,8 +10,8 @@ react.js:
 
 Pending:
 
-* http://railsapps.github.io/rails-send-email.html
-* http://pgexercises.com, learn pgadmin
+* **http://railsapps.github.io/rails-send-email.html**
+* **http://pgexercises.com**
 * http://www.vogella.com/tutorials/Android/article.html
 * http://d3js.org/
 * https://smacss.com
