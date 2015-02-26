@@ -6,7 +6,12 @@
 * **http://pgexercises.com**
 * http://facebook.github.io/react/docs/tutorial.html
 
-Pending:
+Android:
+
+* (Last.fm example)[https://github.com/lastfm/lastfm-android]
+
+
+Misc:
 
 * http://www.vogella.com/tutorials/Android/article.html
 * http://d3js.org/
