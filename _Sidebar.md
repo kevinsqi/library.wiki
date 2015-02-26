@@ -2,11 +2,6 @@
 
 ### Learn
 
-iOS: 
-
-* https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/AutolayoutPG/Introduction/Introduction.html
-* https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Introduction/Introduction.html
-
 react.js:
 
 * http://facebook.github.io/react/docs/tutorial.html
@@ -27,10 +22,9 @@ Pending:
 
 Infrastructure:
 
-* chef http://www.gotealeaf.com/blog/chef-basics-for-rails-developers
-* https://houndci.com/
-* Try creating custom email with google apps https://www.linode.com/docs/email/using-google-apps-for-email
-* implement dotenv for personal projects? https://github.com/bkeepers/dotenv
+* [chef basics for rails](http://www.gotealeaf.com/blog/chef-basics-for-rails-developers)
+* [Hound CI](https://houndci.com/) or [Code Climate](https://codeclimate.com/)
+* [Try @kevinqi.com custom email with google apps](https://www.linode.com/docs/email/using-google-apps-for-email)
 
 ember.js:
 
