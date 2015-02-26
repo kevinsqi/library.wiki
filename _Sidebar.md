@@ -42,7 +42,7 @@ UI libs:
 
 Rails:
 
-* SOA (service oriented architecture) - [Songkick](http://devblog.songkick.com/category/soa/), [Arkency](http://blog.arkency.com/2013/12/rails-and-soa-do-i-really-need-to-have-this-big-app/)
+* **SOA (service oriented architecture)** - [Songkick](http://devblog.songkick.com/category/soa/), [Arkency](http://blog.arkency.com/2013/12/rails-and-soa-do-i-really-need-to-have-this-big-app/)
 * Test driven rails (thoughtbot upcase videos)
 
 Backend creation:
