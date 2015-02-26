@@ -8,7 +8,8 @@
 
 Android:
 
-* (Last.fm example)[https://github.com/lastfm/lastfm-android]
+* **Look at open source examples:** [Quora list](http://www.quora.com/What-are-some-of-the-best-open-source-Android-apps), [popular alternatives](http://droid-break.info/)
+* [Last.fm example](https://github.com/lastfm/lastfm-android)
 
 
 Misc:
