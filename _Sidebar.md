@@ -2,24 +2,28 @@
 
 ### Learn
 
-react.js:
-
+* **http://railsapps.github.io/rails-send-email.html**
+* **http://pgexercises.com**
 * http://facebook.github.io/react/docs/tutorial.html
-* https://medium.com/@ericflo/facebook-just-taught-us-all-how-to-build-websites-51f1e7e996f2
-* react native http://jlongster.com/First-Impressions-using-React-Native
 
 Pending:
 
-* **http://railsapps.github.io/rails-send-email.html**
-* **http://pgexercises.com**
 * http://www.vogella.com/tutorials/Android/article.html
 * http://d3js.org/
 * https://smacss.com
-* https://app.pixate.com
-* http://playbook.thoughtbot.com
 * http://redis.io/documentation
 * https://github.com/tryghost/Ghost
 
+react.js:
+
+* https://medium.com/@ericflo/facebook-just-taught-us-all-how-to-build-websites-51f1e7e996f2
+* react native http://jlongster.com/First-Impressions-using-React-Native
+
+
+Rails:
+
+* **SOA (service oriented architecture)** - [Songkick](http://devblog.songkick.com/category/soa/), [Arkency](http://blog.arkency.com/2013/12/rails-and-soa-do-i-really-need-to-have-this-big-app/)
+* Test driven rails (thoughtbot upcase videos)
 Infrastructure:
 
 * [chef basics for rails](http://www.gotealeaf.com/blog/chef-basics-for-rails-developers)
@@ -33,11 +37,6 @@ ember.js:
 UI libs:
 
 * bootstrap, semantic, etc
-
-Rails:
-
-* **SOA (service oriented architecture)** - [Songkick](http://devblog.songkick.com/category/soa/), [Arkency](http://blog.arkency.com/2013/12/rails-and-soa-do-i-really-need-to-have-this-big-app/)
-* Test driven rails (thoughtbot upcase videos)
 
 Backend creation:
 
