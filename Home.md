@@ -53,6 +53,7 @@ migrate
 
 ## Rails Gems / Techniques
 
+* Declarative frontend, e.g. for users logged-in vs not logged in: use data attributes for alternatives and render with JS
 * Copy raw SQL to rails dbconsole, add EXPLAIN ANALYZE in front, then paste result to http://explain.depesz.com
 * [binding.pry](https://github.com/pry/pry) in Rails code and tests
 * Timecop for changing time while testing
