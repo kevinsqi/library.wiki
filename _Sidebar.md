@@ -22,8 +22,8 @@ Misc:
 
 react.js:
 
-* https://medium.com/@ericflo/facebook-just-taught-us-all-how-to-build-websites-51f1e7e996f2
-* react native http://jlongster.com/First-Impressions-using-React-Native
+* [react explained](https://medium.com/@ericflo/facebook-just-taught-us-all-how-to-build-websites-51f1e7e996f2)
+* [react native](http://jlongster.com/First-Impressions-using-React-Native)
 
 
 Rails:
