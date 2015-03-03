@@ -1,0 +1,1 @@
+http://docs.ghost.org/pl/installation/deploy/#init-script
