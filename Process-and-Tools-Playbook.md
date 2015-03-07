@@ -1,4 +1,5 @@
-See http://playbook.thoughtbot.com
+* http://playbook.thoughtbot.com
+* http://stackshare.io/stacks
 
 ### Process
 
