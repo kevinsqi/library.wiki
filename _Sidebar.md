@@ -2,9 +2,10 @@
 
 ### Learn
 
+* **http://facebook.github.io/react/docs/tutorial.html**
+* [Flexbox](https://news.ycombinator.com/item?id=9137515)
 * **http://railsapps.github.io/rails-send-email.html**
 * **http://pgexercises.com**
-* http://facebook.github.io/react/docs/tutorial.html
 * [rails observers](http://stackoverflow.com/questions/15165260/rails-observer-alternatives-for-4-0), [concerns](https://signalvnoise.com/posts/3372-put-chubby-models-on-a-diet-with-concerns)
 * [iOS storyboarding](https://developer.apple.com/library/prerelease/ios/referencelibrary/GettingStarted/RoadMapiOS/SecondTutorial.html)
 
