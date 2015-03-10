@@ -54,6 +54,7 @@ migrate
 
 ## Rails Gems / Techniques
 
+* Declare `inverse_of` for nested attributes associations
 * Declarative frontend, e.g. for users logged-in vs not logged in: use data attributes for alternatives and render with JS
 * Copy raw SQL to rails dbconsole, add EXPLAIN ANALYZE in front, then paste result to http://explain.depesz.com
 * [binding.pry](https://github.com/pry/pry) in Rails code and tests
