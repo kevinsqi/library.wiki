@@ -54,6 +54,7 @@ migrate
 
 ## Rails Gems / Techniques
 
+* Making transactional update to multiple models in a controller: wrap in a begin block and rescue on ActiveRecord::RecordInvalid, add transaction in the begin
 * Declare `inverse_of` for nested attributes associations
 * Declarative frontend, e.g. for users logged-in vs not logged in: use data attributes for alternatives and render with JS
 * Copy raw SQL to rails dbconsole, add EXPLAIN ANALYZE in front, then paste result to http://explain.depesz.com
