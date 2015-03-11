@@ -1,5 +1,6 @@
 General
 
+* Postgres HStore http://postgresguide.com/sexy/hstore.html
 * Working effectively with unit tests https://news.ycombinator.com/item?id=9177408
 * Semantic versioning http://semver.org
 
