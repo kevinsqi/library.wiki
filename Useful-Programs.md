@@ -11,6 +11,7 @@
 * HexChat - IRC
 * Flux - nighttime color adjustment
 * WinDirStat - showing where storage space is used
+* WebP codec - https://developers.google.com/speed/webp/docs/webp_codec
 
 Music
 
