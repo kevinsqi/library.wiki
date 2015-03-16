@@ -4,7 +4,6 @@
 * [Land Book](http://land-book.com/) - really good gallery of landing pages
 * [DesignModo](http://designmodo.com/startup/) - Startup landing page design framework
 * http://www.conjure.io
-* http://www.pixate.com
 * http://cleverdeck.com
 * http://xamarin.com/platform
 * http://www.hackreactor.com
