@@ -1,0 +1,1 @@
+* xcode: command+left, command+right for home/end.
