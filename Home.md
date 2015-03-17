@@ -48,6 +48,7 @@ migrate
 * [[Vim|Vim-Tips]]
 * [[Ubuntu|Ubuntu-Tips]]
 * [[Sublime Text|Sublime-Text]]
+* [[iOS Development|iOS-Development]]
 * [[Mac OSX|Mac-OSX]]
 * [[Android|Android-Development]]
 * [[Photoshop|Photoshop-Tips]]
