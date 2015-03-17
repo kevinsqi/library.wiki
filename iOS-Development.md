@@ -1,0 +1,1 @@
+* Refresh app entitlements: XCode > Preferences > Accounts > (your account) > View Details and then hit refresh under provisioning profiles 
