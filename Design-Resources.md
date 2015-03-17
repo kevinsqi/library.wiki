@@ -3,9 +3,9 @@
 
 * [Land Book](http://land-book.com/) - really good gallery of landing pages
 * [DesignModo](http://designmodo.com/startup/) - Startup landing page design framework
-* http://www.conjure.io
-* http://cleverdeck.com
-* http://xamarin.com/platform
+* http://www.conjure.io [screenshot](http://i.imgur.com/eQdhZs4.png)
+* http://cleverdeck.com [screenshot](http://i.imgur.com/bpMy9Ef.png)
+* http://xamarin.com/platform [screenshot](http://i.imgur.com/9QSYYEH.png)
 * http://www.hackreactor.com
 * http://photos.zachholman.com/australia
 
