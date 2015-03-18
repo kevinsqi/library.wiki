@@ -1,2 +1,3 @@
+* Find in workspace: shift+command+f
 * Clearing derived data: http://stackoverflow.com/questions/18933321/deleting-contents-from-xcode-derived-data-folder
 * Refresh app entitlements: XCode > Preferences > Accounts > (your account) > View Details and then hit refresh under provisioning profiles
