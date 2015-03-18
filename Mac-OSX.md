@@ -1,4 +1,4 @@
-* xcode: command+left, command+right for home/end.
+* command+left, command+right for home/end
 
 ## Terminal
 
