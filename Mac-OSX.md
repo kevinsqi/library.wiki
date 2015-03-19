@@ -18,3 +18,4 @@
 * licecap - capture animated gifs
 * remove mouse acceleration - http://smoothmouse.com
 * fix mouse wheel scrolling - usb overdrive, configure wheel up and wheel down
+  * make custom settings for XCode, increase scroll lines
