@@ -1,7 +1,8 @@
-## Keyboard shortcuts
+### Keyboard shortcuts
 
 * command+left, command+right for home/end
 * command+up, command+down for top/bottom
+
 
 ## Terminal
 
@@ -11,6 +12,7 @@
 
 ## Programs/utilities
 
+* keyboard remapping for external keyboards - https://pqrs.org/osx/karabiner/
 * licecap - capture animated gifs
 * remove mouse acceleration - http://smoothmouse.com
 * fix mouse wheel scrolling - usb overdrive, configure wheel up and wheel down
