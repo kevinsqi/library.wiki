@@ -1,4 +1,7 @@
+## Keyboard shortcuts
+
 * command+left, command+right for home/end
+* command+up, command+down for top/bottom
 
 ## Terminal
 
