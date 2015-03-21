@@ -56,7 +56,7 @@ migrate
 * [[Sublime Text|Sublime-Text]]
 * [[iOS Development|iOS-Development]]
 * [[Mac OSX|Mac-OSX]]
-* [[Windows|Useful-Programs]]
+* [[Windows]]
 * [[Android|Android-Development]]
 * [[Photoshop|Photoshop-Tips]]
 * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
