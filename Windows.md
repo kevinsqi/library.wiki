@@ -1,7 +1,4 @@
-### Linux
-
-
-### Windows
+## Programs/Utilities
 
 * Screenpresso - instant save upon print screen
 * Eraser - disk wiping
@@ -13,7 +10,7 @@
 * WinDirStat - showing where storage space is used
 * WebP codec - https://developers.google.com/speed/webp/docs/webp_codec
 
-Music
+## Music
 
 * Reaper - DAW
 * Transcribe!
