@@ -10,6 +10,7 @@
 * [[Design Resources|Design-Resources]]
 * [[Process and Tools Playbook|Process-and-Tools-Playbook]]
 * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
+* [[HTML Entities|HTML-Entities]]
 
 ## Guides
 
