@@ -19,7 +19,7 @@
 * [[Syntax Highlighting Setup (JSHint and CoffeeLint)|Syntax-Highlighting-Setup]]
 
 
-## [[Dev Tips|Dev-Tips]]
+## Dev Tips
 
 Web:
 
