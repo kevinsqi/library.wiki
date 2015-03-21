@@ -14,6 +14,13 @@ Secret key stuff:
 * Add .env to linked_files in capistrano
 * Generate secret_key_base for production: http://stackoverflow.com/a/26172408/341512
 
+dotenv production setup:
+
+```
+set :linked_files, %w{config/database.yml .env}
+# on production, add /shared/.env
+```
+
 ### Getting a new project started fast
 
 * Use SQLite, no need to configure database/postgres roles (or use default postgres role initially?)
