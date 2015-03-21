@@ -27,6 +27,7 @@ migrate
 
 ## Reference
 
+* [[Presentations and Documentation|Presentations-and-Documentation]]
 * [[Design Resources|Design-Resources]]
 * [[Process and Tools Playbook|Process-and-Tools-Playbook]]
 * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
@@ -76,4 +77,3 @@ OS:
 * can use nested layouts, content_for
 * pluck(:attribute)
 * Use Rails.cache.clear in staging envs to refresh view caching
-
