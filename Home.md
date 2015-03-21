@@ -33,6 +33,11 @@ migrate
 * migrate [interviewing 2014 (partially)](https://docs.google.com/document/d/1eeQeC_6JBAwq5XHif9RDQsmoql9N9__3m-G7iLqr3VU/edit#heading=h.ey9evw8lbw8r)
 
 
+## Reference
+
+* [[Design Resources|Design-Resources]]
+* [[Process and Tools Playbook|Process-and-Tools-Playbook]]
+
 ## Guides
 
 * [[Rails Setup|Rails-Setup]]
@@ -51,6 +56,7 @@ migrate
 * [[Sublime Text|Sublime-Text]]
 * [[iOS Development|iOS-Development]]
 * [[Mac OSX|Mac-OSX]]
+* [[Windows|Useful-Programs]]
 * [[Android|Android-Development]]
 * [[Photoshop|Photoshop-Tips]]
 * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
@@ -71,8 +77,3 @@ migrate
 * pluck(:attribute)
 * Use Rails.cache.clear in staging envs to refresh view caching
 
-## [[Design Resources|Design-Resources]]
-
-## [[Process and Tools Playbook|Process-and-Tools-Playbook]]
-
-## [[Useful Programs|Useful-Programs]]
