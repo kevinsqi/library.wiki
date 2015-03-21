@@ -37,6 +37,7 @@ migrate
 
 * [[Design Resources|Design-Resources]]
 * [[Process and Tools Playbook|Process-and-Tools-Playbook]]
+* [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
 
 ## Guides
 
@@ -48,18 +49,25 @@ migrate
 
 ## [[Dev Tips|Dev-Tips]]
 
+Web:
+
 * [[Rails|Rails-Tips]]
 * [[Postgres|Postgres-Tips]]
 * [[CSS|Css-Tips]]
+
+Tools:
+
 * [[Vim|Vim-Tips]]
-* [[Ubuntu|Ubuntu-Tips]]
 * [[Sublime Text|Sublime-Text]]
 * [[iOS Development|iOS-Development]]
-* [[Mac OSX|Mac-OSX]]
-* [[Windows]]
 * [[Android|Android-Development]]
 * [[Photoshop|Photoshop-Tips]]
-* [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
+
+OS:
+
+* [[Ubuntu|Ubuntu-Tips]]
+* [[Mac OSX|Mac-OSX]]
+* [[Windows]]
 
 ## Rails Gems / Techniques
 
