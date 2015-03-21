@@ -13,11 +13,7 @@ tips
 
 * rbenv: bundle install --path .bundle
 * chrome devtools - device mode top left icon
-* github diff ?w=1
-* git exclude *.swp locally instead of in gitignore https://help.github.com/articles/ignoring-files/#explicit-repository-excludes
-* html - table colgroup to dedupe grid width specification between thead and tbody
 * chrome dev tools - right click console.log object, "store as global variable"!!!
-* bonjour - access local development server with `your-computer-name.local:3000`
 
 migrate
 
@@ -46,7 +42,7 @@ Web:
 
 * [[Rails|Rails-Tips]]
 * [[Postgres|Postgres-Tips]]
-* [[CSS|Css-Tips]]
+* [[HTML/CSS|HTML-CSS]]
 
 Tools:
 
