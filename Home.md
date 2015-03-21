@@ -1,5 +1,3 @@
-# Dev Library
-
 ## TODO
 
 * migrate [dev tips](https://docs.google.com/document/d/1Fl5djNt9fjS6Isqh9yP3CMkiFZWdEsdqYivsgsAGmDk/edit)
