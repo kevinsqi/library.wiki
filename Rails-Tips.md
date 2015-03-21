@@ -1,4 +1,3 @@
-### Miscellaneous
 
 * Making transactional update to multiple models in a controller: wrap in a begin block and rescue on ActiveRecord::RecordInvalid, add transaction in the begin
 * Declare `inverse_of` for nested attributes associations
