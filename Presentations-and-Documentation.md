@@ -1,7 +1,28 @@
-## Tips for good docs and presentations
+## Google Presentations
 
-* google presentation - use new darkened background image for different "sections" of talk, [e.g. this](https://speakerdeck.com/notwaldorf/contributing-to-chromium)
-  * animated gifs inside presentation using licecap
-* markdown + JIRA formatting: headers, code blocks, inline code, separators
-* adding screenshots to pull requests
-* google docs tricks: ctrl+shift+8 for unordered lists, ctrl+shift+7, ctrl+\, ctrl+k
+* animated gifs inside presentation using licecap
+* use new darkened background image for different "sections" of talk, [e.g. this](https://speakerdeck.com/notwaldorf/contributing-to-chromium)
+* left to right transitions 0.2s
+* progress indicators?
+* images, less text
+* you can set global styles
+
+
+## Google Docs
+
+* Consistent nice header styles - set default, update, and apply defaults. Colorized h2/h3?
+* Gray things out, not strikethrough. Choose a consistent gray shade.
+* Ctrl+K links
+* Ctrl+\ clear formatting
+* Unordered lists `ctrl+shift+8` (and ordered `ctrl+shift+7`)
+* Add line separators
+* Highlight with yellow background color
+
+## JIRA
+
+* JIRA formatting: headers, code blocks, inline code, separators
+
+## Github
+
+* Adding screenshots to pull requests
+* ?w=1
