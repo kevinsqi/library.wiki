@@ -6,7 +6,9 @@ General
 
 iOS
 
-* Optionals https://medium.com/@rrridges/swift-optionals-a10dcfd8aab5
+* Optionals
+  * http://www.touch-code-magazine.com/swift-optionals-use-let/
+  * https://medium.com/@rrridges/swift-optionals-a10dcfd8aab5
 * Storyboards http://www.raywenderlich.com/81879/storyboards-tutorial-swift-part-1
 * HealthKit http://www.raywenderlich.com/86336/ios-8-healthkit-swift-getting-started
 * Auto layout https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/AutolayoutPG/AutoLayoutbyExample/AutoLayoutbyExample.html#//apple_ref/doc/uid/TP40010853-CH5-SW2
