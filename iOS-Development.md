@@ -1,5 +1,6 @@
 ### XCode
 
+* Ctrlp equivalent: `command + shift + o`
 * Jump to method definition by holding `command` and clicking on method
 * Preferences -> Text Editing: check line numbers, uncheck "automatically insert closing braces" (and brackets)
 * Use control+. to scroll through autocomplete suggestions (instead of arrow keys)
