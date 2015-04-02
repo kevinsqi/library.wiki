@@ -7,6 +7,8 @@ General
 
 iOS
 
+* Swift
+  * http://www.raywenderlich.com/75289/swift-tutorial-part-3-tuples-protocols-delegates-table-views
 * Auto layout
   * http://www.raywenderlich.com/83129/beginning-auto-layout-tutorial-swift-part-1
   * programmatic view constraints (okay) http://hashrocket.com/blog/posts/using-auto-layout-for-ios
