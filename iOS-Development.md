@@ -1,6 +1,9 @@
 ### XCode
 
-* Use Charles to look at network requests: close iOS simulator, go to Help > SSL Proxying > Install Charles Root Certificate in iOS Simulators, reopen iOS simulator
+* Use Charles to look at SSL network requests
+  * Close iOS simulator
+  * Go to Help > SSL Proxying > Install Charles Root Certificate in iOS Simulators
+  * Go to Proxy > SSL Proxying Settings, and add host
 * Ctrlp equivalent: `command + shift + o`
 * Jump to method definition by holding `command` and clicking on method
 * Preferences -> Text Editing: check line numbers, uncheck "automatically insert closing braces" (and brackets)
