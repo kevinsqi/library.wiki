@@ -1,13 +1,14 @@
 ### Keyboard shortcuts
 
-* command+left, command+right for home/end
-* command+up, command+down for top/bottom
+* command+left, command+right for home/end of line
+* command+up, command+down for top/bottom of page
+* `fn + up`, `fn + down` for pageup/pagedown
 
 
 ## Terminal
 
-* command+n to create new window, alt+(number) to switch between windows
-* switching tabs: command+shift+left/right
+* `command + n` to create new window, `command + (number)` to switch between windows
+* switching tabs: `command + shift + left|right`
 
 
 ## Programs/utilities
