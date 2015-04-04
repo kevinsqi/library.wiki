@@ -1,5 +1,7 @@
 ### XCode
 
+* Use tabs
+  * `command + t` to open, `command + w` to close, `command + shift + [` to switch
 * Use Charles to look at SSL network requests
   * Close iOS simulator
   * Go to Help > SSL Proxying > Install Charles Root Certificate in iOS Simulators
