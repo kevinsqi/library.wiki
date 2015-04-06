@@ -1,3 +1,7 @@
+### iOS Provisioning
+
+* http://stackoverflow.com/questions/629057/iphone-can-a-dev-other-than-team-agent-build-an-app-for-distribution
+
 ### XCode
 
 * Use tabs
