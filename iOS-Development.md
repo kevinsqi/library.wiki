@@ -4,6 +4,7 @@
 
 ### XCode
 
+* Can only do `Project -> Archive` when target is "iOS Device" (not iPhone simulator)
 * Use tabs
   * `command + t` to open, `command + w` to close, `command + shift + [` to switch
 * Use Charles to look at SSL network requests
