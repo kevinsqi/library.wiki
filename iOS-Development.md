@@ -1,6 +1,7 @@
 ### iOS Provisioning
 
 * http://stackoverflow.com/questions/629057/iphone-can-a-dev-other-than-team-agent-build-an-app-for-distribution
+* [Distributing private key with .p12 file for signing production release](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html#//apple_ref/doc/uid/TP40012582-CH31-SW15)
 
 ### XCode
 
