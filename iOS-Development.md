@@ -1,3 +1,8 @@
+### Interface builder
+
+* Create an unwind segue in storyboard by right clicking from top of the view (leftmost of the 3 items) to the "Exit" item, and define a segue. Add an identifier and then call the segue by identifier.
+
+
 ### iOS Provisioning
 
 * Testflight: for new versions to trigger email, need to toggle switch on and off: http://stackoverflow.com/a/27551181/341512
