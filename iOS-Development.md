@@ -11,6 +11,7 @@
 
 ### XCode
 
+* Enable exception breakpoint: http://www.raywenderlich.com/10209/my-app-crashed-now-what-part-1
 * Can only do `Project -> Archive` when target is "iOS Device" (not iPhone simulator)
 * Use tabs
   * `command + t` to open, `command + w` to close, `command + shift + [` to switch
