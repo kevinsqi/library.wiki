@@ -15,6 +15,7 @@ iOS
   * http://www.raywenderlich.com/83129/beginning-auto-layout-tutorial-swift-part-1
   * programmatic view constraints (okay) http://hashrocket.com/blog/posts/using-auto-layout-for-ios
   * https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/AutolayoutPG/AutoLayoutbyExample/AutoLayoutbyExample.html#//apple_ref/doc/uid/TP40010853-CH5-SW2
+  * http://mobileoop.com/auto-layout-advanced-techniques-for-ios-8-and-7-using-xcode-6-on-storyboard (okay)
 * Optionals
   * http://www.touch-code-magazine.com/swift-optionals-use-let/
   * https://medium.com/@rrridges/swift-optionals-a10dcfd8aab5
