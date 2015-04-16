@@ -21,6 +21,7 @@
   * Go to Proxy > SSL Proxying Settings, and add host
 * Ctrlp equivalent: `command + shift + o`
 * Jump to method definition by holding `command` and clicking on method
+* Get variable/function type declarations by holding `option` and clicking
 * Preferences -> Text Editing: check line numbers, uncheck "automatically insert closing braces" (and brackets)
 * Use `control + .` to scroll through autocomplete suggestions (instead of arrow keys)
 * When working with cocoapods, open .xcworkspace, not .xcproject
