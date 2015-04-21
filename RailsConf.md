@@ -1,6 +1,12 @@
+
 * `vim :%s/aaaa/bbbb/gc` interactive prompting for whether to replace
 * HTTP request status codes
 * git bisect, git rebase -i
+
+### Microservices
+
+* Never share databases
+* Microservices - schema-based over schemaless (protocol buffers over json)?
 
 ### Scaling Rails for Black Friday and Cyber Monday
 
