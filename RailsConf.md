@@ -1,5 +1,6 @@
+* `vim :%s/aaaa/bbbb/gc` interactive prompting for whether to replace
 * HTTP request status codes
-* git bisect
+* git bisect, git rebase -i
 
 ### Scaling Rails for Black Friday and Cyber Monday
 
