@@ -1,3 +1,12 @@
-## Do users love your API?
+* HTTP request status codes
+* git bisect
 
-HTTP status codes
+### Scaling Rails for Black Friday and Cyber Monday
+
+* Page caching, 60% cache hit rate
+* IdentityCache for query caching - a huge percentage of cache hits
+* statsd + statsd-instrument for perf dashboard
+* Simulating high load with genghis khan
+* shopify/toxiproxy to simulate slow/down 3rd party services (can write tests with toxiproxy)
+
+
