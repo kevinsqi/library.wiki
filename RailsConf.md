@@ -4,6 +4,10 @@
 * git bisect, git rebase -i
 
 
+### Visual CSS diff
+
+* imagemagick: `compare -metric PAE -subimage-search -dissimilarity-threshold 1`
+
 ### SVG
 
 * https://github.com/mbostock/d3/wiki/Tutorials
