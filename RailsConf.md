@@ -3,6 +3,11 @@
 * HTTP request status codes
 * git bisect, git rebase -i
 
+### SVG
+
+* http://www.cheat-sheets.org/own/svg/index.xhtml
+
+
 ### Microservices
 
 * Never share databases
@@ -15,5 +20,3 @@
 * statsd + statsd-instrument for perf dashboard
 * Simulating high load with genghis khan
 * shopify/toxiproxy to simulate slow/down 3rd party services (can write tests with toxiproxy)
-
-
