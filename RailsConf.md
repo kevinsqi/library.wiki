@@ -1,3 +1,4 @@
+* react-assets
 * rails-assets
 * Can split out different sets of tests in CI + Github
 * `vim :%s/aaaa/bbbb/gc` interactive prompting for whether to replace
