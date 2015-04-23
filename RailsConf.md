@@ -4,6 +4,13 @@
 * git bisect, git rebase -i
 
 
+### ES6
+
+* https://github.com/lukehoban/es6features
+* `let`, e.g. `for (let i = 0, ...)`
+* class declarations, `get`
+* arrow lambdas with `this` binding
+
 ### Visual CSS diff
 
 * imagemagick: `compare -metric PAE -subimage-search -dissimilarity-threshold 1`
