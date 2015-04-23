@@ -1,3 +1,4 @@
+* isomorphic javascript (js prerendered serverside)
 * react-assets
 * rails-assets
 * Can split out different sets of tests in CI + Github
