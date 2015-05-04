@@ -17,6 +17,7 @@ sudo apt-get install pgadmin3
 
 * bonjour - access local development server with `your-computer-name.local:3000`
   or just port forward with ssh: `ssh -L 3000:localhost:3000 <user>@<ip_addr>`
+  * with rails 4.2, you now would need to do `rails server -b 0.0.0.0` to be able to hit <hostname>.local:3000
 * open file explorer: `nautilus <directory>`
 * save brightness setting in ubuntu 14.04
   http://askubuntu.com/questions/3841/desktop-doesnt-remember-brightness-settings-after-a-reboot
