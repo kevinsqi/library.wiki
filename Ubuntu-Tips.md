@@ -16,6 +16,7 @@ sudo apt-get install pgadmin3
 ## Misc 
 
 * bonjour - access local development server with `your-computer-name.local:3000`
+  or just port forward with ssh: `ssh -L 3000:localhost:3000 <user>@<ip_addr>`
 * open file explorer: `nautilus <directory>`
 * save brightness setting in ubuntu 14.04
   http://askubuntu.com/questions/3841/desktop-doesnt-remember-brightness-settings-after-a-reboot
