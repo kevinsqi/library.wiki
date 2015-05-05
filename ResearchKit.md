@@ -20,7 +20,9 @@ Sage Bionetworks data backend
 * https://github.com/Sage-Bionetworks/Bridge-iOS-SDK
 
 How data is stored
+
 * APCBaseTaskViewController.m ORKOrderedTaskDelegate taskViewController didFinishWithReason
 * APCBaseTaskViewController.m processTaskResult
+  * Stores result (ORKTaskViewController result ORKTaskResult) as an archived file with APCDataArchiver
 * APCBaseTaskViewController.m storeInCoreDataWithFileName
 * APCDataMonitor+Bridge.m batchUploadDataToBridgeOnCompletion
