@@ -26,3 +26,10 @@ How data is stored (AsthmaHealth)
   * Stores result (ORKTaskViewController result:ORKTaskResult (_managedResults?)) as an archived file with APCDataArchiver
 * APCBaseTaskViewController.m storeInCoreDataWithFileName
 * APCDataMonitor+Bridge.m batchUploadDataToBridgeOnCompletion
+
+ShareTheJourney - loading tasks
+
+* APCAppDelegate.m loadStaticTasksAndSchedulesIfNecessary
+* APCDataSubstrate+CoreData.m loadStaticTasksAndSchedules
+  * APCTask+AddOn.m createTasksFromJSON
+  * APCSchedule createSchedulesFromJSON
