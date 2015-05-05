@@ -8,6 +8,7 @@ General
 
 iOS
 
+* Human interface guidelines https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html#//apple_ref/doc/uid/TP40006556-CH66-SW1
 * Swift
   * http://www.raywenderlich.com/74904/swift-tutorial-part-2-simple-ios-app
     * Tie fighter add missing constraints, tap gesture recognizer to dismiss keyboard, drag components into document outline 
