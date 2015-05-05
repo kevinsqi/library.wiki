@@ -34,7 +34,7 @@ Tools:
 
 * [[Vim|Vim-Tips]]
 * [[Sublime Text|Sublime-Text]]
-* [[iOS Development|iOS-Development]]
+* [[iOS Development|iOS-Development]] [[ResearchKit]]
 * [[Android|Android-Development]]
 * [[Photoshop|Photoshop-Tips]]
 
