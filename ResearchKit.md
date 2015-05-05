@@ -12,6 +12,7 @@ Getting started
 AppCore
 
 * https://github.com/ResearchKit/AppCore
+* Adding tasks: /App/Resources/JSONs/APHTasksAndSchedules.json
 
 Sage Bionetworks data backend
 
