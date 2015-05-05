@@ -1,3 +1,9 @@
+Docs
+
+* http://researchkit.github.io/docs/index.html
+* http://researchkit.github.io/docs/docs/Survey/CreatingSurveys.html
+* http://researchkit.github.io/docs/docs/ActiveTasks/ActiveTasks.html
+
 Getting started
 
 * Integrate ResearchKit into a basic app following README.md (use podfile to install, add bridging header)
