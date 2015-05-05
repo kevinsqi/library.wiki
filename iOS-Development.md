@@ -35,3 +35,7 @@
 * To add an image, right click on assets folder and select "Add Files to ..."
 * Creating @2x, @3x sizes from SVGs: http://superuser.com/a/528521/147218
   `/Applications/Inkscape.app/Contents/Resources/bin/inkscape --export-png output.png -w 1024 -h 768 input.svg`
+
+### iOS Simulator
+
+* To time travel, you can change the OSX system clock and re-run the app
