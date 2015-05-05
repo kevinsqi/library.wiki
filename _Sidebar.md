@@ -24,31 +24,25 @@ Misc:
 * http://d3js.org/
 * https://smacss.com
 * http://redis.io/documentation
-* https://github.com/tryghost/Ghost
 
 react.js:
 
 * [react explained](https://medium.com/@ericflo/facebook-just-taught-us-all-how-to-build-websites-51f1e7e996f2)
 * [react native](http://jlongster.com/First-Impressions-using-React-Native)
 
-
-Rails:
-
-* **SOA (service oriented architecture)** - [Songkick](http://devblog.songkick.com/category/soa/), [Arkency](http://blog.arkency.com/2013/12/rails-and-soa-do-i-really-need-to-have-this-big-app/)
-* Test driven rails (thoughtbot upcase videos)
-Infrastructure:
-
-* [chef basics for rails](http://www.gotealeaf.com/blog/chef-basics-for-rails-developers)
-* [Hound CI](https://houndci.com/) or [Code Climate](https://codeclimate.com/)
-* [Try @kevinqi.com custom email with google apps](https://www.linode.com/docs/email/using-google-apps-for-email)
-
 ember.js:
 
 * example app: https://github.com/TayHobbs/movies
 
-UI libs:
+Rails:
 
-* bootstrap, semantic, etc
+* **SOA (service oriented architecture)** - [Songkick](http://devblog.songkick.com/category/soa/), [Arkency](http://blog.arkency.com/2013/12/rails-and-soa-do-i-really-need-to-have-this-big-app/)
+
+Infrastructure:
+
+* [chef basics for rails](http://www.gotealeaf.com/blog/chef-basics-for-rails-developers)
+* [Code Climate](https://codeclimate.com/)
+* [Try @kevinqi.com custom email with google apps](https://www.linode.com/docs/email/using-google-apps-for-email)
 
 Backend creation:
 
@@ -60,4 +54,3 @@ App prototyping:
 * https://popapp.in/
 * http://www.invisionapp.com/
 * https://www.flinto.com/
-
