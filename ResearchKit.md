@@ -1,3 +1,14 @@
+### What we know
+
+* 
+
+### Questions
+
+* If sage bionetworks is replaced, would you still be able to use much of ResearchKit (modules, consent, etc)?
+
+---
+
+
 Docs
 
 * http://researchkit.github.io/docs/index.html
