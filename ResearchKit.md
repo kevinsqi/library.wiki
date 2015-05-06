@@ -33,3 +33,13 @@ ShareTheJourney - loading tasks
 * APCDataSubstrate+CoreData.m loadStaticTasksAndSchedules
   * APCTask+AddOn.m createTasksFromJSON
   * APCSchedule createSchedulesFromJSON
+
+Creating a pre-built task
+
+TaskListViewController.swift didSelectRowAtIndexPath
+
+```
+let taskViewController = ORKTaskViewController(task: ORKOrderedTask.twoFingerTappingIntervalTaskWithIdentifier(...), taskRunUUID: nil)
+...
+presentViewController(taskViewController, animated: true, completion: nil)
+```
