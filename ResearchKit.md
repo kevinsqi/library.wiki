@@ -5,6 +5,8 @@
 ### Questions
 
 * If sage bionetworks is replaced, would you still be able to use much of ResearchKit (modules, consent, etc)?
+* Exactly how much does it take to replace sage? Seems very coupled to ORK/AppCore right now, but should verify.
+
 
 ---
 
