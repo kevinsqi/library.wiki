@@ -8,6 +8,8 @@ General
 
 iOS
 
+* Objective C
+  * http://cocoadevcentral.com/d/learn_objectivec/
 * Human interface guidelines https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html#//apple_ref/doc/uid/TP40006556-CH66-SW1
 * Swift
   * http://www.raywenderlich.com/74904/swift-tutorial-part-2-simple-ios-app
