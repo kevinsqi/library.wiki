@@ -1,6 +1,9 @@
 ### What we know
 
+* ResearchKit wrapped around larger AppCore
 * Potential alternative backend to sage: https://github.com/mdsol/MORK
+  * http://lists.apple.com/archives/researchkit-dev/2015/May/msg00008.html
+* Mailing list archive http://lists.apple.com/archives/researchkit-dev/
 
 ### Questions
 
