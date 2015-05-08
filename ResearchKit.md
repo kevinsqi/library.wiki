@@ -12,6 +12,12 @@
 * If sage bionetworks is replaced, would you still be able to use much of ResearchKit (modules, consent, etc)?
 * Exactly how much does it take to replace sage? Seems very coupled to ORK/AppCore right now, but should verify.
 
+Implementation
+
+* How to use \_internal.h ResearchKit classes? (see how AppCore / Parkinson's medicine task do it)
+* How to send results with networking?
+
+
 
 ---
 
