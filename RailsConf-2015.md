@@ -1,3 +1,5 @@
+https://docs.google.com/presentation/d/1YkmfQrhoZfx0YAae84VFTNefkWTAtx0Zyveuri_Qmhk/edit#slide=id.p
+
 * isomorphic javascript (js prerendered serverside)
 * react-assets
 * rails-assets
