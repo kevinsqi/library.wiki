@@ -3,6 +3,7 @@
 * `command + left`, `command + right` for home/end of line
 * `command + up`, `command + down` for top/bottom of page
 * `fn + up`, `fn + down` for pageup/pagedown
+* `alt + left`, `alt + right` to move cursor word by word
 
 
 ## Terminal
