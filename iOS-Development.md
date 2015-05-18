@@ -1,3 +1,10 @@
+### Creating Vendor subfolder to store frameworks
+
+* `mkdir Vendor`
+* Move framework folders to Vendor
+* In Xcode's right sidebar, change Location of framework
+* In Build Settings, for each relevant target, under Framework Search Paths, add `$(PROJECT_DIR)/Vendor`
+
 ### Interface builder
 
 * Create an unwind segue in storyboard by right clicking from top of the view (leftmost of the 3 items) to the "Exit" item, and define a segue. Add an identifier and then call the segue by identifier.
