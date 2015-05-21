@@ -1,3 +1,7 @@
+### Performance profiling
+
+* `Product > Profile`. Run Time Profiler. Check `Hide System Libraries` in right sidebar.
+
 ### Creating Vendor subfolder to store frameworks
 
 * `mkdir Vendor`
