@@ -1,3 +1,8 @@
+### TODO
+
+* Async dispatch http://www.raywenderlich.com/79149/grand-central-dispatch-tutorial-swift-part-1
+* Swift language guide https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/ControlFlow.html#//apple_ref/doc/uid/TP40014097-CH9-ID120
+
 ### Sources
 
 * http://www.raywenderlich.com/tutorials
