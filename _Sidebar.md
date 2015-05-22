@@ -1,4 +1,4 @@
-### [[Completed|Completed-Articles]]
+### [[Completed Articles|Completed-Articles]]
 
 ### Learn
 
