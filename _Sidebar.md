@@ -2,7 +2,7 @@
 
 ### Learn
 
-* **[[iOS Learning Queue]]**
+* **[[iOS Learning]]**
 
 * **[React](http://facebook.github.io/react/docs/tutorial.html)**
 * [React native](http://facebook.github.io/react-native/docs/getting-started.html)
