@@ -5,6 +5,7 @@
   * http://www.raywenderlich.com/85578/first-core-data-app-using-swift
 * Objective-C tutorial http://www.raywenderlich.com/21320/objectively-speaking-a-crash-course-in-objective-c-ios6
 * UICollectionView tutorial http://www.raywenderlich.com/78550/beginning-ios-collection-views-swift-part-1
+* KIF tutorial http://www.raywenderlich.com/61419/ios-ui-testing-with-kif
 * Async dispatch http://www.raywenderlich.com/79149/grand-central-dispatch-tutorial-swift-part-1
 * Swift language guide https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/ControlFlow.html#//apple_ref/doc/uid/TP40014097-CH9-ID120
 * Diagnosing app crashes http://www.raywenderlich.com/10209/my-app-crashed-now-what-part-1
