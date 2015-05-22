@@ -4,6 +4,7 @@
   * http://www.raywenderlich.com/15916/how-to-synchronize-core-data-with-a-web-service-part-1
   * http://www.raywenderlich.com/85578/first-core-data-app-using-swift
 * Objective-C tutorial http://www.raywenderlich.com/21320/objectively-speaking-a-crash-course-in-objective-c-ios6
+* Search tableview tutorial http://www.raywenderlich.com/16873/how-to-add-search-into-a-table-view
 * UICollectionView tutorial http://www.raywenderlich.com/78550/beginning-ios-collection-views-swift-part-1
 * KIF tutorial http://www.raywenderlich.com/61419/ios-ui-testing-with-kif
 * Async dispatch http://www.raywenderlich.com/79149/grand-central-dispatch-tutorial-swift-part-1
