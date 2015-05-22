@@ -1,7 +1,10 @@
 ### TODO
 
+* Core data tutorial http://www.raywenderlich.com/15916/how-to-synchronize-core-data-with-a-web-service-part-1
+* UICollectionView tutorial http://www.raywenderlich.com/78550/beginning-ios-collection-views-swift-part-1
 * Async dispatch http://www.raywenderlich.com/79149/grand-central-dispatch-tutorial-swift-part-1
 * Swift language guide https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/ControlFlow.html#//apple_ref/doc/uid/TP40014097-CH9-ID120
+* Diagnosing app crashes http://www.raywenderlich.com/10209/my-app-crashed-now-what-part-1
 
 ### Sources
 
