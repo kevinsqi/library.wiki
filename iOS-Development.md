@@ -1,3 +1,7 @@
+### Swift
+
+* Protocol conformance https://github.com/raywenderlich/swift-style-guide#protocol-conformance
+
 ### Performance profiling
 
 * `Product > Profile`. Run Time Profiler. Check `Hide System Libraries` in right sidebar.
