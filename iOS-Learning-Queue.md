@@ -3,6 +3,7 @@
 * Core data tutorials
   * http://www.raywenderlich.com/15916/how-to-synchronize-core-data-with-a-web-service-part-1
   * http://www.raywenderlich.com/85578/first-core-data-app-using-swift
+* Objective-C tutorial http://www.raywenderlich.com/21320/objectively-speaking-a-crash-course-in-objective-c-ios6
 * UICollectionView tutorial http://www.raywenderlich.com/78550/beginning-ios-collection-views-swift-part-1
 * Async dispatch http://www.raywenderlich.com/79149/grand-central-dispatch-tutorial-swift-part-1
 * Swift language guide https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/ControlFlow.html#//apple_ref/doc/uid/TP40014097-CH9-ID120
