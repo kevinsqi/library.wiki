@@ -53,6 +53,7 @@ Deployment:
   * http://www.raywenderlich.com/74904/swift-tutorial-part-2-simple-ios-app
     * Tie fighter add missing constraints, tap gesture recognizer to dismiss keyboard, drag components into document outline 
   * http://www.raywenderlich.com/75289/swift-tutorial-part-3-tuples-protocols-delegates-table-views
+  * https://github.com/raywenderlich/swift-style-guide
 * Auto layout
   * http://www.raywenderlich.com/83129/beginning-auto-layout-tutorial-swift-part-1
   * programmatic view constraints (okay) http://hashrocket.com/blog/posts/using-auto-layout-for-ios
