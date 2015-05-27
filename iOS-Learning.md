@@ -46,6 +46,7 @@ Deployment:
 
 ## Done
 
+* Inspecting mobile safari with safari dev tools http://webdesign.tutsplus.com/articles/quick-tip-using-web-inspector-to-debug-mobile-safari--webdesign-8787
 * Objective C
   * http://cocoadevcentral.com/d/learn_objectivec/
 * Human interface guidelines https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html#//apple_ref/doc/uid/TP40006556-CH66-SW1
