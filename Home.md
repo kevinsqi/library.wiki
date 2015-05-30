@@ -10,16 +10,10 @@
 * [[Presentations and Documentation|Presentations-and-Documentation]]
 * [[Design Resources|Design-Resources]]
 * [[Process and Tools Playbook|Process-and-Tools-Playbook]]
-* [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
-* [[HTML Entities|HTML-Entities]]
 
 ## Guides
 
-* [[Rails Setup|Rails-Setup]]
-* [[Deploying Rails to a VPS|Deploying-Rails-to-a-VPS]]
 * [[Jekyll Setup|Jekyll-Setup]]
-* [[Syntax Highlighting Setup (JSHint and CoffeeLint)|Syntax-Highlighting-Setup]]
-
 
 ## Dev Tips
 
@@ -31,8 +25,14 @@ Mobile:
 Web:
 
 * [[Rails|Rails-Tips]]
+  * [[Rails Setup]]
+  * [[Deploying Rails to a VPS]]
 * [[Postgres|Postgres-Tips]]
+* Javascript
+  * [[Syntax Highlighting Setup (JSHint and CoffeeLint)|Syntax-Highlighting-Setup]]
 * [[HTML/CSS|HTML-CSS]]
+  * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
+  * [[HTML Entities|HTML-Entities]]
 * [[Chrome]]
 
 Tools:
