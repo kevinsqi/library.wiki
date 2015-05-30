@@ -6,7 +6,6 @@
 
 ## Reference
 
-* [[RailsConf 2015]]
 * [[Presentations and Documentation|Presentations-and-Documentation]]
 * [[Design Resources|Design-Resources]]
 * [[Process and Tools Playbook|Process-and-Tools-Playbook]]
@@ -27,6 +26,7 @@ Web:
 * [[Rails|Rails-Tips]]
   * [[Rails Setup]]
   * [[Deploying Rails to a VPS]]
+  * [[RailsConf 2015]]
 * [[Postgres|Postgres-Tips]]
 * Javascript
   * [[Syntax Highlighting Setup (JSHint and CoffeeLint)|Syntax-Highlighting-Setup]]
@@ -38,11 +38,11 @@ Web:
 Tools:
 
 * [[Vim|Vim-Tips]]
-* [[Sublime Text|Sublime-Text]]
+* [[Sublime Text]]
 * [[Photoshop|Photoshop-Tips]]
 
 OS:
 
 * [[Ubuntu|Ubuntu-Tips]]
-* [[Mac OSX|Mac-OSX]]
+* [[Mac OSX]]
 * [[Windows]]
