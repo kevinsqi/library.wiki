@@ -23,6 +23,11 @@
 
 ## Dev Tips
 
+Mobile:
+
+* [[iOS Development|iOS-Development]], [[ResearchKit]]
+* [[Android|Android-Development]]
+
 Web:
 
 * [[Rails|Rails-Tips]]
@@ -34,8 +39,6 @@ Tools:
 
 * [[Vim|Vim-Tips]]
 * [[Sublime Text|Sublime-Text]]
-* [[iOS Development|iOS-Development]] [[ResearchKit]]
-* [[Android|Android-Development]]
 * [[Photoshop|Photoshop-Tips]]
 
 OS:
