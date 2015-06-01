@@ -1,3 +1,24 @@
+### XCode
+
+* Add a class to test group in "Target Membership" (right sidebar in Xcode) to have AppDelegate.swift have access to it
+* Enable exception breakpoint: http://www.raywenderlich.com/10209/my-app-crashed-now-what-part-1
+* Can only do `Project -> Archive` when target is "iOS Device" (not iPhone simulator)
+* Use tabs
+  * `command + t` to open, `command + w` to close, `command + shift + [` to switch
+* Use Charles to look at SSL network requests
+  * Close iOS simulator
+  * Go to Help > SSL Proxying > Install Charles Root Certificate in iOS Simulators
+  * Go to Proxy > SSL Proxying Settings, and add host
+* Ctrlp equivalent: `command + shift + o`
+* Jump to method definition by holding `command` and clicking on method
+* Get variable/function type declarations by holding `option` and clicking
+* Preferences -> Text Editing: check line numbers, uncheck "automatically insert closing braces" (and brackets)
+* Use `control + .` to scroll through autocomplete suggestions (instead of arrow keys)
+* When working with cocoapods, open .xcworkspace, not .xcproject
+* Find in workspace: `command + shift + f`
+* Clearing derived data: http://stackoverflow.com/questions/18933321/deleting-contents-from-xcode-derived-data-folder
+* Refresh app entitlements: XCode > Preferences > Accounts > (your account) > View Details and then hit refresh under provisioning profiles
+
 ### Push notifications
 
 * Testing with https://github.com/noodlewerk/NWPusher
@@ -21,33 +42,11 @@
 
 * Create an unwind segue in storyboard by right clicking from top of the view (leftmost of the 3 items) to the "Exit" item, and define a segue. Add an identifier and then call the segue by identifier.
 
-
 ### iOS Provisioning
 
 * Testflight: for new versions to trigger email, need to toggle switch on and off: http://stackoverflow.com/a/27551181/341512
 * http://stackoverflow.com/questions/629057/iphone-can-a-dev-other-than-team-agent-build-an-app-for-distribution
 * [Distributing private key with .p12 file for signing production release](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html#//apple_ref/doc/uid/TP40012582-CH31-SW15)
-
-### XCode
-
-* Add a class to test group in "Target Membership" (right sidebar in Xcode) to have AppDelegate.swift have access to it
-* Enable exception breakpoint: http://www.raywenderlich.com/10209/my-app-crashed-now-what-part-1
-* Can only do `Project -> Archive` when target is "iOS Device" (not iPhone simulator)
-* Use tabs
-  * `command + t` to open, `command + w` to close, `command + shift + [` to switch
-* Use Charles to look at SSL network requests
-  * Close iOS simulator
-  * Go to Help > SSL Proxying > Install Charles Root Certificate in iOS Simulators
-  * Go to Proxy > SSL Proxying Settings, and add host
-* Ctrlp equivalent: `command + shift + o`
-* Jump to method definition by holding `command` and clicking on method
-* Get variable/function type declarations by holding `option` and clicking
-* Preferences -> Text Editing: check line numbers, uncheck "automatically insert closing braces" (and brackets)
-* Use `control + .` to scroll through autocomplete suggestions (instead of arrow keys)
-* When working with cocoapods, open .xcworkspace, not .xcproject
-* Find in workspace: `command + shift + f`
-* Clearing derived data: http://stackoverflow.com/questions/18933321/deleting-contents-from-xcode-derived-data-folder
-* Refresh app entitlements: XCode > Preferences > Accounts > (your account) > View Details and then hit refresh under provisioning profiles
 
 ### Images and Assets
 
