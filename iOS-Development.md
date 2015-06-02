@@ -19,9 +19,10 @@
 * Clearing derived data: http://stackoverflow.com/questions/18933321/deleting-contents-from-xcode-derived-data-folder
 * Refresh app entitlements: XCode > Preferences > Accounts > (your account) > View Details and then hit refresh under provisioning profiles
 
-### Push notifications
+### Testing push notifications with APNS and rails
 
-* Testing with https://github.com/noodlewerk/NWPusher
+* [Go through this to generate a .pem file on the server](http://stackoverflow.com/questions/21250510/generate-pem-file-used-to-setup-apple-push-notification/21253261#21253261)
+* Use the APNS gem to deliver the notification
 
 ### Swift
 
