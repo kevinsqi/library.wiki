@@ -16,6 +16,12 @@
 * `rails dbconsole` to drop into a psql console
 * add an explanatory string as last argument to `assert` statements in Test::Unit
 
+### Resque
+
+* `Resque.info`, `Resque.queues`, `Resque.peek('queue_name', start, count)
+* Running jobs with `rake resque:work QUEUE='*'`
+* Clearing queues http://stackoverflow.com/questions/5880962/how-to-destroy-jobs-enqueued-by-resque-workers
+
 ### Upgrading from Rails 3 to Rails 4
 
 * http://railscasts.com/episodes/415-upgrading-to-rails-4?view=asciicast
