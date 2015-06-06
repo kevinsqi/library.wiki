@@ -1,7 +1,7 @@
 ### TODO
 
 * Build an app
-  * Alamofire or SugarRecord or RestKit
+  * (Alamofire or SugarRecord or RestKit) + Parse
 
 * Core data tutorials
   * http://www.raywenderlich.com/15916/how-to-synchronize-core-data-with-a-web-service-part-1
