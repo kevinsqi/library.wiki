@@ -1,5 +1,8 @@
 ### TODO
 
+* Build an app
+  * Alamofire or SugarRecord or RestKit
+
 * Core data tutorials
   * http://www.raywenderlich.com/15916/how-to-synchronize-core-data-with-a-web-service-part-1
 * Objective-C tutorial http://www.raywenderlich.com/21320/objectively-speaking-a-crash-course-in-objective-c-ios6
