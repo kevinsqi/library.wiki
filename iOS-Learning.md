@@ -2,6 +2,7 @@
 
 * Build an app
   * (Alamofire or SugarRecord or RestKit) + Parse
+  * Parse https://parse.com/docs/rest/guide/#objects-object-format
   * http://www.raywenderlich.com/85080/beginning-alamofire-tutorial
 
 * Core data tutorials
