@@ -3,7 +3,6 @@
 * Build an app
   * (Alamofire or SugarRecord or RestKit) + Parse
   * http://www.raywenderlich.com/85080/beginning-alamofire-tutorial
-  * http://www.raywenderlich.com/58682/introduction-restkit-tutorial
 
 * Core data tutorials
   * http://www.raywenderlich.com/15916/how-to-synchronize-core-data-with-a-web-service-part-1
@@ -50,6 +49,9 @@ Deployment:
 
 ## Done
 
+**bold** is recommended
+
+* **RestKit http://www.raywenderlich.com/58682/introduction-restkit-tutorial**
 * Core data
   * http://www.raywenderlich.com/85578/first-core-data-app-using-swift
 * Push notifications
