@@ -14,6 +14,7 @@
 
 ## Programs/utilities
 
+* iTerm2 which allows using `command + #` to switch tabs (like ubuntu)
 * Color picker for xcode: http://download.panic.com/picker/
 * Keyboard remapping for external keyboards - https://pqrs.org/osx/karabiner/
   * Swap winkey with alt
