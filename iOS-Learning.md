@@ -62,6 +62,7 @@ Deployment:
   * http://cocoadevcentral.com/d/learn_objectivec/
 * Human interface guidelines https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html#//apple_ref/doc/uid/TP40006556-CH66-SW1
 * Swift
+  * Strong and weak references http://books.aidanf.net/learn-swift/memory_management
   * http://www.raywenderlich.com/74904/swift-tutorial-part-2-simple-ios-app
     * Tie fighter add missing constraints, tap gesture recognizer to dismiss keyboard, drag components into document outline 
   * http://www.raywenderlich.com/75289/swift-tutorial-part-3-tuples-protocols-delegates-table-views
