@@ -1,0 +1,1 @@
+https://gorails.com/setup/osx/10.10-yosemite
