@@ -14,6 +14,10 @@
 
 ## Programs/utilities
 
+* ShiftIt for window snapping: https://github.com/fikovnik/ShiftIt/releases
+  * `control + option + command + left/right`
+  * `control + option + command + m` to maximize
+  * `control + option + command + -/=` to increase/decrease size
 * iTerm2 which allows using `command + #` to switch tabs (like ubuntu)
 * Color picker for xcode: http://download.panic.com/picker/
 * Keyboard remapping for external keyboards - https://pqrs.org/osx/karabiner/
