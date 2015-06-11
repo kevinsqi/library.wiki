@@ -24,7 +24,8 @@ Mobile:
 Web:
 
 * [[Rails|Rails-Tips]]
-  * [[Rails Setup]]
+  * [[Rails Setup on Ubuntu|Rails-Setup]]
+  * [[Rails Setup on OSX]]
   * [[Deploying Rails to a VPS]]
   * [[RailsConf 2015]]
 * [[Postgres|Postgres-Tips]]
