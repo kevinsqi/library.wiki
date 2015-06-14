@@ -26,6 +26,7 @@ Window management:
   * `control + option + command + m` to maximize
   * `control + option + command + -/=` to increase/decrease size
 * iTerm2 which allows using `command + #` to switch tabs (like ubuntu)
+ * Preferences -> Profiles -> General -> Working Directory: "Reuse previous session's directory" to have new tabs open previous directory
 * Color picker for xcode: http://download.panic.com/picker/
 * Keyboard remapping for external keyboards - https://pqrs.org/osx/karabiner/
   * Swap winkey with alt
