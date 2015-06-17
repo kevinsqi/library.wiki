@@ -1,3 +1,12 @@
+## Keyboard shortcuts
+
+Terminal
+
+* `ctrl + alt + t` open new window from anywhere (even when terminal is currently closed)
+* `ctrl + shift + t` open new tab
+* `ctrl + shift + n` open new window
+
+
 ## Packages
 
 General:
