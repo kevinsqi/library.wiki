@@ -1,0 +1,5 @@
+### Mounting components from ajax requests with rails and react-rails
+
+https://github.com/reactjs/react-rails/issues/245
+
+If you have an unobtrusive binding with `data-initialize=render_react_component` on the component's node (which you can pass to `react_component` as an html option), you can get the node mounted when it's injected into the DOM by calling `React.render` similar to how [ReactRailsUJS.mountComponents implements it.](https://github.com/reactjs/react-rails/blob/1c03b00b8105c78fbf674abe34be4941084bede4/lib/assets/javascripts/react_ujs.js.erb#L31-L46)
