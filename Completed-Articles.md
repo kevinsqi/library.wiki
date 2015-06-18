@@ -1,5 +1,6 @@
 General
 
+* React http://facebook.github.io/react/docs/thinking-in-react.html
 * Using hg with ctrlp http://blog.patspam.com/2014/super-fast-ctrlp
 * ElasticSearch http://joelabrahamsson.com/elasticsearch-101/
 * Flexbox https://css-tricks.com/snippets/css/a-guide-to-flexbox/
