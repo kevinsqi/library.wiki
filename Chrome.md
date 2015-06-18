@@ -1,5 +1,6 @@
 ## Chrome Devtools
 
+* breakpoint on exceptions: https://developer.chrome.com/devtools/docs/javascript-debugging#pause-on-exceptions
 * use `debugger` statement instead of `console.log`
 * device mode top left icon
 * right click console.log object, "store as global variable"!!!
