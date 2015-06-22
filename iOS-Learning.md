@@ -1,10 +1,12 @@
 ### TODO
 
-* http://www.raywenderlich.com/89562/watchkit-tutorial-with-swift-getting-started
-* Build an app
-  * (Alamofire or SugarRecord or RestKit) + Parse
-  * Parse https://parse.com/docs/rest/guide/#objects-object-format
-  * http://www.raywenderlich.com/85080/beginning-alamofire-tutorial
+Build an app
+
+* (Alamofire or SugarRecord or RestKit) + Parse
+* Parse https://parse.com/docs/rest/guide/#objects-object-format
+* http://www.raywenderlich.com/85080/beginning-alamofire-tutorial
+
+Misc
 
 * Core data tutorials
   * http://www.raywenderlich.com/15916/how-to-synchronize-core-data-with-a-web-service-part-1
@@ -53,6 +55,7 @@ Deployment:
 
 **bold** is recommended
 
+* WatchKit http://www.raywenderlich.com/89562/watchkit-tutorial-with-swift-getting-started
 * **RestKit http://www.raywenderlich.com/58682/introduction-restkit-tutorial**
 * Core data
   * http://www.raywenderlich.com/85578/first-core-data-app-using-swift
