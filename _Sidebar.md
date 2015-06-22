@@ -3,9 +3,9 @@
 ### Learn
 
 * **[[iOS Learning]]**
-
-* **[React](http://facebook.github.io/react/docs/tutorial.html)**
-* [React native](http://facebook.github.io/react-native/docs/getting-started.html)
+* https://github.com/istarkov/google-map-react
+* http://tutorialzine.com/2014/07/5-practical-examples-for-learning-facebooks-react-framework
+* **[React native](http://facebook.github.io/react-native/docs/getting-started.html)**
 * [Flexbox](https://news.ycombinator.com/item?id=9137515)
 * http://railsapps.github.io/rails-send-email.html
 * http://pgexercises.com
