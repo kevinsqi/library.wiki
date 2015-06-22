@@ -55,7 +55,9 @@ Deployment:
 
 **bold** is recommended
 
-* WatchKit http://www.raywenderlich.com/89562/watchkit-tutorial-with-swift-getting-started
+* WatchKit
+  * http://www.raywenderlich.com/89562/watchkit-tutorial-with-swift-getting-started
+  * http://natashatherobot.com/watchkit-actionable-notifications/
 * **RestKit http://www.raywenderlich.com/58682/introduction-restkit-tutorial**
 * Core data
   * http://www.raywenderlich.com/85578/first-core-data-app-using-swift
