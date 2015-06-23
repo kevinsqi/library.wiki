@@ -58,6 +58,7 @@ Deployment:
 * WatchKit
   * http://www.raywenderlich.com/89562/watchkit-tutorial-with-swift-getting-started
   * http://natashatherobot.com/watchkit-actionable-notifications/
+  * http://www.fiveminutewatchkit.com/blog/2015/3/13/how-to-debug-an-ios-app-while-the-associated-watchkit-app-is-running
 * **RestKit http://www.raywenderlich.com/58682/introduction-restkit-tutorial**
 * Core data
   * http://www.raywenderlich.com/85578/first-core-data-app-using-swift
