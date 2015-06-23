@@ -18,7 +18,7 @@
 
 Mobile:
 
-* [[iOS Development|iOS-Development]], [[ResearchKit]]
+* [[iOS Development|iOS-Development]], [[ResearchKit]], [[WatchKit]]
 * [[Android|Android-Development]]
 
 Web:
