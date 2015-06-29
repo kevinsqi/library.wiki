@@ -34,5 +34,7 @@ Window management:
   * Remap home/end: http://apple.stackexchange.com/a/82581
 * Licecap - capture animated gifs
 * Remove mouse acceleration - http://smoothmouse.com
+  * Acceleration: "like in windows"
+  * Velocity: 5th tick from the right
 * Fix mouse wheel scrolling - usb overdrive, configure wheel up and wheel down
   * Make custom settings for XCode, increase scroll lines
