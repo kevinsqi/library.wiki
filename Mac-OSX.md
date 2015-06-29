@@ -36,5 +36,8 @@ Window management:
 * Remove mouse acceleration - http://smoothmouse.com
   * Acceleration: "like in windows"
   * Velocity: 5th tick from the right
-* Fix mouse wheel scrolling - usb overdrive, configure wheel up and wheel down
-  * Make custom settings for XCode, increase scroll lines
+* Fix mouse wheel scrolling
+  * usb overdrive
+    * configure wheel up and wheel down
+    * Make custom settings for XCode, increase scroll lines
+  * steermouse
