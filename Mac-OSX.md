@@ -41,3 +41,4 @@ Window management:
     * configure wheel up and wheel down
     * Make custom settings for XCode, increase scroll lines
   * steermouse
+    * wheel up/down: 3x (lines)
