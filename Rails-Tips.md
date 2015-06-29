@@ -1,5 +1,5 @@
 
-* Tracking down metaprogrammed methods: u.method(:some_method_name).source_location
+* Tracking down metaprogrammed methods: `obj.method(:some_method_name).source_location`
 * Making transactional update to multiple models in a controller: wrap in a begin block and rescue on ActiveRecord::RecordInvalid, add transaction in the begin
 * Declare `inverse_of` for nested attributes associations
 * Declarative frontend, e.g. for users logged-in vs not logged in: use data attributes for alternatives and render with JS
@@ -10,12 +10,12 @@
 * progress_bar for rake tasks
 * [paper_trail](https://github.com/airblade/paper_trail) for versioning model data, and tracking metadata/source of changes
 * presenters that store cache keys
-* can use nested layouts, content_for
+* can use nested layouts, `content_for`
 * pluck(:attribute)
-* Use Rails.cache.clear in staging envs to refresh view caching
+* Use `Rails.cache.clear` in staging envs to refresh view caching
 * Use [object.presence](http://apidock.com/rails/Object/presence) instead of `object.present? ? object : nil`
 * `rails dbconsole` to drop into a psql console
-* add an explanatory string as last argument to `assert` statements in Test::Unit
+* Add an explanatory string as last argument to `assert` statements in Test::Unit
 
 ### Resque
 
