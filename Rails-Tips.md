@@ -1,4 +1,5 @@
 
+* Tracking down metaprogrammed methods: u.method(:some_method_name).source_location
 * Making transactional update to multiple models in a controller: wrap in a begin block and rescue on ActiveRecord::RecordInvalid, add transaction in the begin
 * Declare `inverse_of` for nested attributes associations
 * Declarative frontend, e.g. for users logged-in vs not logged in: use data attributes for alternatives and render with JS
