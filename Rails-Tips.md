@@ -1,4 +1,4 @@
-
+* Debugging `Capybara::Webkit::InvalidResponseError` (and other JS errors): put a binding.pry and visit page.current_url (???)
 * Tracking down metaprogrammed methods: `obj.method(:some_method_name).source_location`
 * Making transactional update to multiple models in a controller: wrap in a begin block and rescue on ActiveRecord::RecordInvalid, add transaction in the begin
 * Declare `inverse_of` for nested attributes associations
