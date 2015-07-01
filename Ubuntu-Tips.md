@@ -6,6 +6,9 @@ Terminal
 * `ctrl + shift + t` open new tab
 * `ctrl + shift + n` open new window
 
+Bash
+
+* `ctrl + r` search for past matching commands
 
 ## Packages
 
