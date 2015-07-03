@@ -48,3 +48,7 @@ OS:
 * [[Ubuntu|Ubuntu-Tips]]
 * [[Mac OSX]]
 * [[Windows]]
+
+## Other
+
+* [[Book Quotes]]
