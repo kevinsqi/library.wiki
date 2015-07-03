@@ -67,3 +67,11 @@ Vance, Ashlee (2015-05-19). Elon Musk: Tesla, SpaceX, and the Quest for a Fantas
 > “If you started falling behind, there was hell to pay,” Popple said. “Everyone could see it, and people lost their jobs when they didn’t deliver. Elon has a mind that’s a bit like a calculator. If you put a number on the projector that does not make sense, he will spot it. He doesn’t miss details.”
 
 Vance, Ashlee (2015-05-19). Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future (pp. 176-177). HarperCollins. Kindle Edition. 
+
+> Marketing people who made grammatical mistakes in e-mails were let go, as were other people who hadn’t done anything “awesome” in recent memory.
+
+Vance, Ashlee (2015-05-19). Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future (p. 177). HarperCollins. Kindle Edition. 
+
+> ...and that Musk likes to place one-dollar wagers on all manner of things— Can you catch herpes from the Great Barrier Reef? Is it possible to balance two forks with a toothpick?— that he knows he will win.
+
+Vance, Ashlee (2015-05-19). Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future (p. 184). HarperCollins. Kindle Edition. 
