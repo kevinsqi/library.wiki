@@ -1,8 +1,8 @@
 ### Elon Musk's bio
 
-> The Americans and everyone else did enjoy what followed. Back at the castle, Musk donned a blindfold, got pushed up against a wall, and held balloons in each hand and another between his legs. The knife thrower then went to work. “I’d seen him before, but did worry that maybe he could have an off day,” Musk said. “Still, I thought, he would maybe hit one gonad but not both.”
+> For one of his most recent birthdays, Musk invited fifty people to a castle— or at least the United States’ best approximation of a castle— in Tarrytown, New York. This party had a Japanese steampunk theme, which is sort of like a sci-fi lover’s wet dream— a mix of corsets, leather, and machine worship. Musk dressed as a samurai. [...] The Americans and everyone else did enjoy what followed. Back at the castle, Musk donned a blindfold, got pushed up against a wall, and held balloons in each hand and another between his legs. The knife thrower then went to work. “I’d seen him before, but did worry that maybe he could have an off day,” Musk said. “Still, I thought, he would maybe hit one gonad but not both.” The onlookers were stunned and frightened for Musk’s safety. “That was bizarre,” said Bill Lee, a technology investor and one of Musk’s good friends.
 
-Vance, Ashlee (2015-05-19). Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future (p. 19). HarperCollins. Kindle Edition. 
+Vance, Ashlee (2015-05-19). Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future (p. 19). HarperCollins. Kindle Edition.  
 
 > The boys ranged in age from about thirteen to sixteen and chased a mix of parties and geeky exploits in Johannesburg. During one jaunt, they went to a Dungeons & Dragons tournament. “That was us being nerd master supremes,” Musk said.
 
