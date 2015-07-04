@@ -12,6 +12,7 @@ Window management:
 * `command + up` for mission control
   * press `option` in mission control to remove desktops
 * `fn + F11` to show desktop
+* Switching windows in Chrome: `command + \``
 
 ## Terminal
 
