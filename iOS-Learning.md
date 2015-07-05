@@ -8,6 +8,7 @@ Build an app
 
 Misc
 
+* RestKit, swift, core data: https://medium.com/ios-os-x-development/restkit-tutorial-how-to-fetch-data-from-an-api-into-core-data-9326af750e10
 * Core data tutorials
   * http://www.raywenderlich.com/15916/how-to-synchronize-core-data-with-a-web-service-part-1
 * Objective-C tutorial http://www.raywenderlich.com/21320/objectively-speaking-a-crash-course-in-objective-c-ios6
