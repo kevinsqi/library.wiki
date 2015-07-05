@@ -1,5 +1,10 @@
 ### XCode
 
+* Preferences
+  * Enable line numbers
+  * Disable code folding ribbon
+  * Disable automatically insert closing braces
+  * Enable "Including whitespace-only lines"
 * Add a class to test group in "Target Membership" (right sidebar in Xcode) to have AppDelegate.swift have access to it
 * Enable exception breakpoint: http://www.raywenderlich.com/10209/my-app-crashed-now-what-part-1
 * Can only do `Project -> Archive` when target is "iOS Device" (not iPhone simulator)
