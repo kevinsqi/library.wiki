@@ -1,3 +1,7 @@
+### React principles
+
+* Each value in this.state should not depend on other values of this.state.
+
 ### Mounting components from ajax requests with rails and react-rails
 
 https://github.com/reactjs/react-rails/issues/245
