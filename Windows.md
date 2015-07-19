@@ -1,3 +1,5 @@
+* Getting saved wifi password: https://news.ycombinator.com/item?id=9907787
+
 ## Programs/Utilities
 
 * Screenpresso - instant save upon print screen
