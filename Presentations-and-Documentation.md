@@ -26,3 +26,9 @@
 
 * Adding screenshots to pull requests
 * ?w=1
+* Wiki - autogenerate table of contents on a page:
+  ```
+  :toc:
+  :toc-placement: manual
+  toc::[]
+  ```
