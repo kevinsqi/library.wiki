@@ -1,5 +1,6 @@
 General
 
+* John Carmack on functional programming  https://web.archive.org/web/20130819160454/http://www.altdevblogaday.com/2012/04/26/functional-programming-in-c/
 * React http://facebook.github.io/react/docs/thinking-in-react.html
 * Using hg with ctrlp http://blog.patspam.com/2014/super-fast-ctrlp
 * ElasticSearch http://joelabrahamsson.com/elasticsearch-101/
