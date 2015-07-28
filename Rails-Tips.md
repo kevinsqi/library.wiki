@@ -20,7 +20,7 @@
 
 ### Resque
 
-* `Resque.info`, `Resque.queues`, `Resque.peek('queue_name', start, count)
+* `Resque.info`, `Resque.queues`, `Resque.peek('queue_name', start, count)`
 * Running jobs with `rake resque:work QUEUE='*'`
 * Clearing queues http://stackoverflow.com/questions/5880962/how-to-destroy-jobs-enqueued-by-resque-workers
 
