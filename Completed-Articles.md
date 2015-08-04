@@ -1,6 +1,5 @@
 General
 
-* Gitflow workflow https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 * HTML5 picture tag for responsive image sizing http://www.html5rocks.com/en/tutorials/responsive/picture-element/
 * Modern javascript tooling http://reactkungfu.com/2015/07/the-hitchhikers-guide-to-modern-javascript-tooling/
 * John Carmack on functional programming  https://web.archive.org/web/20130819160454/http://www.altdevblogaday.com/2012/04/26/functional-programming-in-c/
