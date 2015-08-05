@@ -1,3 +1,5 @@
+* React.addons.classSet https://facebook.github.io/react/docs/class-name-manipulation.html
+
 ### React principles
 
 * Each value in this.state should not depend on other values of this.state.
