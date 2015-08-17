@@ -24,6 +24,11 @@ Misc:
 * https://smacss.com
 * http://redis.io/documentation
 
+Fun: 
+
+* http://rosalind.info/problems/list-view/
+* https://microcorruption.com/login
+
 react.js:
 
 * [react explained](https://medium.com/@ericflo/facebook-just-taught-us-all-how-to-build-websites-51f1e7e996f2)
