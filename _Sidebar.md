@@ -9,7 +9,7 @@
 * [Flexbox](https://news.ycombinator.com/item?id=9137515)
 * http://railsapps.github.io/rails-send-email.html
 * http://pgexercises.com
-* Code climate / HoundCI
+* https://rails-assets.org
 
 Android:
 
