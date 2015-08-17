@@ -56,6 +56,7 @@ Deployment:
 
 **bold** is recommended
 
+* **React native http://herman.asia/building-a-flashcard-app-with-react-native**
 * Design guidelines
   * http://iosdesign.ivomynttinen.com
   * Human interface guidelines https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html#//apple_ref/doc/uid/TP40006556-CH66-SW1
