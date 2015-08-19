@@ -1,5 +1,6 @@
 General
 
+* React CSS animations https://facebook.github.io/react/docs/animation.html
 * React styles in JS http://blog.vjeux.com/2014/javascript/react-css-in-js-nationjs.html
 * HTML5 picture tag for responsive image sizing http://www.html5rocks.com/en/tutorials/responsive/picture-element/
 * Modern javascript tooling http://reactkungfu.com/2015/07/the-hitchhikers-guide-to-modern-javascript-tooling/
