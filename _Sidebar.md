@@ -3,9 +3,6 @@
 ### Learn
 
 * **[[iOS Learning]]**
-
-* http://tutorialzine.com/2014/07/5-practical-examples-for-learning-facebooks-react-framework
-* **[React native](http://facebook.github.io/react-native/docs/getting-started.html)**
 * [Flexbox](https://news.ycombinator.com/item?id=9137515)
 * http://railsapps.github.io/rails-send-email.html
 * http://pgexercises.com
@@ -14,33 +11,25 @@
 
 react.js:
 
+* **[React native](http://facebook.github.io/react-native/docs/getting-started.html)**
 * https://github.com/istarkov/google-map-react
 * [material UI](http://material-ui.com/#/components/appbar)
 * [react router](http://rackt.github.io/react-router/#DefaultRoute)
 * [khan react components](http://khan.github.io/react-components/)
 * [react movie example](https://github.com/facebook/react-native/tree/master/Examples/Movies)
+* [5 react examples](http://tutorialzine.com/2014/07/5-practical-examples-for-learning-facebooks-react-framework)
 
 Android:
 
 * Look at open source examples: [Quora list](http://www.quora.com/What-are-some-of-the-best-open-source-Android-apps), [popular alternatives](http://droid-break.info/)
 * [Last.fm example](https://github.com/lastfm/lastfm-android)
 
-
 Misc:
 
-* http://www.vogella.com/tutorials/Android/article.html
 * http://d3js.org/
 * https://smacss.com
-* http://redis.io/documentation
-
-Fun: 
-
 * http://rosalind.info/problems/list-view/
 * https://microcorruption.com/login
-
-ember.js:
-
-* example app: https://github.com/TayHobbs/movies
 
 Rails:
 
