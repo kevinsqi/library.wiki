@@ -10,6 +10,7 @@
 * http://railsapps.github.io/rails-send-email.html
 * http://pgexercises.com
 * https://rails-assets.org
+* Play with bootstrap 4
 
 Android:
 
