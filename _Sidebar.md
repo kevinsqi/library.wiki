@@ -3,7 +3,7 @@
 ### Learn
 
 * **[[iOS Learning]]**
-* https://github.com/istarkov/google-map-react
+
 * http://tutorialzine.com/2014/07/5-practical-examples-for-learning-facebooks-react-framework
 * **[React native](http://facebook.github.io/react-native/docs/getting-started.html)**
 * [Flexbox](https://news.ycombinator.com/item?id=9137515)
@@ -11,6 +11,14 @@
 * http://pgexercises.com
 * https://rails-assets.org
 * Play with bootstrap 4
+
+react.js:
+
+* https://github.com/istarkov/google-map-react
+* [material UI](http://material-ui.com/#/components/appbar)
+* [react router](http://rackt.github.io/react-router/#DefaultRoute)
+* [khan react components](http://khan.github.io/react-components/)
+* [react movie example](https://github.com/facebook/react-native/tree/master/Examples/Movies)
 
 Android:
 
@@ -29,11 +37,6 @@ Fun:
 
 * http://rosalind.info/problems/list-view/
 * https://microcorruption.com/login
-
-react.js:
-
-* [react explained](https://medium.com/@ericflo/facebook-just-taught-us-all-how-to-build-websites-51f1e7e996f2)
-* [react native](http://jlongster.com/First-Impressions-using-React-Native)
 
 ember.js:
 
