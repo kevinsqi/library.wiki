@@ -4,7 +4,6 @@
 
 * **[[iOS Learning]]**
 * [Flexbox](https://news.ycombinator.com/item?id=9137515)
-* http://railsapps.github.io/rails-send-email.html
 * http://pgexercises.com
 * https://rails-assets.org
 * Play with bootstrap 4
@@ -33,6 +32,7 @@ Misc:
 
 Rails:
 
+* http://railsapps.github.io/rails-send-email.html
 * SOA - [Songkick](http://devblog.songkick.com/category/soa/), [Arkency](http://blog.arkency.com/2013/12/rails-and-soa-do-i-really-need-to-have-this-big-app/)
 
 Infrastructure:
