@@ -3,6 +3,8 @@
 ### Learn
 
 * commonJS/browserify
+* webpack/gulp
+* Jest JS testing
 * http://audiokit.io/tutorials/
 * **[[iOS Learning]]**
 * [Flexbox](https://news.ycombinator.com/item?id=9137515)
