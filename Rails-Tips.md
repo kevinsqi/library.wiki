@@ -1,3 +1,4 @@
+* Use `.where("user_id = :user_id", user_id: 12)` syntax instead of `?` syntax
 * Debugging `Capybara::Webkit::InvalidResponseError` (and other JS errors): put a binding.pry and visit page.current_url (???)
 * Tracking down metaprogrammed methods: `obj.method(:some_method_name).source_location`
   * pry: `show-source`
