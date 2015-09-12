@@ -2,6 +2,7 @@
 
 ### Learn
 
+* https://github.com/GetExpert/redux-blog-example
 * https://github.com/mudcube/MIDI.js
 * https://facebook.github.io/flux/docs/todo-list.html#content
 * commonJS/browserify
@@ -9,6 +10,8 @@
 * Jest JS testing
 * http://audiokit.io/tutorials/
 * **[[iOS Learning]]**
+
+
 * [Flexbox](https://news.ycombinator.com/item?id=9137515)
 * http://pgexercises.com
 * https://rails-assets.org
