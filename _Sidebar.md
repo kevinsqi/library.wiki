@@ -2,11 +2,12 @@
 
 ### Learn
 
-* https://github.com/GetExpert/redux-blog-example
+* webpack/gulp
+* https://github.com/reflux/refluxjs
 * https://github.com/mudcube/MIDI.js
+* https://github.com/GetExpert/redux-blog-example
 * https://facebook.github.io/flux/docs/todo-list.html#content
 * commonJS/browserify
-* webpack/gulp
 * Jest JS testing
 * http://audiokit.io/tutorials/
 * **[[iOS Learning]]**
