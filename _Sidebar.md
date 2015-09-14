@@ -3,7 +3,7 @@
 ### Learn
 
 * webpack/gulp
-* https://github.com/reflux/refluxjs
+* [refluxJS](http://blog.krawaller.se/posts/react-js-architecture-flux-vs-reflux/)
 * https://github.com/mudcube/MIDI.js
 * https://github.com/GetExpert/redux-blog-example
 * https://facebook.github.io/flux/docs/todo-list.html#content
