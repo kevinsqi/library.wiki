@@ -1,3 +1,4 @@
+* AirBnB style guide: https://github.com/airbnb/javascript/tree/master/react
 * React.addons.classSet https://facebook.github.io/react/docs/class-name-manipulation.html
 
 ### React principles
