@@ -9,6 +9,7 @@
   * https://facebook.github.io/flux/docs/todo-list.html#content
 * https://github.com/mudcube/MIDI.js
 * commonJS/browserify
+* http://flowtype.org/
 * Jest JS testing
 * http://audiokit.io/tutorials/
 * **[[iOS Learning]]**
