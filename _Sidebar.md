@@ -2,6 +2,7 @@
 
 ### Learn
 
+* immutablejs
 * webpack/gulp
 * https://github.com/voronianski/flux-comparison
   * [refluxJS](http://blog.krawaller.se/posts/react-js-architecture-flux-vs-reflux/)
