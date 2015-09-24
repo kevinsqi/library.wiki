@@ -2,22 +2,13 @@
 
 ### Learn
 
-migrate https://trello.com/b/sy9FpAAx/tech-learning
+migrate to https://trello.com/b/sy9FpAAx/tech-learning
 
-* https://github.com/mudcube/MIDI.js
-* http://flowtype.org/
-* Jest JS testing
-* http://audiokit.io/tutorials/
 * **[[iOS Learning]]**
 
 older
 
 * OSX try [spectacle](https://www.spectacleapp.com/)
-* [Flexbox](https://news.ycombinator.com/item?id=9137515)
-* http://pgexercises.com
-* https://rails-assets.org
-* Play with bootstrap 4
-* https://github.com/postcss/postcss
 
 react.js:
 
