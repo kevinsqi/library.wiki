@@ -27,8 +27,6 @@ Android:
 
 Misc:
 
-* http://d3js.org/
-* https://smacss.com
 * http://rosalind.info/problems/list-view/
 * https://microcorruption.com/login
 
