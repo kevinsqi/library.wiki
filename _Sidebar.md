@@ -12,8 +12,6 @@ older
 
 react.js:
 
-* **[React native](http://facebook.github.io/react-native/docs/getting-started.html)**
-* https://github.com/istarkov/google-map-react
 * [material UI](http://material-ui.com/#/components/appbar)
 * [react router](http://rackt.github.io/react-router/#DefaultRoute)
 * [khan react components](http://khan.github.io/react-components/)
