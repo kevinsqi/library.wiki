@@ -2,14 +2,9 @@
 
 ### Learn
 
-* immutablejs
-* webpack/gulp
-* https://github.com/voronianski/flux-comparison
-  * [refluxJS](http://blog.krawaller.se/posts/react-js-architecture-flux-vs-reflux/)
-  * https://github.com/GetExpert/redux-blog-example
-  * https://facebook.github.io/flux/docs/todo-list.html#content
+migrate https://trello.com/b/sy9FpAAx/tech-learning
+
 * https://github.com/mudcube/MIDI.js
-* commonJS/browserify
 * http://flowtype.org/
 * Jest JS testing
 * http://audiokit.io/tutorials/
