@@ -6,18 +6,6 @@ migrate to https://trello.com/b/sy9FpAAx/tech-learning
 
 * **[[iOS Learning]]**
 
-older
-
-* OSX try [spectacle](https://www.spectacleapp.com/)
-
-react.js:
-
-* [material UI](http://material-ui.com/#/components/appbar)
-* [react router](http://rackt.github.io/react-router/#DefaultRoute)
-* [khan react components](http://khan.github.io/react-components/)
-* [react movie example](https://github.com/facebook/react-native/tree/master/Examples/Movies)
-* [5 react examples](http://tutorialzine.com/2014/07/5-practical-examples-for-learning-facebooks-react-framework)
-
 Android:
 
 * Look at open source examples: [Quora list](http://www.quora.com/What-are-some-of-the-best-open-source-Android-apps), [popular alternatives](http://droid-break.info/)
