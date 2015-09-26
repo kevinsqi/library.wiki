@@ -4,17 +4,7 @@
 
 migrate to https://trello.com/b/sy9FpAAx/tech-learning
 
-* **[[iOS Learning]]**
-
-Android:
-
-* Look at open source examples: [Quora list](http://www.quora.com/What-are-some-of-the-best-open-source-Android-apps), [popular alternatives](http://droid-break.info/)
-* [Last.fm example](https://github.com/lastfm/lastfm-android)
-
-Misc:
-
-* http://rosalind.info/problems/list-view/
-* https://microcorruption.com/login
+### [[iOS Learning]]
 
 Rails:
 
