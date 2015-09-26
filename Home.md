@@ -31,7 +31,6 @@ Web:
 * [[Postgres|Postgres-Tips]]
 * Javascript
   * [[React]]
-  * [[Syntax Highlighting Setup (JSHint and CoffeeLint)|Syntax-Highlighting-Setup]]
 * [[HTML/CSS|HTML-CSS]]
   * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
   * [[HTML Entities|HTML-Entities]]
