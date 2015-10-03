@@ -25,20 +25,18 @@ Gestures:
 * Switching tabs: `command + shift + left|right`
 
 
-## Programs/utilities
+## Preferences
 
+* Preferences > Trackpad > More Gestures
+  * Disable "Swipe between pages"
 * ShiftIt for window snapping: https://github.com/fikovnik/ShiftIt/releases
   * `control + option + command + left/right`
   * `control + option + command + m` to maximize
   * `control + option + command + -/=` to increase/decrease size
-* iTerm2 which allows using `command + #` to switch tabs (like ubuntu)
- * Preferences -> Profiles -> General -> Working Directory: "Reuse previous session's directory" to have new tabs open previous directory
-* Color picker for xcode: http://download.panic.com/picker/
 * Keyboard remapping for external keyboards - https://pqrs.org/osx/karabiner/
   * Swap winkey with alt
   * Increase key repeat rate (delay 500ms, key repeat 25ms)
   * Remap home/end: http://apple.stackexchange.com/a/82581
-* Licecap - capture animated gifs
 * Remove mouse acceleration - http://smoothmouse.com
   * Acceleration: "like in windows"
   * Velocity: 5th tick from the right
@@ -48,3 +46,10 @@ Gestures:
     * Make custom settings for XCode, increase scroll lines
   * steermouse
     * wheel up/down: 3x (lines)
+
+### Programs/utilities
+
+* iTerm2 which allows using `command + #` to switch tabs (like ubuntu)
+ * Preferences -> Profiles -> General -> Working Directory: "Reuse previous session's directory" to have new tabs open previous directory
+* Color picker for xcode: http://download.panic.com/picker/
+* Licecap - capture animated gifs
