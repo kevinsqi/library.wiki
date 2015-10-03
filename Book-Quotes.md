@@ -1,3 +1,9 @@
+## Atul Gawande - Complications
+
+> There have now been many studies of elite performers— international violinists, chess grand masters, professional ice-skaters, mathematicians, and so forth— and the biggest difference researchers find between them and lesser performers is the cumulative amount of deliberate practice they’ve had. Indeed, the most important talent may be the talent for practice itself. K. Anders Ericsson, a cognitive psychologist and expert on performance, notes that the most important way in which innate factors play a role may be in one’s willingness to engage in sustained training. He’s found, for example, that top performers dislike practicing just as much as others do. (That’s why, for example, athletes and musicians usually quit practicing when they retire.)
+
+Gawande, Atul (2003-04-01). Complications: A Surgeon's Notes on an Imperfect Science (p. 20). Henry Holt and Co.. Kindle Edition. 
+
 ## Stephen King - On Writing
 
 > I couldn’t see wasting two weeks, maybe even a month, creating a novella I didn’t like and wouldn’t be able to sell. So I threw it away.
