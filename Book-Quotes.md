@@ -1,4 +1,10 @@
-### Elon Musk's bio
+## Stephen King - On Writing
+
+> My wife made a crucial difference during those two years I spent teaching at Hampden (and washing sheets at New Franklin Laundry during the summer vacation). If she had suggested that the time I spent writing stories on the front porch of our rented house on Pond Street or in the laundry room of our rented trailer on Klatt Road in Hermon was wasted time, I think a lot of the heart would have gone out of me. Tabby never voiced a single doubt, however. Her support was a constant, one of the few good things I could take as a given. And whenever I see a first novel dedicated to a wife (or a husband), I smile and think, There’s someone who knows. Writing is a lonely job. Having someone who believes in you makes a lot of difference. They don’t have to make speeches. Just believing is usually enough.
+
+King, Stephen (2000-10-03). On Writing: A Memoir Of The Craft (pp. 73-74). Scribner. Kindle Edition. 
+
+## Elon Musk's bio
 
 > For one of his most recent birthdays, Musk invited fifty people to a castle— or at least the United States’ best approximation of a castle— in Tarrytown, New York. This party had a Japanese steampunk theme, which is sort of like a sci-fi lover’s wet dream— a mix of corsets, leather, and machine worship. Musk dressed as a samurai. [...] The Americans and everyone else did enjoy what followed. Back at the castle, Musk donned a blindfold, got pushed up against a wall, and held balloons in each hand and another between his legs. The knife thrower then went to work. “I’d seen him before, but did worry that maybe he could have an off day,” Musk said. “Still, I thought, he would maybe hit one gonad but not both.” The onlookers were stunned and frightened for Musk’s safety. “That was bizarre,” said Bill Lee, a technology investor and one of Musk’s good friends.
 
