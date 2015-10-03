@@ -1,5 +1,10 @@
 ## Stephen King - On Writing
 
+> I couldn’t see wasting two weeks, maybe even a month, creating a novella I didn’t like and wouldn’t be able to sell. So I threw it away.
+> The next night, when I came home from school, Tabby had the pages. She’d spied them while emptying my wastebasket, had shaken the cigarette ashes off the crumpled balls of paper, smoothed them out, and sat down to read them. She wanted me to go on with it, she said. She wanted to know the rest of the story. I told her I didn’t know jack-shit about high school girls. She said she’d help me with that part. She had her chin tilted down and was smiling in that severely cute way of hers. “You’ve got something here,” she said. “I really think you do.”
+
+King, Stephen (2000-10-03). On Writing: A Memoir Of The Craft (p. 77). Scribner. Kindle Edition. 
+
 > My wife made a crucial difference during those two years I spent teaching at Hampden (and washing sheets at New Franklin Laundry during the summer vacation). If she had suggested that the time I spent writing stories on the front porch of our rented house on Pond Street or in the laundry room of our rented trailer on Klatt Road in Hermon was wasted time, I think a lot of the heart would have gone out of me. Tabby never voiced a single doubt, however. Her support was a constant, one of the few good things I could take as a given. And whenever I see a first novel dedicated to a wife (or a husband), I smile and think, There’s someone who knows. Writing is a lonely job. Having someone who believes in you makes a lot of difference. They don’t have to make speeches. Just believing is usually enough.
 
 King, Stephen (2000-10-03). On Writing: A Memoir Of The Craft (pp. 73-74). Scribner. Kindle Edition. 
