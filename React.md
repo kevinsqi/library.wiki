@@ -1,3 +1,4 @@
+* Passing additional data args in event binding: https://facebook.github.io/react/tips/communicate-between-components.html
 * AirBnB style guide: https://github.com/airbnb/javascript/tree/master/react
 * React.addons.classSet https://facebook.github.io/react/docs/class-name-manipulation.html
 
