@@ -1,5 +1,6 @@
 General
 
+* React + Jest testing https://facebook.github.io/jest/docs/tutorial-react.html#content
 * Chrome dev process: no branches (runtime switches instead), tons of automated testing and refactoring https://news.ycombinator.com/item?id=10278774
 * React CSS animations https://facebook.github.io/react/docs/animation.html
 * React styles in JS http://blog.vjeux.com/2014/javascript/react-css-in-js-nationjs.html
