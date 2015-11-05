@@ -3,17 +3,18 @@
 * AirBnB style guide: https://github.com/airbnb/javascript/tree/master/react
 * React.addons.classSet https://facebook.github.io/react/docs/class-name-manipulation.html
 
-### Style
+### Style guide
 
 Based on Airbnb's style guide:
 
 * Prefix pure getter functions with `get`
 * Prefix functions that return JSX with `render`
-* Prefix event handlers with `on`
+* Prefix event handlers with `on`. Also, can add specificity to suffix, e.g. `onChangeDate`
 * If the function is not any of the above, it can probably be put in a module and imported
 
 ### React principles
 
+* Avoid refs??
 * Each value in this.state should not depend on other values of this.state.
 
 ### Mounting components from ajax requests with rails and react-rails
