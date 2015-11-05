@@ -3,6 +3,15 @@
 * AirBnB style guide: https://github.com/airbnb/javascript/tree/master/react
 * React.addons.classSet https://facebook.github.io/react/docs/class-name-manipulation.html
 
+### Style
+
+Based on Airbnb's style guide:
+
+* Prefix pure getter functions with `get`
+* Prefix functions that return JSX with `render`
+* Prefix event handlers with `on`
+* If the function is not any of the above, it can probably be put in a module and imported
+
 ### React principles
 
 * Each value in this.state should not depend on other values of this.state.
