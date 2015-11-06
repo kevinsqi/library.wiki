@@ -1,3 +1,4 @@
+* `<select value={this.props.value}>` will not DESELECT if this.props.value changes to `null` when the default option is `''`
 * Controlled form components: https://facebook.github.io/react/docs/forms.html
 * Passing additional data args in event binding: https://facebook.github.io/react/tips/communicate-between-components.html
 * AirBnB style guide: https://github.com/airbnb/javascript/tree/master/react
