@@ -1,3 +1,4 @@
+* http://playbook.samaltman.com/
 * http://playbook.thoughtbot.com
 * http://stackshare.io/stacks
 
