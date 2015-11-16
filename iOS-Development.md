@@ -1,5 +1,6 @@
 ### XCode
 
+* Missing framework (e.g. ios-charts): change target to Charts-iOS > Generic iOS device, and build
 * Preferences
   * Enable line numbers
   * Disable code folding ribbon
