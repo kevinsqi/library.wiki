@@ -11,7 +11,8 @@
   * Disable code folding ribbon
   * Disable automatically insert closing braces
   * Enable "Including whitespace-only lines"
-* Add a class to test group in "Target Membership" (right sidebar in Xcode) to have AppDelegate.swift have access to it
+* Swift class missing?
+  * Add a class to test group (or other targets) in "Target Membership" (right sidebar in Xcode) to have it accessible to other swift files
 * Enable exception breakpoint: http://www.raywenderlich.com/10209/my-app-crashed-now-what-part-1
 * Can only do `Project -> Archive` when target is "iOS Device" (not iPhone simulator)
 * Use tabs
