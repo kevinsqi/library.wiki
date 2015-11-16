@@ -1,5 +1,6 @@
 ### XCode
 
+* cocoapods: use `bundle exec pod install` instead of just `pod install`
 * Missing framework (e.g. ios-charts): change target to Charts-iOS > Generic iOS device, and build
 * Preferences
   * Enable line numbers
