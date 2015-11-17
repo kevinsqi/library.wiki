@@ -21,10 +21,3 @@ Backend creation:
 
 * https://app.apiary.io/saytheword/editor
 * https://www.firebase.com
-
-App prototyping:
-
-* http://bohemiancoding.com/sketch/
-* https://popapp.in/
-* http://www.invisionapp.com/
-* https://www.flinto.com/
