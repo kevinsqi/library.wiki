@@ -39,6 +39,7 @@ Web:
 Tools:
 
 * [[Vim|Vim-Tips]]
+* [[Git + Github|Git]]
 * [[Sublime Text]]
 * [[Photoshop|Photoshop-Tips]]
 
