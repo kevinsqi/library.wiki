@@ -1,3 +1,8 @@
+## Keyboard shortcuts
+
+* Clone current tab
+  * OSX: `command + L, command + enter`
+
 ## Chrome Devtools
 
 * breakpoint on exceptions: https://developer.chrome.com/devtools/docs/javascript-debugging#pause-on-exceptions
