@@ -1,3 +1,4 @@
+* Getting javascript error messages from capybara integration tests: use `page.driver.error_messages`
 * [List of valid migration methods](http://edgeguides.rubyonrails.org/active_record_migrations.html#using-the-change-method) which can be used in `def change`
 * Use `.where("user_id = :user_id", user_id: 12)` syntax instead of `?` syntax
 * Debugging `Capybara::Webkit::InvalidResponseError` (and other JS errors): put a binding.pry and visit page.current_url (???)
