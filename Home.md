@@ -29,7 +29,7 @@ Web:
   * [[Deploying Rails to a VPS]]
   * [[RailsConf 2015]]
 * [[Postgres|Postgres-Tips]]
-* Javascript
+* [[Javascript]]
   * [[React]]
 * [[HTML/CSS|HTML-CSS]]
   * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
