@@ -1,0 +1,1 @@
+* Preserve correct datatypes when doing jQuery ajax POST by setting these options: `{ contentType: 'application/json', data: JSON.stringify(...) }`
