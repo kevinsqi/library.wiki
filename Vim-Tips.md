@@ -1,3 +1,4 @@
+* yank in: put cursor within a quote-delimited (or other delimited) hunk, and do `yi"` (or `yi<delimiter>`) to grab text between delimiters
 * Copy and pasting from terminal: `ctrl+shift+c`, `ctrl+shift+v`
 * `gf` command to jump to partial + `ctrl+i`/`ctrl+o` to go back
 * inline git-blame - `:Gblame`
