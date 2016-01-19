@@ -34,6 +34,7 @@ Gestures:
   * `control + option + command + left/right`
   * `control + option + command + m` to maximize (rebind `control + option + command + up` to this too)
   * `control + option + command + -/=` to increase/decrease size
+  * `control + option + command + n` to move window to other screen (for multiple monitors)
 * Keyboard remapping for external keyboards - https://pqrs.org/osx/karabiner/
   * Swap winkey with alt
   * Increase key repeat rate (delay 500ms, key repeat 25ms)
