@@ -1,1 +1,2 @@
+* Use [polyglot.js](https://github.com/airbnb/polyglot.js) for javascript I18n?
 * Preserve correct datatypes when doing jQuery ajax POST by setting these options: `{ contentType: 'application/json', data: JSON.stringify(...) }`
