@@ -32,7 +32,7 @@ Gestures:
   * Disable "Swipe between pages"
 * ShiftIt for window snapping: https://github.com/fikovnik/ShiftIt/releases
   * `control + option + command + left/right`
-  * `control + option + command + m` to maximize
+  * `control + option + command + m` to maximize (rebind `control + option + command + up` to this too)
   * `control + option + command + -/=` to increase/decrease size
 * Keyboard remapping for external keyboards - https://pqrs.org/osx/karabiner/
   * Swap winkey with alt
