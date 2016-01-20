@@ -1,7 +1,8 @@
 ### Homebrew packages
 
 ```
-brew install rbenv ruby-build git postgresql imagemagick redis memcached qt rbenv ruby-build libxml2
+brew install the_silver_searcher
+brew install rbenv ruby-build git postgresql imagemagick redis memcached qt libxml2
 ```
 
 ### Keyboard shortcuts
