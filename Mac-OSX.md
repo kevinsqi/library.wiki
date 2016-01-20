@@ -1,3 +1,8 @@
+### Homebrew packages
+
+```
+```
+
 ### Keyboard shortcuts
 
 Text:
