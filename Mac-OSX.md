@@ -1,6 +1,7 @@
 ### Homebrew packages
 
 ```
+brew install rbenv ruby-build
 ```
 
 ### Keyboard shortcuts
