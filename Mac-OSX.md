@@ -1,7 +1,7 @@
 ### Homebrew packages
 
 ```
-brew install rbenv ruby-build
+brew install rbenv ruby-build git postgresql imagemagick redis memcached qt rbenv ruby-build libxml2
 ```
 
 ### Keyboard shortcuts
