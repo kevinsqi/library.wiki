@@ -1,5 +1,6 @@
 General
 
+* React + redux example http://rackt.org/redux/docs/basics/UsageWithReact.html
 * Flowtype + react example http://flowtype.org/docs/react-example.html
 * React + Jest testing https://facebook.github.io/jest/docs/tutorial-react.html#content
 * Chrome dev process: no branches (runtime switches instead), tons of automated testing and refactoring https://news.ycombinator.com/item?id=10278774
