@@ -8,7 +8,7 @@ Terminal
 
 Bash
 
-* `ctrl + r` search for past matching commands
+* `ctrl + r` search for past matching commands (hit `ctrl + r` repeatedly to get additional matches)
 
 ## Packages
 
