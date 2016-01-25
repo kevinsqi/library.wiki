@@ -12,7 +12,7 @@
 
 ## Guides
 
-* [[Jekyll Setup|Jekyll-Setup]]
+
 
 ## Dev Tips
 
@@ -28,6 +28,7 @@ Web:
   * [[Rails Setup on OSX]]
   * [[Deploying Rails to a VPS]]
   * [[RailsConf 2015]]
+* [[Jekyll Setup|Jekyll-Setup]]
 * [[Postgres|Postgres-Tips]]
 * [[Javascript]]
   * [[React]]
