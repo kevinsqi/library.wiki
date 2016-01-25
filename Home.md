@@ -10,10 +10,6 @@
 * [[Design Resources|Design-Resources]]
 * [[Process and Tools Playbook|Process-and-Tools-Playbook]]
 
-## Guides
-
-
-
 ## Dev Tips
 
 Mobile:
