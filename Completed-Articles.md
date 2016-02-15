@@ -1,6 +1,12 @@
+## Good completed articles
+
+### [[iOS|iOS Learning]]
+
+Unity
+* Unity programming intro http://unity3d.com/learn/tutorials/projects/roll-a-ball/introduction?playlist=17141
+
 General
 
-* **Unity programming intro http://unity3d.com/learn/tutorials/projects/roll-a-ball/introduction?playlist=17141**
 * React + redux example http://rackt.org/redux/docs/basics/UsageWithReact.html
 * Flowtype + react example http://flowtype.org/docs/react-example.html
 * React + Jest testing https://facebook.github.io/jest/docs/tutorial-react.html#content
@@ -17,5 +23,3 @@ General
 * Postgres HStore http://postgresguide.com/sexy/hstore.html
 * Working effectively with unit tests https://news.ycombinator.com/item?id=9177408
 * Semantic versioning http://semver.org
-
-[[iOS|iOS Learning]]
