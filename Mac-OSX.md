@@ -42,6 +42,7 @@ Gestures:
   * `control + option + command + m` to maximize (rebind `control + option + command + up` to this too)
   * `control + option + command + -/=` to increase/decrease size
   * `control + option + command + n` to move window to other screen (for multiple monitors)
+  * Alternative: https://github.com/eczarny/spectacle
 * Keyboard remapping for external keyboards - https://pqrs.org/osx/karabiner/
   * Swap winkey with alt
   * Increase key repeat rate (delay 500ms, key repeat 25ms)
@@ -50,11 +51,11 @@ Gestures:
   * Acceleration: "like in windows"
   * Velocity: 5th tick from the right
 * Fix mouse wheel scrolling
+  * steermouse (purchased)
+    * wheel up/down: 3x (lines)
   * usb overdrive
     * configure wheel up and wheel down
     * Make custom settings for XCode, increase scroll lines
-  * steermouse
-    * wheel up/down: 3x (lines)
 
 ### Programs/utilities
 
