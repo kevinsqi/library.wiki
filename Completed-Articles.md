@@ -3,6 +3,8 @@
 ### [[iOS|iOS Learning]]
 
 Unity
+
+* Unity best practices (good general-purpose tips too) http://devmag.org.za/2012/07/12/50-tips-for-working-with-unity-best-practices/
 * Unity programming intro http://unity3d.com/learn/tutorials/projects/roll-a-ball/introduction?playlist=17141
 
 General
