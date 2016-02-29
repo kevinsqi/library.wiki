@@ -1,3 +1,4 @@
+* Bulk renaming files in a directory: Hit Shift + Right-click with your mouse in the directory with the files. Choose Open command window here and type in (or copy and paste) `Ren *.* *.jpg`
 * Getting saved wifi password: https://news.ycombinator.com/item?id=9907787
 
 ## Programs/Utilities
