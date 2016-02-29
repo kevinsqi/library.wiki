@@ -1,3 +1,4 @@
+* Saving windows 10 login background images: type `win + r`, paste `%localappdata%\Packages\Microsoft.Windows.ContentDeliveryManager_cw5n1h2txyewy\LocalState\Assets` into run prompt, copy files in that directory, and bulk rename them to have `.jpg` extension
 * Bulk renaming files in a directory: Hit Shift + Right-click with your mouse in the directory with the files. Choose Open command window here and type in (or copy and paste) `Ren *.* *.jpg`
 * Getting saved wifi password: https://news.ycombinator.com/item?id=9907787
 
