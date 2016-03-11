@@ -4,6 +4,7 @@
 
 ### Process
 
+* Test automation with hiptest?
 * github pull requests for code review
 * 11:45 standup into lunch, common lunch areas
 * AppleTV for connecting to projectors/TVs
