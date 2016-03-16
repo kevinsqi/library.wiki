@@ -1,0 +1,1 @@
+* Fixing wifi connectivity issues (CanaKit/Raspian): https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=88644
