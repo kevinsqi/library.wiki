@@ -46,6 +46,10 @@ OS:
 * [[Mac OSX]]
 * [[Windows]]
 
+Hardware:
+
+* [[Raspberry Pi]]
+
 ## Other
 
 * [[Book Quotes]]
