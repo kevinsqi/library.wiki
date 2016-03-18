@@ -1,3 +1,7 @@
+## Extensions
+
+* Stylish extension - use it to prototype different CSS themes
+
 ## Keyboard shortcuts
 
 * Clone current tab
