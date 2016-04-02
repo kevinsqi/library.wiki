@@ -8,6 +8,7 @@
 * Eraser - disk wiping
 * SublimeText
 * Bvckup 2 - diff backup
+  * Use $touch in "More options" pre-backup command for Truecrypt: https://www.bvckup2.com/support/forum/topic/221
 * Deluge - torrenting
 * HexChat - IRC
 * Flux - nighttime color adjustment
