@@ -1,5 +1,6 @@
 ### XCode
 
+* Viewing device log crashes - `Window => Devices => View Device Logs`
 * cocoapods: use `bundle exec pod install` instead of just `pod install`
 * Upgrading framework (e.g. ios-charts):
   * Remove from Embedded Binaries
