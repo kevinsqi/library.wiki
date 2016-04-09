@@ -4,6 +4,7 @@
 
 ### Process
 
+* Deployment: https://zachholman.com/posts/deploying-software
 * Test automation with hiptest?
 * github pull requests for code review
 * 11:45 standup into lunch, common lunch areas
