@@ -1,5 +1,6 @@
 ### XCode
 
+* Viewing iOS simulator crashes - `Simulator => Debug => Open System Log..`, go to `~/Library/Logs/CrashReporter/MobileDevice`
 * Viewing device log crashes - `Window => Devices => View Device Logs`
 * cocoapods: use `bundle exec pod install` instead of just `pod install`
 * Upgrading framework (e.g. ios-charts):
