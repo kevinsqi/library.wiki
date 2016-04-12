@@ -1,5 +1,5 @@
+* Window functions: `MAX(created_at) OVER (PARTITION BY user_id) as max_created_at`
 * Given a sequence [1, 3, 2, 3, 1, 4], calculating the differences between each adjacent pair: `SELECT num - lag(num, 1)`
-* PARTITION BY
 
 #### Kill a postgres process
 
