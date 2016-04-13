@@ -32,6 +32,7 @@
 * Find in workspace: `command + shift + f`
 * Clearing derived data: http://stackoverflow.com/questions/18933321/deleting-contents-from-xcode-derived-data-folder
 * Refresh app entitlements: XCode > Preferences > Accounts > (your account) > View Details and then hit refresh under provisioning profiles
+* HealthKit: Use dispatch_async(dispatch_get_main_queue()...) in the HKHealthStore requestAuthorizationToShareTypes callback, because HealthKit uses an internal thread.
 
 ### App icons
 
@@ -79,7 +80,7 @@
 * To time travel, you can change the OSX system clock and re-run the app
 
 
-### WatckKit
+### WatchKit
 
 How to test
 
