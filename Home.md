@@ -17,7 +17,6 @@ Web:
   * [[Rails Setup on Ubuntu|Rails-Setup]]
   * [[Rails Setup on OSX]]
   * [[Deploying Rails to a VPS]]
-  * [[RailsConf 2015]]
 * [[Jekyll Setup|Jekyll-Setup]]
 * [[Postgres|Postgres-Tips]]
 * [[Javascript (React, etc)|Javascript]]
