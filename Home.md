@@ -14,8 +14,8 @@
 
 Mobile:
 
-* [[iOS Development|iOS-Development]], [[ResearchKit]], [[WatchKit]], [[HealthKit]]
-* [[Android|Android-Development]]
+* [[iOS Development]], [[iOS Learning]]
+* [[Android Development]]
 
 Web:
 
