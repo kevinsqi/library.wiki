@@ -4,6 +4,8 @@
 * [[Presentations and Documentation|Presentations-and-Documentation]]
 * [[Design|Design-Resources]]
 
+## [[Completed articles]]
+
 ## Development
 
 Mobile:
