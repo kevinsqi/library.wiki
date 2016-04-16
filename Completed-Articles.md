@@ -9,6 +9,7 @@ Unity
 
 General
 
+* Machine learning https://www.youtube.com/watch?v=cKxRvEZd3Mw
 * React + redux example http://rackt.org/redux/docs/basics/UsageWithReact.html
 * Flowtype + react example http://flowtype.org/docs/react-example.html
 * React + Jest testing https://facebook.github.io/jest/docs/tutorial-react.html#content
