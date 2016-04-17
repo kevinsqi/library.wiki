@@ -7,6 +7,8 @@ brew install rbenv ruby-build git postgresql imagemagick redis memcached qt libx
 
 ### Keyboard shortcuts
 
+* Hide/show dock: `command + option + d`
+
 Text:
 
 * `command + left`, `command + right` for home/end of line
