@@ -1,3 +1,4 @@
+* In concerns/presenters, using rails URL helpers: `Rails.application.routes.url_helpers.users_path(id: 6)`
 * Use pry-backtrace in binding.pry session to get stacktrace
 * Getting javascript error messages from capybara integration tests: use `page.driver.error_messages`
 * [List of valid migration methods](http://edgeguides.rubyonrails.org/active_record_migrations.html#using-the-change-method) which can be used in `def change`
