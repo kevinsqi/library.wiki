@@ -10,16 +10,16 @@
 
 Mobile:
 
-* [[iOS Development]], [[iOS Learning]]
+* [[iOS Development]] - [[iOS Learning]]
 * [[Android Development]]
 
 Web:
 
-* [[Rails|Rails-Tips]], [[Ubuntu setup|Rails-Setup]], [[OSX setup|Rails-Setup-on-OSX]], [[VPS deployment|Deploying Rails to a VPS]]
-* [[Jekyll Setup|Jekyll-Setup]]
+* [[Rails|Rails-Tips]] - [[Ubuntu setup|Rails-Setup]], [[OSX setup|Rails-Setup-on-OSX]], [[VPS deployment|Deploying Rails to a VPS]]
+* [[Jekyll|Jekyll-Setup]]
 * [[Postgres|Postgres-Tips]]
 * [[Javascript (React, etc)|Javascript]]
-* [[HTML/CSS|HTML-CSS]], [[HTML Entities|HTML-Entities]]
+* [[HTML/CSS|HTML-CSS]] - [[HTML Entities|HTML-Entities]]
 * [[Chrome]]
 
 Tools:
