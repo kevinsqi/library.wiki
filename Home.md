@@ -15,16 +15,11 @@ Mobile:
 
 Web:
 
-* [[Rails|Rails-Tips]]
-  * [[Rails Setup on Ubuntu|Rails-Setup]]
-  * [[Rails Setup on OSX]]
-  * [[Deploying Rails to a VPS]]
+* [[Rails|Rails-Tips]], [[Ubuntu setup|Rails-Setup]], [[OSX setup]], [[VPS deployment]]
 * [[Jekyll Setup|Jekyll-Setup]]
 * [[Postgres|Postgres-Tips]]
 * [[Javascript (React, etc)|Javascript]]
-* [[HTML/CSS|HTML-CSS]]
-  * [[IE8 Debugging with Virtualbox|IE8-Debugging-with-Virtualbox]]
-  * [[HTML Entities|HTML-Entities]]
+* [[HTML/CSS|HTML-CSS]], [[HTML Entities|HTML-Entities]]
 * [[Chrome]]
 
 Tools:
