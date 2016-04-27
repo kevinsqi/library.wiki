@@ -1,3 +1,4 @@
+* List of routes in rails app - http://localhost:3000/rails/info/routes
 * In concerns/presenters, using rails URL helpers: `Rails.application.routes.url_helpers.users_path(id: 6)`
 * Use pry-backtrace in binding.pry session to get stacktrace
 * Getting javascript error messages from capybara integration tests: use `page.driver.error_messages`
