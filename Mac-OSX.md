@@ -45,6 +45,10 @@ Gestures:
   * `control + option + command + -/=` to increase/decrease size
   * `control + option + command + n` to move window to other screen (for multiple monitors)
   * Alternative: https://github.com/eczarny/spectacle
+* Key repeat rate
+  * Use default keyboard preferences switcher (disable karabiner key repeat)
+  * Key Repeat: fastest
+  * Delay until repeat: 2 notches left of "short"
 * Keyboard remapping for external keyboards - https://pqrs.org/osx/karabiner/
   * `Karabiner core settings -> Exclude devices -> Don't remap an internal keyboard`
   * Swap winkey with option (`Change Option_L Key`: Option_L to Command_L, `Change Command_L Key`: Command_L to Option_L)
