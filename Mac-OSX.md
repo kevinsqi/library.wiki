@@ -18,7 +18,8 @@ Text:
 
 Window management:
 
-* `command + up` for mission control
+* `control + left/right` to switch desktops
+* `control + up` for mission control
   * press `option` in mission control to remove desktops
 * Switching windows in Chrome: `command + backtick`
 
