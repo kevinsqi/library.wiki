@@ -53,15 +53,14 @@ Gestures:
 * Keyboard remapping for external keyboards - https://pqrs.org/osx/karabiner/
   * `Karabiner core settings -> Exclude devices -> Don't remap an internal keyboard`
   * Swap winkey with option (`Change Option_L Key`: Option_L to Command_L, `Change Command_L Key`: Command_L to Option_L)
-  * Increase key repeat rate (delay 500ms, key repeat 25ms)
-  * Remap home/end: http://apple.stackexchange.com/a/82581
+  * Remap home/end: `Use PC Style Home/End`
 * Remove mouse acceleration - http://smoothmouse.com
   * Acceleration: "like in windows"
   * Velocity: 5th tick from the right
 * Fix mouse wheel scrolling
-  * steermouse (purchased)
+  * Steermouse (purchased)
     * wheel up/down: 3x (lines)
-  * usb overdrive
+  * USB overdrive
     * configure wheel up and wheel down
     * Make custom settings for XCode, increase scroll lines
 
