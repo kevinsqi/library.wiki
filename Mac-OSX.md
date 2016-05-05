@@ -42,7 +42,7 @@ Gestures:
   * Disable "Swipe between pages"
 * ShiftIt for window snapping: https://github.com/fikovnik/ShiftIt/releases
   * `control + option + command + left/right`
-  * `control + option + command + m` to maximize (rebind `control + option + command + up` to this too)
+  * rebind `control + option + command + up` to maximize (need to remove that keybinding from "up")
   * `control + option + command + -/=` to increase/decrease size
   * `control + option + command + n` to move window to other screen (for multiple monitors)
   * Alternative: https://github.com/eczarny/spectacle
