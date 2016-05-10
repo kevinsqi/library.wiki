@@ -28,9 +28,9 @@ Gestures:
 * Mission control: `swipe up with 3 fingers`
 * Show desktop: `spread with thumb and 3 fingers`
 
+Terminal (iTerm 2)
 
-## Terminal
-
+* To move tab ordering: `command + option + shift + [ or ]`
 * `command + n` to create new window, `command + (number)` to switch between windows
 * Switching tabs: `command + shift + left|right`
 
