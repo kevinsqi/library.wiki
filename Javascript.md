@@ -7,6 +7,12 @@
 * AirBnB style guide: https://github.com/airbnb/javascript/tree/master/react
 * React.addons.classSet https://facebook.github.io/react/docs/class-name-manipulation.html
 
+Testing
+
+* Accessing props and methods with Enzyme
+  * Props: `shallow(<MyComponent />).props().foo`
+  * Custom methods: `shallow(<MyComponent />).instance().myCustomMethod()`
+
 ### Style guide
 
 Based on Airbnb's style guide:
