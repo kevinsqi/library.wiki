@@ -1,3 +1,8 @@
+Nice npm modules for referencing configuration, testing, etc:
+
+* https://github.com/borisyankov/react-sparklines
+* https://github.com/reactjs/react-redux
+
 ## React
 
 * You can use `{' '}` to insert intentional whitespace
