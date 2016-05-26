@@ -1,5 +1,9 @@
 **bold** is recommended
 
+Phaser.io
+
+* http://phaser.io/tutorials/making-your-first-phaser-game
+
 Unity
 
 * Unity best practices (good general-purpose tips too) http://devmag.org.za/2012/07/12/50-tips-for-working-with-unity-best-practices/
