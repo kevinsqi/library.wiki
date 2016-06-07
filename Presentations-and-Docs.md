@@ -1,3 +1,7 @@
+## Keynote / OSX presentations
+
+* Use iPod touch + some remote app to control presentations?
+
 ## Google Presentations
 
 * animated gifs inside presentation using licecap
