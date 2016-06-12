@@ -1,3 +1,5 @@
+* Code presentations? https://github.com/thejameskyle/spectacle-code-slide
+
 ## Keynote / OSX presentations
 
 * Use iPod touch + some remote app to control presentations?
