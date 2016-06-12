@@ -1,6 +1,13 @@
+#### Personal sites and resumes
+
+* http://jxnblk.com/
+* http://david.tools/
+* https://zpao.com/ http://zpao.com/resume/
+
 
 #### Design examples and inspiration
 
+* Super simple landing page https://visionerapp.com
 * [Land Book](http://land-book.com/) - really good gallery of landing pages
 * [DesignModo](http://designmodo.com/startup/) - Startup landing page design framework
 * http://www.conjure.io [screenshot](http://i.imgur.com/eQdhZs4.png)
