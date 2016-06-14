@@ -4,6 +4,7 @@
 
 ## Keyboard shortcuts
 
+* Paste without formatting: `ctrl + shift + v`
 * Clone current tab
   * OSX: `command + L, command + enter`
 
