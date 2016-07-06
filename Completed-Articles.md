@@ -11,6 +11,7 @@ Unity
 
 General
 
+* Flexbox exercises http://flexboxfroggy.com/
 * React native + oauth2 https://medium.com/@jtremback/oauth-2-with-react-native-c3c7c64cbb6d
 * Machine learning https://www.youtube.com/watch?v=cKxRvEZd3Mw
 * React + redux example http://rackt.org/redux/docs/basics/UsageWithReact.html
