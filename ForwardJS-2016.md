@@ -22,3 +22,4 @@ todo
   * babel-plugin-transform-class-properties
 * parallel webpack
 * generators book?? (write your own transpiler) http://es2015generators.com/
+* redux promise middleware
