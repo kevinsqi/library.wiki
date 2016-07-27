@@ -10,6 +10,8 @@ Notes
 
 
 todo
+
+* https://facebook.github.io/react/blog/2016/07/22/create-apps-with-no-configuration.html
 * try to remember presentation/workshop format, really good
 * look into freddy's react d3 workshop (github repo?)
 * get workshop video?
