@@ -17,3 +17,4 @@ todo
 * resolving top-level src classes without ../../.. etc (see webpack config)
 * stage 2 es7 syntax `handleIncrement = () => this.setState(...)`
   * babel-plugin-transform-class-properties
+* parallel webpack
