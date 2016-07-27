@@ -6,6 +6,7 @@
 Notes
 
 * middleware because redux is pure/functional and async is inherently side-effecty
+* nonblocking fibonacci generator http://codepen.io/kevinqi/pen/wWXjxN
 
 
 todo
