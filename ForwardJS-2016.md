@@ -21,3 +21,4 @@ todo
 * stage 2 es7 syntax `handleIncrement = () => this.setState(...)`
   * babel-plugin-transform-class-properties
 * parallel webpack
+* generators book?? (write your own transpiler) http://es2015generators.com/
