@@ -6,6 +6,7 @@ https://github.com/freddyrangel/async-in-redux-workshop
   * babel-plugin-transform-class-properties
 
 try to remember presentation/workshop format, really good
+look into freddy's react d3 workshop (github repo?)
 
 todo
 * js promises
