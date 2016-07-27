@@ -11,3 +11,4 @@ look into freddy's react d3 workshop (github repo?)
 todo
 * js promises
 * vim nerdtree
+* resolving top-level src classes without ../../.. etc
