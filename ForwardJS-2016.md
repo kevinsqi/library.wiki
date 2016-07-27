@@ -14,6 +14,6 @@ todo
 * get workshop video?
 * js promises
 * vim nerdtree
-* resolving top-level src classes without ../../.. etc
+* resolving top-level src classes without ../../.. etc (see webpack config)
 * stage 2 es7 syntax `handleIncrement = () => this.setState(...)`
   * babel-plugin-transform-class-properties
