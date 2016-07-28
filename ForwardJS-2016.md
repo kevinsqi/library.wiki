@@ -26,4 +26,4 @@ todo
 
 ## Relay and GraphQL (Samer Buna)
 
-* graphqlhub.com
+* graphqlhub.com (use ctrl + space to open autocomplete options)
