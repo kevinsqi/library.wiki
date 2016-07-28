@@ -27,4 +27,38 @@ todo
 ## Relay and GraphQL (Samer Buna)
 
 * graphqlhub.com (use ctrl + space to open autocomplete options)
-* Introspective https://www.graphqlhub.com/playground?query=%7B%0A%20%20__schema%20%7B%0A%20%20%20%20queryType%20%7B%0A%20%20%20%20%20%20fields%20%7B%0A%20%20%20%20%20%20%20%20name%0A%20%20%20%20%20%20%20%20description%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%20%20types%20%7B%0A%20%20%20%20%20%20name%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D
+Introspective schema
+
+```
+{
+  __schema {
+    queryType {
+      fields {
+        name
+        description
+      }
+    }
+    types {
+      name
+    }
+  }
+}
+```
+
+Query multiple tables in one fetch
+
+```
+{
+  github {
+    user(username:"iqnivek") {
+      id
+    }
+    repo(name:"graphql", ownerUsername:"facebook") {
+      name
+      commits {
+        message
+      }
+    }
+  }
+}
+```
