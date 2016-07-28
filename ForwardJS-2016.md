@@ -23,3 +23,6 @@ todo
 * parallel webpack
 * generators book?? (write your own transpiler) http://es2015generators.com/
 * redux promise middleware
+
+## Relay and GraphQL (Samer Buna)
+
