@@ -26,7 +26,10 @@ todo
 
 ## Relay and GraphQL (Samer Buna)
 
-* graphqlhub.com (use ctrl + space to open autocomplete options)
+* graphqlhub.com
+  * use ctrl + space to open autocomplete options
+  * cmd + enter to run query
+
 Introspective schema
 
 ```
@@ -45,13 +48,19 @@ Introspective schema
 }
 ```
 
-Query multiple tables in one fetch
+Query multiple tables in one fetch, joins, n+1 REST fetching.
 
 ```
 {
   github {
     user(username:"iqnivek") {
       id
+      repos {
+        name
+        commits(limit: 3) {
+          message
+        }
+      }
     }
     repo(name:"graphql", ownerUsername:"facebook") {
       name
@@ -62,3 +71,198 @@ Query multiple tables in one fetch
   }
 }
 ```
+
+Looking at an example of graphql implemented on top of REST API: https://github.com/graphql/swapi-graphql
+
+* Clone repo, run npm install and npm start
+* Look at server logs when executing e.g.:
+
+```
+{
+  person(personID:4) {
+    name
+    birthYear
+    height
+    homeworld {
+      name
+      diameter
+      residentConnection {
+        edges {
+          node {
+            name
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+Top level operations:
+
+* `query <queryname>`
+* `mutation` (i.e. create/update/delete)
+* `subscription` (open socket for realtime applications)
+* `fragment` (reusable/composable partial queries)
+
+Passing arguments to query:
+
+```
+query TestGithub($username: String!) {
+  github {
+    user(username: $username) {
+      id
+      repos {
+        name
+        commits(limit: 3) {
+          message
+        }
+      }
+    }
+  }
+}
+
+# In query variables window
+{
+  "username": "dhh"
+}
+```
+
+Use fragments to remove duplication. Original:
+
+```
+query TestGithub($username: String!) {
+  github {
+    user(username: $username) {
+      id
+      repos {
+        name
+        commits(limit: 3) {
+          message
+        }
+      }
+    }
+    repo(name: "graphql", ownerUsername: "facebook") {
+      name
+      commits(limit: 3) {
+        message
+      }
+    }
+  }
+}
+```
+
+After:
+
+```
+query TestGithub($username: String!) {
+  github {
+    user(username: $username) {
+      id
+      repos {
+        ...RepoInfo
+      }
+    }
+    repo(name: "graphql", ownerUsername: "facebook") {
+      ...RepoInfo
+    }
+  }
+}
+
+fragment RepoInfo on GithubRepo {
+  name
+  commits {
+    message
+  }
+}
+```
+
+Aliases (which are much nicer than processing data structure)
+
+```
+{
+  company_name: company
+}
+```
+
+Conditionals ("directives"). If showAvatar starts as false, graphQL's query diffing makes it so if you flip it to true, it'll diff the difference between the two queries and only fetch avatars.
+
+```
+
+query TestGithub($showAvatar: Boolean!) {
+  // ...
+  {
+    avatar_url @include(if: $showAvatar)
+  }  
+}
+
+
+Learning graphql repo: https://github.com/samerbuna/learning-graphql (need to run with node 6)
+
+Learning resource: https://learngraphql.com/
+
+Reading queries from commandline: https://github.com/reactjscamp/learn-graphql/commit/55f52cb8ef19b469b74a17dd288cb07dde9b5dd7
+
+Use nodemon to not have to restart node server
+
+Only difference with mutations: mutations are executed serially, queries are executed in parallel.
+
+
+Look into: 
+* Postgres.app
+* Postico (GUI for postgres)
+
+Inline fragments
+
+```
+{
+  person(id: 2) {
+    id
+    lastName
+    email
+    ... on Employee {
+      id: employeeID
+    }
+    ... on Person {
+      id: personID
+    }
+  }
+}
+```
+
+Demonstrate n+1 query problem with postgres logs.
+
+How to solve the n+1 problem: "batching" (dataloader): Execute first query but DEFER nested queries until you have all of the child ids.
+
+Node querying by global ID
+
+```
+{
+  node(id: "UGVyc29uOjE=") {
+    ... on Person {
+      fullName
+    }
+  }
+}
+```
+
+Using connections for pagination
+
+```
+{
+  personConnection(first:2, after:"YXJyYXljb25uZWN0aW9uOjI=") {
+    edges {
+      node {
+        fullName
+      }
+      cursor
+    }
+  }
+}
+```
+
+Example Relay app: rjrjs.com
+
+Homework
+* Fix ordering
+* Fix what happens when invalid ids are fetched
