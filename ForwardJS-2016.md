@@ -10,6 +10,7 @@
 
 ### React Native: Learn from our mistakes (Joe Fender)
 
+* TODO try out firebase https://firebase.googleblog.com/2016/01/the-beginners-guide-to-react-native-and_84.html
 * TODO check out react native "contrib" components (e.g. Icon?)
 * TODO look into NavigatorExperimental? https://medium.com/@dabit3/first-look-react-native-navigator-experimental-9a7cf39a615b#.g2cv454th
 * Landscape mode with onLayout listener + state
