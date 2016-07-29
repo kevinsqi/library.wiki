@@ -10,6 +10,7 @@
 
 ### React Native: Learn from our mistakes (Joe Fender)
 
+* TODO check out react native "contrib" components (e.g. Icon?)
 * TODO look into NavigatorExperimental? https://medium.com/@dabit3/first-look-react-native-navigator-experimental-9a7cf39a615b#.g2cv454th
 * Landscape mode with onLayout listener + state
 
