@@ -188,14 +188,13 @@ Aliases (which are much nicer than processing data structure)
 Conditionals ("directives"). If showAvatar starts as false, graphQL's query diffing makes it so if you flip it to true, it'll diff the difference between the two queries and only fetch avatars.
 
 ```
-
 query TestGithub($showAvatar: Boolean!) {
   // ...
   {
     avatar_url @include(if: $showAvatar)
   }  
 }
-
+```
 
 Learning graphql repo: https://github.com/samerbuna/learning-graphql (need to run with node 6)
 
