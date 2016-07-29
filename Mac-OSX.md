@@ -66,6 +66,7 @@ Terminal (iTerm 2)
 
 ### Programs/utilities
 
+* Postico - GUI for postgresql
 * Use Photos app to crop with specific aspect ratios and resize images
 * iTerm2 which allows using `command + #` to switch tabs (like ubuntu)
  * Preferences -> Profiles -> General -> Working Directory: "Reuse previous session's directory" to have new tabs open previous directory
