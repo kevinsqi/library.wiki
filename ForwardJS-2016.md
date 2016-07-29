@@ -1,3 +1,17 @@
+## ForwardJS conference day (July 28)
+
+### The web meets the Virtual and Holographic worlds (Max Firtman)
+
+* Hololens is ultra cool. Aware of 3D space.
+* APIs
+  * WebBluetooth
+  * Voice transcription API - cool, experimental
+  * Adding an iframe param to make cardboard work for 3D content?
+
+### React Native: Learn from our mistakes (Joe Fender)
+
+* TODO look into NavigatorExperimental?
+
 ## Async redux (Freddy Rangel, July 27)
 
 * Slides: https://speakerdeck.com/freddyrangel
