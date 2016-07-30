@@ -1,5 +1,9 @@
 ## ForwardJS conference day (July 28)
 
+### React application architecture panel
+
+* UI component state (e.g. dropdowns) - can keep locally in component
+
 ### The web meets the Virtual and Holographic worlds (Max Firtman)
 
 * Hololens is ultra cool. Aware of 3D space.
