@@ -2,7 +2,7 @@
 
 ### React application architecture panel
 
-* Ben Alpert - better to not have abstraction than have wrong abstraction. DRY can be dangerous.
+* Ben Alpert - better to not have abstraction than have wrong abstraction. DRY can be dangerous. WET: "write everything twice".
 * Async?
   * promises + axios (common)
   * twitterguy: redux-thunk
