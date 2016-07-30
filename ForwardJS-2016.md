@@ -2,6 +2,9 @@
 
 ### React application architecture panel
 
+* Async?
+  * promises + axios
+  * Ben Alpert: problem with promises - they can't be canceled (e.g. when you switch pages). Sounds like they use relay, which has a promise interface but may not use promises under the hood?
 * UI component state (e.g. dropdowns) - can keep locally in component
   * "People are a little too scared to use state" - Ben Alpert
   * JSX was a result of having it be familiar to FB devs which had a similar tool
