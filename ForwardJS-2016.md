@@ -2,6 +2,9 @@
 
 ### React application architecture panel
 
+* twitterguy: 
+* CSS is a pain point. Solutions?
+  * "CSS is like you're riding a bike, but the bike is on fire.. everything is on fire." - Ben Alpert
 * Ben Alpert - better to not have abstraction than have wrong abstraction. DRY can be dangerous. WET: "write everything twice".
 * Async?
   * promises + axios (common)
