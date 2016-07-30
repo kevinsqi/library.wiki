@@ -3,6 +3,8 @@
 ### React application architecture panel
 
 * UI component state (e.g. dropdowns) - can keep locally in component
+  * "People are a little too scared to use state" - Ben Alpert
+  * JSX was a result of having it be familiar to FB devs which had a similar tool
 
 ### The web meets the Virtual and Holographic worlds (Max Firtman)
 
