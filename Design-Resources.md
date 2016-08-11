@@ -21,10 +21,10 @@
 
 #### Style guides
 
+* [Yelp](https://www.yelp.com/styleguide) - very good
 * [MailChimp](http://ux.mailchimp.com/patterns/)
 * [Github Primer](http://primercss.io/scaffolding/)
 * [Github Code](https://github.com/styleguide)
-* [Yelp](http://engineeringblog.yelp.com/2014/02/yelps-got-style-and-the-guide-to-back-it-up.html)
 * [Lonely Planet](http://rizzo.lonelyplanet.com/styleguide/design-elements/colours)
 * [Creating living style guides presentation](http://www.stubbornella.org/content/2013/06/05/creating-living-style-guides-to-improve-performance/)
 * [Creating style guides (a list apart)](http://alistapart.com/article/creating-style-guides)
