@@ -1,4 +1,7 @@
-[[ForwardJS 2016]]
+Current
+
+* [[Eng meeting - GraphQL]]
+* [[ForwardJS 2016]]
 
 ## Tools, process, and design
 
