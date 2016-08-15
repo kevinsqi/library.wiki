@@ -1,6 +1,6 @@
 Current
 
-* [[Eng meeting - GraphQL]]
+* [[GraphQL Postgres talk]]
 * [[ForwardJS 2016]]
 
 ## Tools, process, and design
