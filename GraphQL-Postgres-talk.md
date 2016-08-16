@@ -37,6 +37,10 @@ How clients use it - clients would be able to query the server (just look at the
 
 ## Benefits
 
+Q: What benefits might you get?
+
+A:
+
 * Declarative - good because you have guaranteed typechecked schema of what the data looks like. If the schema changes, the client will get an error right along with their query (demonstrate with GraphQLHub)
 * vs REST
   * Saves on network roundtrips when fetching complex object graphs
