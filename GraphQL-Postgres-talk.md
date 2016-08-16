@@ -27,6 +27,8 @@ Benefits:
 
 ## The server
 
+GraphQL's server can be backed by anything - a SQL database, a REST API (that's what GraphQLHub does), etc.
+
 https://github.com/iqnivek/graphql-postgres-express-demo
 
 N+1 queries? correctamundo! DataLoader. How do you think it works? How would you fix the N+1 problem on the first hit (i.e. no caching)?
