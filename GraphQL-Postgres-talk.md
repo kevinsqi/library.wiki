@@ -25,9 +25,13 @@ https://github.com/iqnivek/graphql-postgres-express-demo
 
 Remove and re-implement "set up schema" section - the juicy stuff.
 
-Okay, what's the issue with this implementation if we're fetching lots and lots of posts?
-* N+1 queries? correctamundo!
-* DataLoader. How do you think it works? How would you fix the N+1 problem on the first hit (i.e. no caching)?
+Q: what's the issue with this implementation if we're fetching lots and lots of posts?
+
+A: N+1 queries
+
+Q: okay, so there's this thing called DataLoader. How do you think it works - how would you fix the N+1 problem on the first hit (i.e. no caching)? What's the minimum number of queries you need to execute?
+
+A: batch up all the post ids first! 2 queries.
 
 How clients use it - clients would be able to query the server (just look at the query string from /graphql?query=) using the queries shown on the left.
 
