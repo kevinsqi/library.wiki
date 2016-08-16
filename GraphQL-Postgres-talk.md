@@ -25,6 +25,8 @@ https://github.com/iqnivek/graphql-postgres-express-demo
 
 N+1 queries? correctamundo! DataLoader. How do you think it works? How would you fix the N+1 problem on the first hit (i.e. no caching)?
 
+How clients use it - clients would be able to query the server (just look at the query string from /graphql?query=) using the queries shown on the left.
+
 ## Benefits
 
 * Declarative - good because you have guaranteed typechecked schema of what the data looks like. If the schema changes, the client will get an error right along with their query (demonstrate with GraphQLHub)
