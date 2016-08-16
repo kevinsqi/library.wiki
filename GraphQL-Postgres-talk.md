@@ -4,6 +4,8 @@ Don't forget to set up screensharing/screenhero for Nat
 
 Explain what GraphQL is (query language AND runtime)
 
+Declarative is good because you have guaranteed typechecked schema of what the data looks like. If the schema changes, the client will get an error right along with their query (demonstrate with GraphQLHub)
+
 Explore GraphQLHub:
 
 * Syntax
