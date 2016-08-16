@@ -21,6 +21,8 @@ GraphQL's server can be backed by anything - a SQL database, a REST API (that's 
 
 Let's build something that could be a server for a very common type of client - one with posts, comments, and each comment has username & avatar... sort of like facebook.
 
+<img src="http://i.imgur.com/ig56gv3.jpg" style="width: 200px" />
+
 https://github.com/iqnivek/graphql-postgres-express-demo
 
 Remove and re-implement "set up schema" section - the juicy stuff. You'll end up with [this query](http://localhost:3000/graphql?query=%7B%0A%20%20post(id%3A1)%20%7B%0A%20%20%20%20id%0A%20%20%20%20title%0A%20%20%7D%0A%20%20posts%20%7B%0A%20%20%20%20id%0A%20%20%20%20title%0A%20%20%20%20comments%20%7B%0A%20%20%20%20%20%20id%0A%20%20%20%20%20%20text%0A%20%20%20%20%20%20user%20%7B%0A%20%20%20%20%20%20%20%20username%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D).
