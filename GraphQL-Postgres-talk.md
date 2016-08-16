@@ -1,10 +1,11 @@
-https://github.com/iqnivek/graphql-postgres-express-demo
 
 Don't forget to set up screensharing/screenhero for Nat
 
 Explain what GraphQL is (query language AND runtime):
 
-There are two parts of GraphQL: the query language
+There are two parts of GraphQL: the query language (client) and server. First, the query language:
+
+## The query language
 
 Explore GraphQLHub:
 
@@ -21,5 +22,8 @@ Benefits:
 * Fetches only what you need
 * Saves on network roundtrips when fetching complex object graphs
 
+## The server
+
+https://github.com/iqnivek/graphql-postgres-express-demo
 
 N+1 queries? correctamundo! DataLoader. How do you think it works? How would you fix the N+1 problem on the first hit (i.e. no caching)?
