@@ -17,10 +17,13 @@ Explore GraphQLHub:
 
 Benefits:
 
-* Declarative - good because you have guaranteed typechecked schema of what the data looks like. If the schema changes, the client will get an error right along with their query (demonstrate with GraphQLHub). REST approach can be imperative because you get the data and then you have to structure it to be what you want.
+* Declarative - good because you have guaranteed typechecked schema of what the data looks like. If the schema changes, the client will get an error right along with their query (demonstrate with GraphQLHub)
+* vs REST
+  * Saves on network roundtrips when fetching complex object graphs
+  * REST usually fetches more than you need
+* vs custom, ad-hoc API endpoints
+  * Usually these need to define a custom endpoint per view - causes maintenance and larger codebase
 * Strongly typed - demonstrate validations
-* Fetches only what you need
-* Saves on network roundtrips when fetching complex object graphs
 
 ## The server
 
