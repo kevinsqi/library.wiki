@@ -4,7 +4,6 @@ Don't forget to set up screensharing/screenhero for Nat
 
 Explain what GraphQL is (query language AND runtime)
 
-Declarative is good because you have guaranteed typechecked schema of what the data looks like. If the schema changes, the client will get an error right along with their query (demonstrate with GraphQLHub)
 
 Explore GraphQLHub:
 
@@ -13,5 +12,11 @@ Explore GraphQLHub:
   * aliases
 * introspective autocomplete
 * [giphy](https://www.graphqlhub.com/playground?query=%23%20Hit%20the%20Play%20button%20above!%0A%23%20Hit%20%22Docs%22%20on%20the%20right%20to%20explore%20the%20API%0A%0A%7B%0A%20%20graphQLHub%0A%20%20giphy%20%7B%0A%09%09random(tag%3A%22javascript%22)%20%7B%0A%20%20%20%20%09id%0A%20%20%20%20%20%20url%0A%20%20%20%20%20%20images%20%7B%0A%20%20%20%20%20%20%20%20original%20%7B%0A%20%20%20%20%20%20%20%20%20%20url%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%7D%0A%20%20%09%7D%0A%20%20%20%20search(query%3A%22dat%20boi%22)%7B%0A%20%20%20%20%20%20url%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D)
+
+Benefits:
+
+* Declarative - good because you have guaranteed typechecked schema of what the data looks like. If the schema changes, the client will get an error right along with their query (demonstrate with GraphQLHub). REST approach can be imperative because you get the data and then you have to structure it to be what you want.
+* Strongly typed - demonstrate validations
+
 
 N+1 queries? correctamundo! DataLoader. How do you think it works? How would you fix the N+1 problem on the first hit (i.e. no caching)?
