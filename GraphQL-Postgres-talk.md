@@ -15,16 +15,6 @@ Explore GraphQLHub:
 * introspective autocomplete
 * [giphy](https://www.graphqlhub.com/playground?query=%23%20Hit%20the%20Play%20button%20above!%0A%23%20Hit%20%22Docs%22%20on%20the%20right%20to%20explore%20the%20API%0A%0A%7B%0A%20%20graphQLHub%0A%20%20giphy%20%7B%0A%09%09random(tag%3A%22javascript%22)%20%7B%0A%20%20%20%20%09id%0A%20%20%20%20%20%20url%0A%20%20%20%20%20%20images%20%7B%0A%20%20%20%20%20%20%20%20original%20%7B%0A%20%20%20%20%20%20%20%20%20%20url%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%7D%0A%20%20%09%7D%0A%20%20%20%20search(query%3A%22dat%20boi%22)%7B%0A%20%20%20%20%20%20url%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D)
 
-Benefits:
-
-* Declarative - good because you have guaranteed typechecked schema of what the data looks like. If the schema changes, the client will get an error right along with their query (demonstrate with GraphQLHub)
-* vs REST
-  * Saves on network roundtrips when fetching complex object graphs
-  * REST usually fetches more than you need
-* vs custom, ad-hoc API endpoints
-  * Usually these need to define a custom endpoint per view - causes maintenance and larger codebase
-* Strongly typed - demonstrate validations
-
 ## The server
 
 GraphQL's server can be backed by anything - a SQL database, a REST API (that's what GraphQLHub does), etc.
@@ -34,3 +24,13 @@ Let's build something that could be a server for a very common type of client - 
 https://github.com/iqnivek/graphql-postgres-express-demo
 
 N+1 queries? correctamundo! DataLoader. How do you think it works? How would you fix the N+1 problem on the first hit (i.e. no caching)?
+
+## Benefits
+
+* Declarative - good because you have guaranteed typechecked schema of what the data looks like. If the schema changes, the client will get an error right along with their query (demonstrate with GraphQLHub)
+* vs REST
+  * Saves on network roundtrips when fetching complex object graphs
+  * REST usually fetches more than you need
+* vs custom, ad-hoc API endpoints
+  * Usually these need to define a custom endpoint per view - causes maintenance and larger codebase
+* Strongly typed - demonstrate validations
