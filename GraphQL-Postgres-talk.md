@@ -14,6 +14,7 @@ Explore GraphQLHub:
   * aliases
 * introspective autocomplete
 * [github](https://www.graphqlhub.com/playground?query=%7B%0A%20%20github%20%7B%0A%20%20%20%20repo(name%3A%20%22react%22%2C%20ownerUsername%3A%20%22facebook%22)%20%7B%0A%20%20%20%20%20%20commits(limit%3A%205)%20%7B%0A%20%20%20%20%20%20%20%20message%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20issues(limit%3A%205)%20%7B%0A%20%20%20%20%20%20%20%20user%20%7B%0A%20%20%20%20%20%20%20%20%20%20login%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20comments%20%7B%0A%20%20%20%20%20%20%20%20%20%20body%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%20%20user(username%3A%20%22iqnivek%22)%20%7B%0A%20%20%20%20%20%20repos%20%7B%0A%20%20%20%20%20%20%09name%0A%20%20%20%20%20%20%20%20commits(limit%3A%201)%20%7B%0A%20%20%20%20%20%20%20%20%20%20message%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D)
+* Can also specify "mutations", which modify data, but won't delve into that
 
 ## The server
 
