@@ -90,7 +90,31 @@ const postType = new GraphQLObjectType({
 
 Now lets pass a limit to the number of comments for each post as an argument:
 
-
+```
+const postType = new GraphQLObjectType({
+  name: 'Post',
+  fields: {
+    title: {
+      type: GraphQLString
+    },
+    comments: {
+      type: new GraphQLList(commentType),
+      args: {
+        limit: {
+          type: GraphQLInt,
+        }
+      },
+      resolve: (obj, args) => {
+        return pgpool.query(`
+          SELECT * FROM comments
+          WHERE post_id = $1
+          LIMIT $2
+        `, [obj.id, args.limit]).then((result) => result.rows);
+      }
+    },
+  },
+});
+```
 
 You'll end up with [this query](http://localhost:3000/graphql?query=%7B%0A%20%20post(id%3A1)%20%7B%0A%20%20%20%20id%0A%20%20%20%20title%0A%20%20%7D%0A%20%20posts%20%7B%0A%20%20%20%20id%0A%20%20%20%20title%0A%20%20%20%20comments%20%7B%0A%20%20%20%20%20%20id%0A%20%20%20%20%20%20text%0A%20%20%20%20%20%20user%20%7B%0A%20%20%20%20%20%20%20%20username%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D).
 
