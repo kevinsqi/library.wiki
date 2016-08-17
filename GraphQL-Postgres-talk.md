@@ -82,6 +82,8 @@ A:
   * Usually these need to define a custom endpoint per view - causes maintenance and larger codebase
 * Strongly typed - demonstrate validations
 
+Not everything is perfect, of course. Writing the server can be hard, and performance with arbitrary queries is still a question even with DataLoader.
+
 Explain how react + relay fit into the picture (talk about subcomponents and show FB sketch).
 
 In summary, graphql is hella cool, not ready for prime time yet, but may become something in the future.
