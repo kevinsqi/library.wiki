@@ -47,3 +47,5 @@ Hardware:
 ## Other
 
 * [[Book Quotes]]
+* [[Chinese Phrases]]
+* [[Japanese Phrases]]
