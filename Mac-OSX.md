@@ -66,6 +66,7 @@ Terminal (iTerm 2)
 
 ### Programs/utilities
 
+* Paragon - driver to be able to write to NTFS drives (bought)
 * Mou - markdown editor http://25.io/mou/
 * Postico - GUI for postgresql
 * Use Photos app to crop with specific aspect ratios and resize images
