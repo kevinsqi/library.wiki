@@ -1,3 +1,4 @@
+* Use `each_with_object { |elem, hsh| }` instead of `inject({}) { |hsh, elem| }` - better way, don't have to return hsh in the block
 * Start binding.pry session on error - `bundle exec rescue rails server`
 * List of routes in rails app - http://localhost:3000/rails/info/routes
 * In concerns/presenters, using rails URL helpers: `Rails.application.routes.url_helpers.users_path(id: 6)`
