@@ -38,5 +38,10 @@ If you have an unobtrusive binding with `data-initialize=render_react_component`
 
 ## Plain Javascript
 
+* How the event loop works [talk](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
+  * Javascript runtime is single-threaded, but browser/node runtime has other tools.
+  * For browsers, setTimeout is a webapi. Waits and then puts your callback in the task queue.
+  * Event loop waits until JS stack is clear, and then takes first item in task queue.
+  * This explains setTimeout(..., 0): it waits until stack is clear
 * Use [polyglot.js](https://github.com/airbnb/polyglot.js) for javascript I18n?
 * Preserve correct datatypes when doing jQuery ajax POST by setting these options: `{ contentType: 'application/json', data: JSON.stringify(...) }`
