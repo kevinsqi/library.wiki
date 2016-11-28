@@ -36,7 +36,8 @@ If you have an unobtrusive binding with `data-initialize=render_react_component`
 
 ----
 
-## Plain Javascript
+## Vanilla Javascript
 
+* `Number.MAX_VALUE` and `Number.MIN_VALUE` for min/max possible
 * Use [polyglot.js](https://github.com/airbnb/polyglot.js) for javascript I18n?
 * Preserve correct datatypes when doing jQuery ajax POST by setting these options: `{ contentType: 'application/json', data: JSON.stringify(...) }`
