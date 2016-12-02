@@ -35,6 +35,9 @@ Terminal (iTerm 2)
 * `command + n` to create new window, `command + (number)` to switch between windows
 * Switching tabs: `command + shift + left|right`
 
+VLC:
+
+* Skip forward 10 seconds: `command + ctrl + left/right`
 
 ## Preferences
 
