@@ -38,6 +38,8 @@ If you have an unobtrusive binding with `data-initialize=render_react_component`
 
 ## Vanilla Javascript
 
+* Date manipulation
+  * Shift date by number of days: `date.setDate(date.getDate() + numDays)`
 * `Number.MAX_VALUE` and `Number.MIN_VALUE` for min/max possible
 * Use [polyglot.js](https://github.com/airbnb/polyglot.js) for javascript I18n?
 * Preserve correct datatypes when doing jQuery ajax POST by setting these options: `{ contentType: 'application/json', data: JSON.stringify(...) }`
