@@ -38,6 +38,7 @@ Terminal (iTerm 2)
 VLC:
 
 * Skip forward 10 seconds: `command + ctrl + left/right`
+* Screenshot: `command + option + s`
 
 ## Preferences
 
