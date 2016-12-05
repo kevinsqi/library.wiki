@@ -1,7 +1,7 @@
-Nice npm modules for referencing configuration, testing, etc:
+## Performance
 
-* https://github.com/borisyankov/react-sparklines
-* https://github.com/reactjs/react-redux
+* Chrome devtools: go to "..." menu, "More tools => Rendering", and enable "Paint flashing" and "Scrolling performance issues"
+
 
 ## React
 
@@ -11,6 +11,11 @@ Nice npm modules for referencing configuration, testing, etc:
 * Passing additional data args in event binding: https://facebook.github.io/react/tips/communicate-between-components.html
 * AirBnB style guide: https://github.com/airbnb/javascript/tree/master/react
 * React.addons.classSet https://facebook.github.io/react/docs/class-name-manipulation.html
+
+Nice npm modules for referencing configuration, testing, etc:
+
+* https://github.com/borisyankov/react-sparklines
+* https://github.com/reactjs/react-redux
 
 Testing
 
