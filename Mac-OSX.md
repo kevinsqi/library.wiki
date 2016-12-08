@@ -68,6 +68,7 @@ VLC:
   * USB overdrive
     * configure wheel up and wheel down
     * Make custom settings for XCode, increase scroll lines
+* Finder: go to Finder preferences, change "New finder windows show" to be home folder
 
 ### Programs/utilities
 
