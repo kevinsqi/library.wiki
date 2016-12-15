@@ -43,9 +43,3 @@ OS:
 Hardware:
 
 * [[Raspberry Pi]]
-
-## Other
-
-* [[Book Quotes]]
-* [[Chinese Phrases]]
-* [[Japanese Phrases]]
