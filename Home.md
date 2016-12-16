@@ -23,7 +23,7 @@ Web:
 * [[Rails|Rails-Tips]] - [[Ubuntu setup|Rails-Setup]], [[OSX setup|Rails-Setup-on-OSX]], [[VPS deployment|Deploying Rails to a VPS]]
 * [[Jekyll|Jekyll-Setup]]
 * [[Postgres|Postgres-Tips]]
-* [[Javascript (React, etc)|Javascript]]
+* [[Javascript]] - [[React]]
 * [[HTML/CSS|HTML-CSS]] - [[HTML Entities|HTML-Entities]]
 * [[Chrome]]
 
