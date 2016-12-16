@@ -1,3 +1,7 @@
+## Redux
+
+* [How mapStateToProps works](https://github.com/reactjs/redux/blob/master/docs/basics/UsageWithReact.md#container-components-1)
+
 ## Misc
 
 * You can use `{' '}` to insert intentional whitespace
