@@ -4,6 +4,7 @@
 
 ## Misc
 
+* Offline-first frontend approach - [use a command queue](https://news.ycombinator.com/item?id=13245647)
 * You can use `{' '}` to insert intentional whitespace
 * `<select value={this.props.value}>` will not DESELECT if this.props.value changes to `null` when the default option is `''`
 * Controlled form components: https://facebook.github.io/react/docs/forms.html
