@@ -7,8 +7,12 @@ brew install rbenv ruby-build git postgresql imagemagick redis memcached qt libx
 
 ### Keyboard shortcuts
 
-* To move files to external HD instead of copy: hold down command key while dragging
 * Hide/show dock: `command + option + d`
+
+Files:
+
+* To move files to external HD instead of copy: hold down command key while dragging
+* Selection: `command + click` to select individual files, `shift + click` to select range
 
 Text:
 
