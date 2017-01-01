@@ -55,10 +55,9 @@ VLC:
   * Use default keyboard preferences switcher (disable karabiner key repeat)
   * Key Repeat: fastest
   * Delay until repeat: 2 notches left of "short"
-* Keyboard remapping for external keyboards - https://pqrs.org/osx/karabiner/
-  * `Karabiner core settings -> Exclude devices -> Don't remap an internal keyboard`
-  * Swap winkey with option (`Change Option_L Key`: Option_L to Command_L, `Change Command_L Key`: Command_L to Option_L)
-  * Remap home/end: `Use PC Style Home/End`
+* Keyboard remapping for external keyboards
+  * [Karabiner-elements settings (post-macOS 10.12)](http://i.imgur.com/hw3nnKc.png)
+  * [Karabiner settings (OLD pre-macOS 10.12)](http://i.imgur.com/8zvoIuv.png)
 * Remove mouse acceleration - http://smoothmouse.com
   * Acceleration: "like in windows"
   * Velocity: 5th tick from the right
