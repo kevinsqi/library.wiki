@@ -1,5 +1,6 @@
 ## Redux
 
+* Learning - [official basic ajax example, reddit API](http://redux.js.org/docs/advanced/ExampleRedditAPI.html)
 * [How mapStateToProps works](https://github.com/reactjs/redux/blob/master/docs/basics/UsageWithReact.md#container-components-1)
 
 ## Misc
