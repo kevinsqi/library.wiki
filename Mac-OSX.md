@@ -46,6 +46,7 @@ VLC:
 
 ## Preferences
 
+* Show hidden files in finder: `defaults write com.apple.finder AppleShowAllFiles YES && killall Finder`
 * [Change finder search to search folder](http://osxdaily.com/2013/03/12/change-finder-search-to-look-in-current-folder-rather-than-everywhere-in-mac-os-x/)
 * Preferences > Trackpad > More Gestures
   * Disable "Swipe between pages"
