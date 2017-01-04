@@ -48,8 +48,9 @@ VLC:
 
 * Show hidden files in finder: `defaults write com.apple.finder AppleShowAllFiles YES && killall Finder`
 * [Change finder search to search folder](http://osxdaily.com/2013/03/12/change-finder-search-to-look-in-current-folder-rather-than-everywhere-in-mac-os-x/)
-* Preferences > Trackpad > More Gestures
-  * Disable "Swipe between pages"
+* Preferences > Trackpad
+  * Point & Click - disable force click
+  * More Gestures - disable "Swipe between pages"
 * ShiftIt for window snapping: https://github.com/fikovnik/ShiftIt/releases
   * `control + option + command + left/right`
   * rebind `control + option + command + up` to maximize (need to remove that keybinding from "up")
