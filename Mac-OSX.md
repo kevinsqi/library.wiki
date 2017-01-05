@@ -64,9 +64,11 @@ VLC:
 * Keyboard remapping for external keyboards
   * [Karabiner-elements settings (post-macOS 10.12)](http://i.imgur.com/hw3nnKc.png)
   * [Karabiner settings (OLD pre-macOS 10.12)](http://i.imgur.com/8zvoIuv.png)
-* Remove mouse acceleration - http://smoothmouse.com
-  * Acceleration: "like in windows"
-  * Velocity: 5th tick from the right
+* Remove mouse acceleration
+  * Use Steermouse?
+  * Smoothmouse - DEPRECATED - http://smoothmouse.com
+    * Acceleration: "like in windows"
+    * Velocity: 5th tick from the right
 * Fix mouse wheel scrolling
   * Steermouse (purchased)
     * wheel up/down: 3x (lines)
