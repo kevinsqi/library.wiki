@@ -1,3 +1,4 @@
+* [Function types](https://flowtype.org/docs/syntax.html#function-types)
 * [Type aliases](https://flowtype.org/docs/type-aliases.html)
 * ES6 arrow functions: `var identity = <T>(x: T): T => x`
 * Maybe types syntax: `var num: ?number = null`
