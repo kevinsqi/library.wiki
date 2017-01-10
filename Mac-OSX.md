@@ -41,8 +41,8 @@ Terminal (iTerm 2)
 
 Chrome:
 
-* Inspector: `command + shift + i`
-* View source: `command + shift + u`
+* Inspector: `command + option + i`
+* View source: `command + option + u`
 
 VLC:
 
