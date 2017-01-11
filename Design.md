@@ -2,6 +2,8 @@
 
 [Material design](https://material.io/guidelines/#introduction-principles)
 
+* each layer has thickness, in 3D space, casting shadows naturally
+* [nice color palette](https://material.io/guidelines/style/color.html#color-color-palette)
 
 ----
 
