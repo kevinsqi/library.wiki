@@ -51,6 +51,8 @@ VLC:
 
 ## Preferences
 
+* Sublime text
+  * Preferences > Color Scheme > Solarized (Light)
 * Chrome
   * Enable 'Warn before quitting' under Chrome menu
 * Finder
