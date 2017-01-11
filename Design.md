@@ -5,6 +5,10 @@
 * each layer has thickness, in 3D space, casting shadows naturally
 * [nice color palette](https://material.io/guidelines/style/color.html#color-color-palette)
 
+Airbnb
+
+* Uses Airshots to [preview app in any device and language](http://i.imgur.com/5HVXGqn.png)
+
 ----
 
 #### Personal sites and resumes
