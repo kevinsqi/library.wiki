@@ -7,7 +7,7 @@ Current
 
 * [[Process and Tools Playbook]]
 * [[Presentations and Docs]]
-* [[Design|Design-Resources]]
+* [[Design]]
 
 ## [[Completed articles]]
 
