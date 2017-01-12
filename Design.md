@@ -16,8 +16,7 @@ Airbnb
 
 Bootstrap 4
 
-> .h1 through .h6 classes are also available, for when you want to match the font styling of a heading but cannot use the associated HTML element.
-
+* Typography - .h1 through .h6 classes are also available, for when you want to match the font styling of a heading but cannot use the associated HTML element
 * Utilities - [spacing](https://v4-alpha.getbootstrap.com/utilities/spacing/), [border radius](https://v4-alpha.getbootstrap.com/utilities/borders/#border-radius)
 * [Display headings](https://v4-alpha.getbootstrap.com/content/typography/#display-headings)
 
