@@ -12,6 +12,8 @@ Airbnb
 [Atomic Design](http://atomicdesign.bradfrost.com/table-of-contents/)
 
 * Deprecating styles: https://github.com/salesforce-ux/sass-deprecate
+* Communicate change with changelogs
+
 
 ----
 
