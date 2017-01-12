@@ -1,5 +1,9 @@
 ## Styleguide
 
+BEM
+
+* Seems like good way to reduce nesting. See [[CSS]]
+
 [Material design](https://material.io/guidelines/#introduction-principles)
 
 * each layer has thickness, in 3D space, casting shadows naturally
