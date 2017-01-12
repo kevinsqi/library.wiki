@@ -20,7 +20,7 @@ Mobile:
 
 Web:
 
-* [[Rails|Rails-Tips]] - [[Ubuntu setup|Rails-Setup]], [[OSX setup|Rails-Setup-on-OSX]], [[VPS deployment|Deploying Rails to a VPS]]
+* [[Rails|Rails-Tips]] - [[Ubuntu setup|Rails-Setup]], [[VPS deployment|Deploying Rails to a VPS]]
 * [[Python]] - [[Flask]]
 * [[Jekyll|Jekyll-Setup]]
 * [[Postgres|Postgres-Tips]]
