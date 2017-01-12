@@ -9,6 +9,10 @@ Airbnb
 
 * Uses Airshots to [preview app in any device and language](http://i.imgur.com/5HVXGqn.png)
 
+[Atomic Design](http://atomicdesign.bradfrost.com/table-of-contents/)
+
+* Deprecating styles: https://github.com/salesforce-ux/sass-deprecate
+
 ----
 
 #### Personal sites and resumes
