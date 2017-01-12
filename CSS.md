@@ -1,9 +1,3 @@
-## BEM
-
-## OOCSS
-
-## SMACSS
-
 ## Tips
 
 * CSS protips: https://github.com/AllThingsSmitty/css-protips
@@ -18,3 +12,17 @@ text-overflow: ellipsis;
 overflow: hidden;
 white-space: nowrap;
 ```
+
+## BEM
+
+![](http://i.imgur.com/ierpgog.png)
+
+* Block - a component
+* Element - parts of a block, semantically tied to block
+* Modifier - modifies blocks or elements
+
+
+
+## OOCSS
+
+## SMACSS
