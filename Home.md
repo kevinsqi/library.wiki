@@ -30,8 +30,8 @@ Web:
 
 Tools:
 
-* [[Vim|Vim-Tips]]
-* [[Git + Github|Git]]
+* [[Vim]]
+* [[Git]]
 * [[Sublime Text]]
 * [[Photoshop|Photoshop-Tips]]
 
