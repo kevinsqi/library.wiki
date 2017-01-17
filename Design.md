@@ -3,6 +3,7 @@
 [Taking Pattern Libraries to the next level](https://www.smashingmagazine.com/taking-pattern-libraries-next-level/)
 
 * Need to show components being used in context to have a good idea of how to use (example is GE's predix system). Can also have link-outs from pattern library to representative use case pages.
+* Config for each component, defining photoshop/sketch files, etc. "For every single component, we’d additionally define a plain text “config” file with its “properties”, maybe conveniently stored as a JSON/Markdown file — this file would document all the properties and relationships of that component. Among these properties could be the tags associated with it, isolated view for the component (for QA), a link to the Dropbox-file containing the Photoshop/Sketch version of the module and people responsible for that family of components, as well as other relationships."
 
 BEM
 
