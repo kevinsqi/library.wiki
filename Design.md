@@ -1,5 +1,7 @@
 ## Styleguide
 
+[HTML semantics](http://nicolasgallagher.com/about-html-semantics-front-end-architecture/) - just agree
+
 [Taking Pattern Libraries to the next level](https://www.smashingmagazine.com/taking-pattern-libraries-next-level/)
 
 * Tips to keep it non-dead
