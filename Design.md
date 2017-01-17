@@ -1,5 +1,9 @@
 ## Styleguide
 
+[Taking Pattern Libraries to the next level](https://www.smashingmagazine.com/taking-pattern-libraries-next-level/)
+
+* Need to show components being used in context to have a good idea of how to use (example is GE's predix system). Can also have link-outs from pattern library to representative use case pages.
+
 BEM
 
 * Seems like good way to reduce nesting. See [[CSS]]
