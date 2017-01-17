@@ -35,7 +35,8 @@ Thoughts: layout vs module seems like a somewhat arbitrary distinction.
 
 Ideas
 
+* **Co-locate media query rules with the specific module it applies to, instead of having a big block of media query rules**
+* Shouldn't include nested parent-child dependencies with state (e.g. active) - [example](https://smacss.com/book/state). Just add state directly to child, to keep modules independent.
 * Avoid conditional styling based on location, e.g. `.pod { ... }; #sidebar .pod { ... }`. Instead, do something like `.pod { ... }; .pod-callout { ...}; .pod-constrained { ... }` where both instances inherit from `.pod`. [more detail](https://smacss.com/book/type-module)
 * Only states should have `!important`, and you shouldn't use it unless needed, but it can be necessary
 * If a state is module-specific, it should include module name, e.g. `is-tab-active`
-* Shouldn't include nested parent-child dependencies with state (e.g. active) - [example](https://smacss.com/book/state). Just add state directly to child, to keep modules independent.
