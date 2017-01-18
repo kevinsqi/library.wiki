@@ -10,6 +10,7 @@
 
 ## Chrome Devtools
 
+* when inspecting menu options for e.g. react-select or twitter typeahead, where you lose focus when you switch to devtools: inspect parent div, right click, and choose `Break on > Subtree modifications`. Then when you click on the input, it'll trigger a debugger which will have the menu state.
 * breakpoint on exceptions: https://developer.chrome.com/devtools/docs/javascript-debugging#pause-on-exceptions
 * use `debugger` statement instead of `console.log`
 * device mode top left icon
