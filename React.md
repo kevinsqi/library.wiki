@@ -5,6 +5,7 @@
 
 ## Misc
 
+* [Functions as child components](https://medium.com/merrickchristensen/function-as-child-components-5f3920a9ace9#.1aoj13h3x)
 * Offline-first frontend approach - [use a command queue](https://news.ycombinator.com/item?id=13245647)
 * You can use `{' '}` to insert intentional whitespace
 * `<select value={this.props.value}>` will not DESELECT if this.props.value changes to `null` when the default option is `''`
