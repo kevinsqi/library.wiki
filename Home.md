@@ -25,7 +25,8 @@ Web:
 * [[Jekyll|Jekyll-Setup]]
 * [[Postgres|Postgres-Tips]]
 * [[Javascript]] - [[React]], [[Flow]]
-* [[HTML]], [[CSS]]
+* [[HTML]]
+* [[CSS]]
 * [[Chrome]]
 
 Tools:
