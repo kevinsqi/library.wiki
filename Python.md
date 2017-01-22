@@ -1,3 +1,5 @@
 ## Python
 
+* [Python gotchas](http://docs.python-guide.org/en/latest/writing/gotchas/)
+  * Use `functools.partial` when iteratively generating functions
 * [Decorator basics](https://realpython.com/blog/python/primer-on-python-decorators/) and [advanced usage](http://stackoverflow.com/a/1594484/341512)
