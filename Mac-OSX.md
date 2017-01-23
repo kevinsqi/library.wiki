@@ -51,6 +51,7 @@ VLC:
 
 ## Preferences
 
+* SSH - [fix prompt for SSH password](https://github.com/jirsbek/SSH-keys-in-macOS-Sierra-keychain#solutions)
 * Sublime text
   * Preferences > Color Scheme > Solarized (Light)
 * Chrome
