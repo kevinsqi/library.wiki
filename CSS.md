@@ -13,6 +13,10 @@ overflow: hidden;
 white-space: nowrap;
 ```
 
+# CSS architecture
+
+* CSS namespaces http://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/
+
 ## BEM
 
 ![](http://i.imgur.com/ierpgog.png)
