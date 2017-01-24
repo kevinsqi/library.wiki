@@ -1,1 +1,7 @@
-* Learning - [microblog tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
+## Tips
+
+* Print debugging works, use [vars(obj)](https://docs.python.org/2/library/functions.html#vars) to inspect an object. Can format bigger dicts with [json.dumps](https://docs.python.org/2/library/json.html)
+
+## Learning
+
+* [microblog tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
