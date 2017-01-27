@@ -1,0 +1,1 @@
+* Use Kitematic to look at logs of each individual container
