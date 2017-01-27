@@ -1,5 +1,9 @@
+* Deleting cookies - click on the thing left of the URL
+
 ## Extensions
 
+* Page ruler
+* Google analytics debugger
 * Stylish extension - use it to prototype different CSS themes
 
 ## Keyboard shortcuts
