@@ -22,15 +22,15 @@ Web:
 
 * [[Rails|Rails-Tips]] - [[Ubuntu setup|Rails-Setup]], [[VPS deployment|Deploying Rails to a VPS]]
 * [[Python]] - [[Flask]]
-* [[Jekyll|Jekyll-Setup]]
 * [[Postgres|Postgres-Tips]]
 * [[Javascript]] - [[React]], [[Flow]]
 * [[HTML]]
 * [[CSS]]
-* [[Chrome]]
 
 Tools:
 
+* [[Docker]]
+* [[Chrome]]
 * [[Vim]]
 * [[Git]]
 * [[Sublime Text]]
