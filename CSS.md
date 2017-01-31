@@ -16,7 +16,11 @@ white-space: nowrap;
 ## CSS architecture
 
 * CSS namespaces (good) http://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/
-* Spacing https://medium.com/eightshapes-llc/space-in-design-systems-188bcbae0d62#.50t8f3y9m
+### Spacing
+
+https://medium.com/eightshapes-llc/space-in-design-systems-188bcbae0d62#.50t8f3y9m
+
+* Scale spacing options nonlinearly
 
 ### BEM
 
