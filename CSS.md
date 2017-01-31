@@ -53,6 +53,7 @@ Ideas
 
 ## Styleguide
 
+[Solid by Buzzfeed](http://solid.buzzfeed.com/) - really good styleguide example. Uses responsive utility classes extensively, well thought out categories and organization.
 
 [US Web Design Standards](https://standards.usa.gov/) - great accessibility considerations for all different kinds of elements (aria, scope/role)
 
