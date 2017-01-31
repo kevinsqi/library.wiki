@@ -49,7 +49,9 @@ Ideas
 
 ## Styleguide
 
-[US Web Design Standards](https://standards.usa.gov/) - some nice accessibility considerations (aria, scope/role)
+[Overview on how to distribute a styleguide](https://medium.com/@marcelosomers/chasing-the-holy-grail-bbc0b7cce365#.z772a46jk) - useful
+
+[US Web Design Standards](https://standards.usa.gov/) - great accessibility considerations for all different kinds of elements (aria, scope/role)
 
 [HTML semantics](http://nicolasgallagher.com/about-html-semantics-front-end-architecture/) - just agree
 
