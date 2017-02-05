@@ -15,10 +15,21 @@ white-space: nowrap;
 
 ## CSS architecture
 
+Articles
+
 * List of parts of a styleguide https://medium.com/eightshapes-llc/picking-parts-products-people-a06721e81742#.x440297wl
 * CSS namespaces (good) http://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/
 * Spacing https://medium.com/eightshapes-llc/space-in-design-systems-188bcbae0d62#.50t8f3y9m
   * Scale spacing options nonlinearly
+
+Tips
+
+* Use separate files for each component
+* Avoid deep nesting - create new namespaced classes instead
+* Use content-independent classnames when possible - avoid creating classnames that are coupled to the content of the component (e.g. "doctor-card") unless needed, since it prevents reusability [(source)](http://nicolasgallagher.com/about-html-semantics-front-end-architecture/)
+* Use a prefix of `js-` in front of classes which are purely JS hooks and have no associated styling [(source)](http://nicolasgallagher.com/about-html-semantics-front-end-architecture/)
+* Put media query rules alongside the components they apply to (colocation), instead of having a big block of media query rules that applies to multiple components. This means you'll redeclare the media query multiple times, but that's okay. [(source)](https://smacss.com/book/state)
+* To size block-level content, make content 100% width and use grid wrapper to constrain size
 
 ### BEM
 
