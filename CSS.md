@@ -53,6 +53,14 @@ Ideas
 * Only states should have `!important`, and you shouldn't use it unless needed, but it can be necessary
 * If a state is module-specific, it should include module name, e.g. `is-tab-active`
 
+### A case for non-semantic, reusable CSS
+
+* moves complexity/semantics to html, but it's composable and reusable
+  * can use react components to deduplicate html structures
+* it's the approach that bootstrap takes, and basscss, and many others - it definitely works for larger systems in a general way
+* word-processor/squarespace point of view - each section of text-align-center is manually done
+* using @extend is fine, but you still have to create new names for everything - a lot of the time you won't need those abstractions. you may have wrapper divs sometimes. but much fewer named divs
+  * think of nonsemantic divs as anonymous (unnamed) functions
 
 ## Styleguide
 
