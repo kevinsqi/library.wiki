@@ -15,12 +15,10 @@ white-space: nowrap;
 
 ## CSS architecture
 
+* List of parts of a styleguide https://medium.com/eightshapes-llc/picking-parts-products-people-a06721e81742#.x440297wl
 * CSS namespaces (good) http://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/
-### Spacing
-
-https://medium.com/eightshapes-llc/space-in-design-systems-188bcbae0d62#.50t8f3y9m
-
-* Scale spacing options nonlinearly
+* Spacing https://medium.com/eightshapes-llc/space-in-design-systems-188bcbae0d62#.50t8f3y9m
+  * Scale spacing options nonlinearly
 
 ### BEM
 
