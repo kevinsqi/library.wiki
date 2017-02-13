@@ -1,5 +1,6 @@
 ## Python
 
+* Creating a new dict with d2 extending d1: `dict(d1, **d2)`
 * [args and kwargs](http://stackoverflow.com/questions/3394835/args-and-kwargs)
 * [Python gotchas](http://docs.python-guide.org/en/latest/writing/gotchas/)
   * Use `functools.partial` when iteratively generating functions
