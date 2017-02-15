@@ -1,0 +1,1 @@
+* Curl POST requests: `curl -d "param1=value1&param2=value2" https://example.com/resource.cgi`
