@@ -26,6 +26,7 @@ Web:
 * [[Javascript]] - [[React]], [[Flow]]
 * [[HTML]]
 * [[CSS]]
+* [[Performance]]
 
 Tools:
 
