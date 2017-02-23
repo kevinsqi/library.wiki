@@ -27,6 +27,7 @@ Web:
 * [[HTML]]
 * [[CSS]]
 * [[Performance]]
+* [[SEO]]
 
 Tools:
 
