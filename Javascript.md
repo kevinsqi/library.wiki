@@ -8,6 +8,7 @@
 
 ## Other
 
+* Filter objects with underscore with `_.pick(obj, function(value, key) { return key !== 'unwantedKey' })`
 * Date manipulation
   * Shift date by number of days: `date.setDate(date.getDate() + numDays)`
 * `Number.MAX_VALUE` and `Number.MIN_VALUE` for min/max possible
