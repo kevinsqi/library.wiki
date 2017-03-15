@@ -1,5 +1,6 @@
 ## Python
 
+* generator expressions - `(x*2 for x in range(256))`
 * collections.namedtuple
 * Set declaration: like dict but without values, `{ 'abc', 'def', 'ghi' }`
 * Creating a new dict with d2 extending d1: `dict(d1, **d2)`
