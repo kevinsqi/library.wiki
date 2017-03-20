@@ -1,5 +1,6 @@
 ## Python
 
+* use @property decorator to cache instance method computations on classes
 * generator expressions - `(x*2 for x in range(256))`
 * collections.namedtuple
 * Set declaration: like dict but without values, `{ 'abc', 'def', 'ghi' }`
