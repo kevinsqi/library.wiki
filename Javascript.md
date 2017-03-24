@@ -8,6 +8,7 @@
 
 ## Other
 
+* Use `_.debounce` to limit calls within a timeframe
 * Filter objects with underscore with `_.pick(obj, function(value, key) { return key !== 'unwantedKey' })`
 * Date manipulation
   * Shift date by number of days: `date.setDate(date.getDate() + numDays)`
