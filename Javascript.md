@@ -8,6 +8,7 @@
 
 ## Other
 
+* Since calling preventDefault() on a touchstart or the first touchmove event of a series prevents the corresponding mouse events from firing, it's common to call preventDefault() on touchmove rather than touchstart
 * Use `_.debounce` to limit calls within a timeframe
 * Filter objects with underscore with `_.pick(obj, function(value, key) { return key !== 'unwantedKey' })`
 * Date manipulation
