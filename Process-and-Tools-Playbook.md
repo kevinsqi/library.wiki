@@ -1,3 +1,5 @@
+* use hackerone to find security issues
+
 * http://playbook.samaltman.com/
 * http://playbook.thoughtbot.com
 * http://stackshare.io/stacks
