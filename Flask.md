@@ -1,5 +1,6 @@
 ## Tips
 
+* jinja if after statement syntax: `{{ 'some-value' if condition }}`
 * Print debugging works, use [vars(obj)](https://docs.python.org/2/library/functions.html#vars) to inspect an object. Can format bigger dicts with [json.dumps](https://docs.python.org/2/library/json.html)
 
 ## Learning
