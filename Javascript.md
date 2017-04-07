@@ -8,6 +8,7 @@
 
 ## Other
 
+* Can wrap switch case statements in brackets (`case 'foo': { ... }`) to have block scoped variables in ES6
 * Promises can be chained on even after the original async request is completed, and they'll execute immediately. Useful for implementing e.g. queued analytics tracking.
 * Since calling preventDefault() on a touchstart or the first touchmove event of a series prevents the corresponding mouse events from firing, it's common to call preventDefault() on touchmove rather than touchstart
 * Use `_.debounce` to limit calls within a timeframe
