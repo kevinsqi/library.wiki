@@ -1,4 +1,7 @@
+
 * Deleting cookies - click on the thing left of the URL
+
+
 
 ## Extensions
 
@@ -19,3 +22,7 @@
 * use `debugger` statement instead of `console.log`
 * device mode top left icon
 * right click console.log object, "store as global variable"!!!
+
+## Safari
+
+* Making screen width narrower with responsive design mode: https://apple.stackexchange.com/a/278235/149027
