@@ -1,0 +1,1 @@
+* Use "sense" chrome plugin to interactively test queries.
