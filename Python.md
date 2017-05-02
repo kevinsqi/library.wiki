@@ -1,5 +1,6 @@
 ## Python
 
+* Use `attr.asdict(classInstance)` to convert class properties to a dict
 * Use `nosetests --nocapture` to have print statements printed out immediately in tests
 * `@mock.patch('www.features.whatever', return_value=TEST_CODES)` shorthand
 * use @property decorator to cache instance method computations on classes
