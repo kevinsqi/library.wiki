@@ -1,5 +1,6 @@
 ## Python
 
+* Use unittest.mock.PropertyMock to mock class @property methods https://docs.python.org/3/library/unittest.mock.html#unittest.mock.PropertyMock
 * Getting stacktrace from exception: http://stackoverflow.com/a/4564595/341512
 * Use `attr.asdict(classInstance)` to convert class properties to a dict
 * Use `nosetests --nocapture` to have print statements printed out immediately in tests
