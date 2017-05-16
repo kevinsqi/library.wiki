@@ -1,6 +1,6 @@
 ## Tips
 
-* Nice-looking diagonal linear gradients, e.g. `background: linear-gradient(to bottom right, red, yellow)`
+* Nice-looking diagonal linear gradients, e.g. `background: linear-gradient(to right top, #944492 0%, #d96275 100%)`
 * CSS protips: https://github.com/AllThingsSmitty/css-protips
   * adding border skipping last child: `ul li:not(:last-child) { border: ... }`
 * Use rem instead of em for spacing (it's independent of current element font size)
