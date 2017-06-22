@@ -1,5 +1,6 @@
 ## Python
 
+* Request sessions for TCP connection pooling: http://docs.python-requests.org/en/master/user/advanced/
 * Python test discovery (*_test, test_*, etc): https://docs.pytest.org/en/latest/goodpractices.html#test-discovery
 * Use unittest.mock.PropertyMock to mock class @property methods https://docs.python.org/3/library/unittest.mock.html#unittest.mock.PropertyMock
 * Getting stacktrace from exception: http://stackoverflow.com/a/4564595/341512
