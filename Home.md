@@ -1,5 +1,6 @@
 Current
 
+* Use ngrok to expose a localhost service to the public web
 * [[GraphQL Postgres talk]]
 * [[ForwardJS 2016]]
 
