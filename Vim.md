@@ -1,3 +1,4 @@
+* Regex capture groups: need to escape the parens - `%s/\(.*\)/\1/g`
 * Search and replace with interactive confirmation prompts: `%s/old/new/gc`
 * yank in: put cursor within a quote-delimited (or other delimited) hunk, and do `yi"` (or `yi<delimiter>`) to grab text between delimiters
 * Copy and pasting from terminal: `ctrl+shift+c`, `ctrl+shift+v`
