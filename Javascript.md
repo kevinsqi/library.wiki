@@ -1,3 +1,7 @@
+## Mocha
+
+* Use `describe.only('...')` and `it.only('...')` to run individual tests in a suite
+
 ## Reference
 
 [Interview reference](https://github.com/iqnivek/interviews/wiki/Javascript)
