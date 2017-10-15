@@ -1,3 +1,4 @@
+* To edit another file in the same directory as the current file: in command mode (after typing a colon), type Ctrl-R then % to insert the name of the current file. The inserted name can then be edited to create a similar name.
 * Regex capture groups: need to escape the parens - `%s/\(.*\)/\1/g`
 * Search and replace with interactive confirmation prompts: `%s/old/new/gc`
 * yank in: put cursor within a quote-delimited (or other delimited) hunk, and do `yi"` (or `yi<delimiter>`) to grab text between delimiters
