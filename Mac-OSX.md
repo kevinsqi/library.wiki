@@ -56,6 +56,8 @@ iTerm2:
 
 ## Preferences
 
+* Copied
+  * Preferences -> Interface -> Tone = None
 * iTerm2
   * Preferences -> Profiles -> General -> Working Directory: "Reuse previous session's directory" to have new tabs open previous directory
   * Preferences -> Profiles -> Terminal -> Silence bell
