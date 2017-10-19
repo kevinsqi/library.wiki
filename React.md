@@ -5,6 +5,7 @@
 
 ## Misc
 
+* Useful article on higher order components: https://reactjs.org/docs/higher-order-components.html
 * [Functions as child components](https://medium.com/merrickchristensen/function-as-child-components-5f3920a9ace9#.1aoj13h3x) pattern
 * Offline-first frontend approach - [use a command queue](https://news.ycombinator.com/item?id=13245647)
 * You can use `{' '}` to insert intentional whitespace
