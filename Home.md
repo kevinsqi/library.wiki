@@ -4,6 +4,11 @@ Current
 * [[GraphQL Postgres talk]]
 * [[ForwardJS 2016]]
 
+Opinions
+
+* Monolith first: https://news.ycombinator.com/item?id=14778685
+* Write tests, not too many, mostly integration: https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c
+
 ## Tools, process, and design
 
 * [[Process and Tools Playbook]]
