@@ -7,6 +7,7 @@ brew install rbenv ruby-build git postgresql imagemagick redis memcached qt libx
 
 ### Keyboard shortcuts
 
+* Use `cmd + ctrl + shift + 4` (instead of usual `cmd + shift + 4`) to screenshot and copy to clipboard, and then you can `cmd + v` to paste directly into github/slack
 * Hide/show dock: `command + option + d`
 
 Files:
