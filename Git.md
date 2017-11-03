@@ -7,5 +7,6 @@
 
 ## Github
 
+* Use `?ts=2` to change tabs from 8 spaces to 2
 * Use "split" diff in PR diff views
 * Ignore whitespace with `?w=1`
