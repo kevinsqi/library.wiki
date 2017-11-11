@@ -19,6 +19,10 @@ Opinions
 
 ## Development
 
+Machine learning:
+
+* [[Machine learning]]
+
 Mobile:
 
 * [[iOS Development]] - [[iOS Learning]]
