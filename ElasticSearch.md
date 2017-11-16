@@ -10,6 +10,8 @@ Term filter
 }
 ```
 
+Can also do nested stuff if it's not a nested field, using e.g. "subobject.facility_slug"
+
 Multiple term filters
 
 ```
