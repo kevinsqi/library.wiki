@@ -20,12 +20,5 @@
 
 ## Virtual environment setup
 
-```
-pip3.6 install --user pipenv
-```
-
-```
-pipenv install numpy
-```
-
 http://docs.python-guide.org/en/latest/dev/virtualenvs/
+https://realpython.com/blog/python/python-virtual-environments-a-primer/
