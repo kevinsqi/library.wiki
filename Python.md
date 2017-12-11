@@ -24,4 +24,8 @@
 pip3.6 install --user pipenv
 ```
 
+```
+pipenv install numpy
+```
+
 http://docs.python-guide.org/en/latest/dev/virtualenvs/
