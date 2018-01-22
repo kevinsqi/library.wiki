@@ -2,6 +2,7 @@
 
 ```
 brew install the_silver_searcher
+brew install fzf
 brew install rbenv ruby-build git postgresql imagemagick redis memcached qt libxml2
 ```
 
