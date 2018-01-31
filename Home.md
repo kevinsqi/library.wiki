@@ -1,8 +1,6 @@
 Current
 
 * Use ngrok to expose a localhost service to the public web
-* [[GraphQL Postgres talk]]
-* [[ForwardJS 2016]]
 
 Opinions
 
@@ -33,13 +31,14 @@ Web:
 * [[Rails|Rails-Tips]] - [[Ubuntu setup|Rails-Setup]], [[VPS deployment|Deploying Rails to a VPS]]
 * [[Python]] - [[Flask]]
 * [[Postgres|Postgres-Tips]]
-* [[Javascript]] - [[React]], [[Flow]]
+* [[Javascript]] - [[React]], [[Flow]], [[ForwardJS 2016]]
 * [[HTML]]
 * [[CSS]]
 * [[Performance]]
 * [[SEO]]
 * [[Docker]]
 * [[ElasticSearch]]
+* GraphQL - [[GraphQL Postgres talk]]
 
 Tools:
 
