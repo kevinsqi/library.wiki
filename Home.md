@@ -1,5 +1,6 @@
 Current
 
+* Use [Carbon](https://carbon.now.sh/?bg=rgba(171,%20184,%20195,%201)&t=seti&l=auto&ds=true&wc=true&wa=true&pv=48px&ph=32px&ln=false) to create code screenshots
 * Use ngrok to expose a localhost service to the public web
 
 Opinions
