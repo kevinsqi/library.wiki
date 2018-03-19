@@ -6,5 +6,6 @@
 
 ## Learning
 
+* SQLAlchemy: http://docs.sqlalchemy.org/en/latest/orm/tutorial.html
 * SQLAlchemy ORM: https://auth0.com/blog/sqlalchemy-orm-tutorial-for-python-developers/
 * [microblog tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
