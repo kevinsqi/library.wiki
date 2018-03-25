@@ -1,3 +1,4 @@
+* Creating user/database from fresh install: https://www.codementor.io/engineerapart/getting-started-with-postgresql-on-mac-osx-are8jcopb
 * Use Postico if GUI is needed (i.e. for fast prototyping)
 * Group/order by first column: `GROUP BY 1`, `ORDER BY 1`
 * Window functions: `MAX(created_at) OVER (PARTITION BY user_id) as max_created_at`
