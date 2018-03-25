@@ -1,0 +1,1 @@
+Configuring a github pages site with custom domain in Google domains: https://i.imgur.com/oJMHORP.png
