@@ -40,6 +40,7 @@ Web:
 * [[Docker]]
 * [[ElasticSearch]]
 * GraphQL - [[GraphQL Postgres talk]]
+* [[DNS]]
 
 Tools:
 
