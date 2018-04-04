@@ -1,5 +1,6 @@
 ## Tips
 
+* SQLAlchemy - ondelete cascade https://stackoverflow.com/a/38770040/341512
 * SQLAlchemy - tell if an object has been committed or not: `from sqlalchemy import inspect` and `inspect(obj).persistent`
 * With python3, use `print(..., flush=True)` if print statements aren't being flushed to server logs
 * jinja if after statement syntax: `{{ 'some-value' if condition }}`
