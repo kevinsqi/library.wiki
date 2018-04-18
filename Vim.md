@@ -1,3 +1,4 @@
+* Use [vim-commentary](https://vimawesome.com/plugin/commentary-vim) `gcc` to toggle line comment, visual mode `gc` to comment block
 * `:Gbrowse` to open current file on github.com
 * Modern vim tools: https://statico.github.io/vim3.html
 * To edit another file in the same directory as the current file: in command mode (after typing a colon), type Ctrl-R then % to insert the name of the current file. The inserted name can then be edited to create a similar name.
