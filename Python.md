@@ -1,5 +1,6 @@
 ## Python
 
+* Data structures: `from typing import namedtuple`, `from enum import Enum`
 * pytest replacement for setup/teardown with fixtures: https://stackoverflow.com/a/39401087/341512
 * Request sessions for TCP connection pooling: http://docs.python-requests.org/en/master/user/advanced/
 * Python test discovery (*_test, test_*, etc): https://docs.pytest.org/en/latest/goodpractices.html#test-discovery
