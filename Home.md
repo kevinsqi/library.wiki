@@ -5,6 +5,7 @@ Current
 
 Tools
 
+* Use nwb for creating react npm packages: https://github.com/insin/nwb
 * Bundlephobia for npm package sizes: https://bundlephobia.com/result?p=react-circular-progressbar@0.4.1
 * Use [Carbon](https://carbon.now.sh/?bg=rgba(171,%20184,%20195,%201)&t=seti&l=auto&ds=true&wc=true&wa=true&pv=48px&ph=32px&ln=false) to create code screenshots
 * Use ngrok to expose a localhost service to the public web
