@@ -4,6 +4,7 @@
 
 ## Other
 
+* Use `npx` instead of `npm install -g` (e.g. for create-react-app)
 * Converting old modules to being importable using imports-loader and exports-loader: https://medium.com/webpack/how-to-cope-with-broken-modules-in-webpack-4c0427fb23a
 * Mocha - Use `describe.only('...')` and `it.only('...')` to run individual tests in a suite
 * Perf in Chrome devtools: go to "..." menu, "More tools => Rendering", and enable "Paint flashing" and "Scrolling performance issues"
