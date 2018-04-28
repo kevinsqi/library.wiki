@@ -5,7 +5,7 @@ Current
 
 Tools
 
-* Use nwb for creating react npm packages: https://github.com/insin/nwb `nwb new react-component my-component
+* Creating new react npm libs: use nwb, or https://stackoverflow.com/a/43916281/341512
 `
 * Bundlephobia for npm package sizes: https://bundlephobia.com/result?p=react-circular-progressbar@0.4.1
 * Use [Carbon](https://carbon.now.sh/?bg=rgba(171,%20184,%20195,%201)&t=seti&l=auto&ds=true&wc=true&wa=true&pv=48px&ph=32px&ln=false) to create code screenshots
