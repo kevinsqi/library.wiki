@@ -11,8 +11,10 @@ Tools
 * Use [Carbon](https://carbon.now.sh/?bg=rgba(171,%20184,%20195,%201)&t=seti&l=auto&ds=true&wc=true&wa=true&pv=48px&ph=32px&ln=false) to create code screenshots
 * Use ngrok to expose a localhost service to the public web
 
-Opinions
+Architecture:
 
+* Dependency injection allows easier testing, don't have to mock a complex structure
+* Open/closed principle, want to be able to "close" a class and just extend its behavior (e.g. Reconciliation class) https://en.wikipedia.org/wiki/Open/closed_principle
 * Monolith first: https://news.ycombinator.com/item?id=14778685
 * Write tests, not too many, mostly integration: https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c
 
