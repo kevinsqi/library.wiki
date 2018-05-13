@@ -5,7 +5,7 @@ Current
 
 Tools
 
-* Demo interactive shell sessions with asciicast: https://asciinema.org/
+* Demo interactive shell sessions with asciicinema: https://asciinema.org/
 * Creating new react npm libs: use nwb, or https://stackoverflow.com/a/43916281/341512
 `
 * Bundlephobia for npm package sizes: https://bundlephobia.com/result?p=react-circular-progressbar@0.4.1
