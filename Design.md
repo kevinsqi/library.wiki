@@ -23,6 +23,7 @@
 
 #### Style guides
 
+* [Awesome design systems](https://github.com/component-driven/awesome-list)
 * [Yelp](https://www.yelp.com/styleguide) - very good
 * [MailChimp](http://ux.mailchimp.com/patterns/)
 * [Github Primer](http://primercss.io/scaffolding/)
