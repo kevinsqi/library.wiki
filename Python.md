@@ -26,3 +26,13 @@
 
 http://docs.python-guide.org/en/latest/dev/virtualenvs/
 https://realpython.com/blog/python/python-virtual-environments-a-primer/
+
+## Utilities
+
+```python
+def flatten_list(list_of_lists) -> List[any]:
+    """Given a list of nested lists, returns a flattened list (one level of flattening).
+    Example: flatten_list([[1, 2], [3]]) => [1, 2, 3]
+    """
+    return list(itertools.chain.from_iterable(list_of_lists))
+```
