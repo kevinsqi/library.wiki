@@ -1,3 +1,4 @@
+* **To copy into system clipboard, select text with visual mode and then type `"+y"`** https://stackoverflow.com/a/7747906/341512
 * Use [vim-commentary](https://vimawesome.com/plugin/commentary-vim) `gcc` to toggle line comment, visual mode `gc` to comment block
 * `:Gbrowse` to open current file on github.com
 * Modern vim tools: https://statico.github.io/vim3.html
