@@ -43,7 +43,7 @@ Web:
 * [[Rails|Rails-Tips]] - [[Ubuntu setup|Rails-Setup]], [[VPS deployment|Deploying Rails to a VPS]]
 * [[Python]] - [[Flask]]
 * [[Postgres|Postgres-Tips]]
-* [[Javascript]] - [[React]], [[Express]], [[Flow]], [[ForwardJS 2016]]
+* [[Javascript]] - [[React]], [[React Libs]], [[Express]], [[Flow]], [[ForwardJS 2016]]
 * [[HTML]]
 * [[CSS]]
 * [[Performance]]
