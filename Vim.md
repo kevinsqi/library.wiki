@@ -1,3 +1,4 @@
+* To replace selected search matches from `*`, do `%s//newtext/g` which uses last searched pattern https://www.reddit.com/r/vim/comments/19sm9v/replace_all_instances_of_currently_highlighted/
 * **To copy into system clipboard, select text with visual mode and then type `"+y"`** https://stackoverflow.com/a/7747906/341512
 * Use [vim-commentary](https://vimawesome.com/plugin/commentary-vim) `gcc` to toggle line comment, visual mode `gc` to comment block
 * **`:Gbrowse` to open current file on github.com**
