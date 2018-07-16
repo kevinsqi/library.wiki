@@ -5,6 +5,7 @@ Current
 
 Tools
 
+* Color picker http://www.flatuicolorpicker.com/
 * Demo interactive shell sessions with asciicinema: https://asciinema.org/
 * Creating new react npm libs: use nwb, or https://stackoverflow.com/a/43916281/341512
 `
