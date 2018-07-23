@@ -1,6 +1,6 @@
 ## Python
 
-* Use SimpleNamespace as a lightweight NamedTuple?
+* Use namedtuple
 * Patching decorators: http://alexmarandon.com/articles/python_mock_gotchas/#patching-decorators
 * Virtual environment setup: https://github.com/iqnivek/library/wiki/Python-environment-setup
 * Sharing test fixtures across test directories: https://gist.github.com/peterhurford/09f7dcda0ab04b95c026c60fa49c2a68
