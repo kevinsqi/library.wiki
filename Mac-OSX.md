@@ -54,6 +54,8 @@ iTerm2:
 
 ## Preferences
 
+* 1Password
+  * In preferences, disable `cmd + \` shortcut, conflicts with gmail/docs
 * Copied
   * Preferences -> Interface -> Tone = None
 * iTerm2
