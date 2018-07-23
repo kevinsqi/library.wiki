@@ -101,6 +101,7 @@ iTerm2:
 
 ### Programs/utilities
 
+* White Noise Lite - white noise app
 * fzf - command line ctrlp
 * **Paragon** - driver to be able to write to NTFS drives (bought)
 * MacDown - markdown editor http://macdown.uranusjr.com/
