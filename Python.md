@@ -1,5 +1,6 @@
 ## Python
 
+* Unicode and encoding reference https://docs.python.org/3/howto/unicode.html
 * Use namedtuple
 * Patching decorators: http://alexmarandon.com/articles/python_mock_gotchas/#patching-decorators
 * Virtual environment setup: https://github.com/iqnivek/library/wiki/Python-environment-setup
