@@ -1,5 +1,6 @@
 Current
 
+* How JSX works https://jasonformat.com/wtf-is-jsx/
 * Healthcare data reference: http://rohtas.space/2018-05-25-hackers-guide-to-healthcare-data
 * Meta: https://github.com/sindresorhus/awesome
 * [[Public speaking]]
