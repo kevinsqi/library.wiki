@@ -73,7 +73,8 @@ iTerm2:
 * Preferences > Trackpad
   * Point & Click - disable force click
   * More Gestures - disable "Swipe between pages"
-* ShiftIt for window snapping: https://github.com/fikovnik/ShiftIt/releases
+* Magnet for window snapping
+* **OLD** ShiftIt for window snapping: https://github.com/fikovnik/ShiftIt/releases
   * `control + option + command + left/right`
   * rebind `control + option + command + up` to maximize (need to remove that keybinding from "up")
   * `control + option + command + -/=` to increase/decrease size
