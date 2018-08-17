@@ -1,5 +1,6 @@
 ## Python
 
+* Use `pytest --tb=short` to avoid huge pytest output dumps
 * Unicode and encoding reference https://docs.python.org/3/howto/unicode.html
 * Use namedtuple
 * Patching decorators: http://alexmarandon.com/articles/python_mock_gotchas/#patching-decorators
@@ -8,7 +9,7 @@
 * Data structures: `from typing import namedtuple`, `from enum import Enum`
 * pytest replacement for setup/teardown with fixtures: https://stackoverflow.com/a/39401087/341512
 * Request sessions for TCP connection pooling: http://docs.python-requests.org/en/master/user/advanced/
-* Python test discovery (*_test, test_*, etc): https://docs.pytest.org/en/latest/goodpractices.html#test-discovery
+* Python test discovery (`*_test`, `test_*`, etc): https://docs.pytest.org/en/latest/goodpractices.html#test-discovery
 * Use unittest.mock.PropertyMock to mock class @property methods https://docs.python.org/3/library/unittest.mock.html#unittest.mock.PropertyMock
 * Getting stacktrace from exception: http://stackoverflow.com/a/4564595/341512
 * Use `attr.asdict(classInstance)` to convert class properties to a dict
