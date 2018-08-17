@@ -1,6 +1,6 @@
 ## Python
 
-* Use `pytest --tb=short` to avoid huge pytest output dumps
+* Use `pytest --tb=native` to avoid huge pytest output dumps, and `pytest -x` to go one at a time
 * Unicode and encoding reference https://docs.python.org/3/howto/unicode.html
 * Use namedtuple
 * Patching decorators: http://alexmarandon.com/articles/python_mock_gotchas/#patching-decorators
