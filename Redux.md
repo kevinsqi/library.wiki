@@ -1,0 +1,1 @@
+* Redux best practices - https://reactrocket.com/post/react-redux-optimization/
