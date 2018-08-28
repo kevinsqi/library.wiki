@@ -74,6 +74,8 @@ iTerm2:
   * Point & Click - disable force click
   * More Gestures - disable "Swipe between pages"
 * Magnet for window snapping
+  * Remove "Up" shortcut
+  * Set "Maximize" to be "control + option + alt"
 * **OLD** ShiftIt for window snapping: https://github.com/fikovnik/ShiftIt/releases
   * `control + option + command + left/right`
   * rebind `control + option + command + up` to maximize (need to remove that keybinding from "up")
