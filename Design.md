@@ -8,6 +8,7 @@
 
 #### Design examples and inspiration
 
+* Smith.ai https://smith.ai/
 * Plaid https://www.plaid.com
 * Super simple landing page https://visionerapp.com
 * [Land Book](http://land-book.com/) - really good gallery of landing pages
