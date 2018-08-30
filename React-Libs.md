@@ -5,6 +5,12 @@ set up:
 * https://medium.com/@BrodaNoel/how-to-create-a-react-component-and-publish-it-in-npm-668ad7d363ce
 * https://stackoverflow.com/questions/39684689/using-create-react-app-to-create-a-library
 
+rollup examples:
+
+* https://github.com/reduxjs/react-redux/blob/master/rollup.config.js
+* https://github.com/jaredpalmer/formik/blob/master/rollup.config.js
+* https://github.com/styled-components/styled-components/blob/master/rollup.config.js
+
 webpack config examples:
 
 * https://github.com/gpbl/react-day-picker/blob/master/webpack.config.js
