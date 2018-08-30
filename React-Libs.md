@@ -7,6 +7,7 @@ set up:
 
 rollup examples:
 
+* Basic example https://github.com/rollup/rollup-starter-lib/blob/master/rollup.config.js
 * https://github.com/reduxjs/react-redux/blob/master/rollup.config.js
 * https://github.com/jaredpalmer/formik/blob/master/rollup.config.js
 * https://github.com/styled-components/styled-components/blob/master/rollup.config.js
