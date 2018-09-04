@@ -4,6 +4,7 @@
 
 ## Other
 
+* Async/await reference https://javascript.info/async-await
 * Use `npx` instead of `npm install -g` (e.g. for create-react-app)
 * Converting old modules to being importable using imports-loader and exports-loader: https://medium.com/webpack/how-to-cope-with-broken-modules-in-webpack-4c0427fb23a
 * Mocha - Use `describe.only('...')` and `it.only('...')` to run individual tests in a suite
