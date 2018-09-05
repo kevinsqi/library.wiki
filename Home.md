@@ -8,7 +8,6 @@ Tools
 
 * termtosvg to record terminal sessions for presentations, instead of live coding https://github.com/nbedos/termtosvg
 * Color picker http://www.flatuicolorpicker.com/
-* Creating new react npm libs: use nwb, or https://stackoverflow.com/a/43916281/341512
 `
 * Bundlephobia for npm package sizes: https://bundlephobia.com/result?p=react-circular-progressbar@0.4.1
 * Use [Carbon](https://carbon.now.sh/?bg=rgba(171,%20184,%20195,%201)&t=seti&l=auto&ds=true&wc=true&wa=true&pv=48px&ph=32px&ln=false) to create code screenshots
@@ -36,15 +35,6 @@ Monolith/monorepo:
 
 ## Development
 
-Machine learning:
-
-* [[Machine learning]]
-
-Mobile:
-
-* [[iOS Development]] - [[iOS Learning]]
-* [[Android Development]]
-
 Web:
 
 * [[Rails|Rails-Tips]] - [[Ubuntu setup|Rails-Setup]], [[VPS deployment|Deploying Rails to a VPS]]
@@ -62,6 +52,15 @@ Web topics:
 * [[SEO]]
 * [[DNS]]
 * [[Performance]]
+
+Machine learning:
+
+* [[Machine learning]]
+
+Mobile:
+
+* [[iOS Development]] - [[iOS Learning]]
+* [[Android Development]]
 
 Tools:
 
