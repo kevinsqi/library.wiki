@@ -50,28 +50,31 @@ Web:
 * [[Rails|Rails-Tips]] - [[Ubuntu setup|Rails-Setup]], [[VPS deployment|Deploying Rails to a VPS]]
 * [[Python]] - [[Flask]]
 * [[Postgres|Postgres-Tips]]
-* [[Javascript]] - [[React]], [[React Libs]], [[Redux]], [[Express]], [[Flow]], [[ForwardJS 2016]]
-* [[HTML]]
-* [[CSS]]
-* [[Performance]]
-* [[SEO]]
+* [[Javascript]] - [[React]], [[React Libs]], [[Redux]], [[Express]], [[Flow]]
 * [[Docker]]
 * [[ElasticSearch]]
 * GraphQL - [[GraphQL Postgres talk]]
+* [[HTML]]
+* [[CSS]]
+
+Web topics:
+
+* [[SEO]]
 * [[DNS]]
+* [[Performance]]
 
 Tools:
 
-* [[Chrome]]
 * [[Vim]]
+* [[Chrome]]
 * [[Git]]
 * [[Sublime Text]]
 * [[Photoshop|Photoshop-Tips]]
 
 OS:
 
+* **[[Mac OSX]]**
 * [[Ubuntu|Ubuntu-Tips]]
-* [[Mac OSX]]
 * [[Windows]]
 
 Hardware:
