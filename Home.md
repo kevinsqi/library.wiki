@@ -13,6 +13,10 @@ Tools
 * Use [Carbon](https://carbon.now.sh/?bg=rgba(171,%20184,%20195,%201)&t=seti&l=auto&ds=true&wc=true&wa=true&pv=48px&ph=32px&ln=false) to create code screenshots
 * Use ngrok to expose a localhost service to the public web
 
+Team tools
+
+* Source - https://www.reddit.com/r/Entrepreneur/comments/9d5s9h/what_tools_or_services_are_you_using_and_love/
+
 ## Tools, process, and design
 
 * [[Process and Tools Playbook]]
