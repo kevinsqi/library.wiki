@@ -104,6 +104,7 @@ iTerm2:
 
 ### Programs/utilities
 
+* Be Focused - pomodoro app
 * White Noise Lite - white noise app
 * fzf - command line ctrlp
 * **Paragon** - driver to be able to write to NTFS drives (bought)
