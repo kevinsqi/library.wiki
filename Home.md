@@ -6,7 +6,7 @@ Current
 
 Tools
 
-* View all network traffichttps://mitmproxy.org/
+* View all network traffic https://mitmproxy.org/
 * termtosvg to record terminal sessions for presentations, instead of live coding https://github.com/nbedos/termtosvg
 * Color picker http://www.flatuicolorpicker.com/
 `
