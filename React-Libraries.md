@@ -11,6 +11,7 @@ To try:
 * https://github.com/reduxjs/react-redux/blob/master/rollup.config.js
 * https://github.com/jaredpalmer/formik/blob/master/rollup.config.js
 * https://github.com/styled-components/styled-components/blob/master/rollup.config.js
+* https://github.com/ReactTraining/react-router/blob/master/packages/react-router/rollup.config.js
 
 Webpack config examples:
 
