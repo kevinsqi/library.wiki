@@ -1,6 +1,6 @@
 ## Git
 
-* Checking out a forked repo's branch: `git fetch git@github.com:theirusername/reponame.git theirbranch:ournameforbranch` and then pushing modifications back: `git push git@github.com:theirusername/reponame.git ournameforbranch:theirbranch`
+* **Checking out a forked repo's branch**: `git fetch git@github.com:theirusername/reponame.git theirbranch:ournameforbranch` and then pushing modifications back: `git push git@github.com:theirusername/reponame.git ournameforbranch:theirbranch`
  [source](https://stackoverflow.com/a/42716331/341512)
 * Rebase another branch onto your branch: `git rebase --onto master your_branch your_branch_and_new_changes`
 * Interactive-rebase changes that aren't in master: `git rebase -i master`
