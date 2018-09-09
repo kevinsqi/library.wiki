@@ -16,6 +16,7 @@ Tools
 
 Team tools
 
+* https://github.com/cjbarber/ToolsOfTheTrade
 * Source - https://www.reddit.com/r/Entrepreneur/comments/9d5s9h/what_tools_or_services_are_you_using_and_love/
 
 Localization tools
