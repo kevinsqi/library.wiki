@@ -41,6 +41,10 @@ Monolith/monorepo:
 * Spectrum: monorepo example https://github.com/withspectrum/spectrum
 * Monolith first: https://news.ycombinator.com/item?id=14778685
 
+## Startups
+
+* [Peter Reinhardt on Product Market Fit at Segment](https://www.youtube.com/watch?v=l-vfn97QTr0)
+
 
 ## [[Completed articles]]
 
