@@ -42,7 +42,7 @@ Monolith/monorepo:
 
 ## Startups
 
-* [Peter Reinhardt on Product Market Fit at Segment](https://www.youtube.com/watch?v=l-vfn97QTr0)
+* [Peter Reinhardt on Product Market Fit at Segment](https://www.youtube.com/watch?v=l-vfn97QTr0) - prequalify sales leads with 6 criteria, validate hypothesis early with a landing page, listen deeply to customers problems
 
 
 ## [[Completed articles]]
