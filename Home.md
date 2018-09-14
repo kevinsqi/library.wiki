@@ -1,5 +1,6 @@
 Current
 
+* Try react UI libraries from [this thread](https://www.reddit.com/r/reactjs/comments/9fhxj0/what_are_some_of_the_ui_libraries_you_used_for/) - Bulma, Reactstrap, Semantic UI
 * How JSX works https://jasonformat.com/wtf-is-jsx/
 * Healthcare data reference: http://rohtas.space/2018-05-25-hackers-guide-to-healthcare-data
 * [[Public speaking]]
