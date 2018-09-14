@@ -8,6 +8,7 @@
 
 #### Design examples and inspiration
 
+* Bulma https://bulma.io/
 * Smith.ai https://smith.ai/
 * Plaid https://www.plaid.com
 * Super simple landing page https://visionerapp.com
