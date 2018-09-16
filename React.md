@@ -1,6 +1,7 @@
 ## React Internals
 
-* https://github.com/acdlite/react-fiber-architecture
+* How JSX works https://jasonformat.com/wtf-is-jsx/
+* React Fiber Architecture https://github.com/acdlite/react-fiber-architecture
 
 
 ## Misc
