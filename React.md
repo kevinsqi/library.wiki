@@ -1,5 +1,6 @@
 ## React Internals
 
+* DIY guide to building your own React https://github.com/pomber/didact
 * How JSX works https://jasonformat.com/wtf-is-jsx/
 * React Fiber Architecture https://github.com/acdlite/react-fiber-architecture
 
