@@ -1,5 +1,17 @@
 * Code presentations? https://github.com/thejameskyle/spectacle-code-slide
 
+## Markdown
+
+Can embed images directly into markdown file with base64 data-uri:
+
+```
+![diagram][contribution_flow_diagram]
+
+...other stuff...
+
+[contribution_flow_diagram]: data:image/svg+xml;base64,PHN2ZyBpZD0ibWVybWFpZC0xNTM3MzA2MTI5ODEwIiB3aWR0aD0iMTAwJSIgeG1sbnM9Imh0dHA6Ly93d...
+```
+
 ## Keynote / OSX presentations
 
 * Use iPod touch + some remote app to control presentations?
