@@ -6,6 +6,7 @@ Current
 
 Tools
 
+* **[Mermaid](https://mermaidjs.github.io/mermaid-live-editor/)** for diagramming
 * [mitmproxy]( https://mitmproxy.org/) - view all network traffic
 * [termtosvg](https://github.com/nbedos/termtosvg) to record terminal sessions for presentations, instead of live coding 
 * Nice [color picker](http://www.flatuicolorpicker.com/)
