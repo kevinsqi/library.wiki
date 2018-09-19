@@ -7,7 +7,7 @@
 
 ## Misc
 
-* Creating a new react npm library: https://trello.com/c/lGaqSI2g/3-setup-npm-and-github-pages-demo-publish-on-npm
+* Typescript with create-react-app https://levelup.gitconnected.com/typescript-and-react-using-create-react-app-a-step-by-step-guide-to-setting-up-your-first-app-6deda70843a4
 * General common patterns (HOCs, renderprops, and context provider): http://lucasmreis.github.io/blog/simple-react-patterns/
 * Useful article on higher order components: https://reactjs.org/docs/higher-order-components.html
 * [Functions as child components](https://medium.com/merrickchristensen/function-as-child-components-5f3920a9ace9#.1aoj13h3x) pattern
