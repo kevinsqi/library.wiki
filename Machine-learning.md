@@ -7,6 +7,7 @@
 
 * Kaggle Titanic solution notebook (extremely good): https://www.kaggle.com/startupsci/titanic-data-science-solutions/notebook
 * Andrew Ng coursera course
+  * Python assignments https://github.com/dibgerge/ml-coursera-python-assignments
 
 ## Concepts
 
