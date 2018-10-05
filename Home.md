@@ -23,6 +23,7 @@ Team tools
 
 Localization tools
 
+* https://crowdin.com/
 * https://localizejs.com/
 * https://www.smartling.com/
 
