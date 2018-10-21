@@ -7,7 +7,8 @@ Current
 
 Tools
 
-* Open source documentation using [Docusaurus](https://docusaurus.io/). See [babel-blade](https://github.com/sw-yx/babel-blade) for usage example
+* Bootswatch for nice pre-built bootstrap 4 themes: https://bootswatch.com/
+* **Open source documentation using [Docusaurus](https://docusaurus.io/)**. See [babel-blade](https://github.com/sw-yx/babel-blade) for usage example
 * **[Mermaid](https://mermaidjs.github.io/mermaid-live-editor/)** for diagramming
 * [mitmproxy]( https://mitmproxy.org/) - view all network traffic
 * [termtosvg](https://github.com/nbedos/termtosvg) to record terminal sessions for presentations, instead of live coding 
