@@ -1,13 +1,14 @@
 Current
 
-* Try react UI libraries from [this thread](https://www.reddit.com/r/reactjs/comments/9fhxj0/what_are_some_of_the_ui_libraries_you_used_for/) - Bulma, Reactstrap, Semantic UI
+* UI
   * Try https://tailwindcss.com/
+  * Try react UI libraries from [this thread](https://www.reddit.com/r/reactjs/comments/9fhxj0/what_are_some_of_the_ui_libraries_you_used_for/) - Bulma, Reactstrap, Semantic UI
+  * Bootswatch for nice pre-built bootstrap 4 themes: https://bootswatch.com/
 * Healthcare data reference: http://rohtas.space/2018-05-25-hackers-guide-to-healthcare-data
 * [[Public speaking]]
 
 Tools
 
-* Bootswatch for nice pre-built bootstrap 4 themes: https://bootswatch.com/
 * **Open source documentation using [Docusaurus](https://docusaurus.io/)**. See [babel-blade](https://github.com/sw-yx/babel-blade) for usage example
 * **[Mermaid](https://mermaidjs.github.io/mermaid-live-editor/)** for diagramming
 * [mitmproxy]( https://mitmproxy.org/) - view all network traffic
