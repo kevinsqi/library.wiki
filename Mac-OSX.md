@@ -104,6 +104,7 @@ iTerm2:
 
 ### Programs/utilities
 
+* Gifox - gif creator
 * Disk utility - use to encrypt folders into .dmg
 * Be Focused - pomodoro app
 * White Noise Lite - white noise app
