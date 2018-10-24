@@ -2,7 +2,9 @@
 
 * DIY guide to building your own React https://github.com/pomber/didact
 * How JSX works https://jasonformat.com/wtf-is-jsx/
-* React Fiber Architecture https://github.com/acdlite/react-fiber-architecture
+* React Fiber Architecture
+  * https://www.reddit.com/r/reactjs/comments/976isr/react_fibers_source_code_contains_precise/
+  * https://github.com/acdlite/react-fiber-architecture
 
 
 ## Misc
