@@ -57,6 +57,7 @@ Monolith/monorepo:
 
 ## Startups
 
+* TODO: investor metrics https://andrewchen.co/investor-metrics-deck/
 * TODO: YC interview guide
   * https://www.atrium.co/blog/yc-interview-guide/
   * https://hackernoon.com/the-ultimate-guide-to-ycombinator-interview-preparation-8372628154c3
