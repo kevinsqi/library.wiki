@@ -57,6 +57,21 @@ Monolith/monorepo:
 
 ## Startups
 
+* TODO: YC interview guide
+  * https://www.atrium.co/blog/yc-interview-guide/
+  * https://hackernoon.com/the-ultimate-guide-to-ycombinator-interview-preparation-8372628154c3
+* Startup school https://www.startupschool.org/library
+* [Gustav Alstromer - How to get users and grow](https://www.youtube.com/watch?v=T9ikpoF2GH0)
+  * If you don't have product market fit, don't do growth team yet
+  * determining product market fit - first determine your one key metric. if it's retention, look at retention curve over time and see if it stabilizes or keeps dropping
+  * everything is a funnel (eg referral program). measure each part of funnel
+* Mark Zuckerberg - learn as fast as possible. Has sophisticated testing framework for many versions of site
+* Michael Seibel - Building Product
+  * find problems that are high frequency and high urgency 
+  * find users that are desperate to use your product
+  * do analytics to know what your users are doing - use mixpanel
+  * build specs into the product features, need to measure from the outset and know what metrics you want to improve
+  * brainstorming process - put everyone's idea on the board, eval easy/med/hard, reframe hard in easy way if possible, start from hard down and look at mixpanel to see which ones can move numbers
 * [Peter Reinhardt on Product Market Fit at Segment](https://www.youtube.com/watch?v=l-vfn97QTr0) - prequalify sales leads with 6 criteria, validate hypothesis early with a landing page, listen deeply to customers problems
 
 
