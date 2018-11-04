@@ -104,6 +104,7 @@ iTerm2:
 
 ### Programs/utilities
 
+* Transmission - torrent app
 * Gifox - gif creator
 * Disk utility - use to encrypt folders into .dmg
 * Be Focused - pomodoro app
@@ -114,4 +115,3 @@ iTerm2:
 * Postico - GUI for postgresql
 * Use Photos app to crop with specific aspect ratios and resize images
 * Color picker for xcode: http://download.panic.com/picker/
-* Licecap - capture animated gifs
