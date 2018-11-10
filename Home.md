@@ -62,6 +62,12 @@ Monolith/monorepo:
   * https://www.atrium.co/blog/yc-interview-guide/
   * https://hackernoon.com/the-ultimate-guide-to-ycombinator-interview-preparation-8372628154c3
 * Startup school https://www.startupschool.org/library
+* David Rusenko - Product market fit
+  * Early most helpful tools are: 5-10 customer interviews, 3 UX testing sessions, metrics
+  * UX testing tips at 23:22
+  * Launch when you have minimum remarkable product - when you're better than what's out there. 
+  * Prioritization: optimize for learning instead of by cost/benefit. If there's any task that would cause rewrite of the priority list.
+  * How do I know when I have PMF? 29:20 - 3 key metrics. Recurring usage (1,7, 30 day etc). NPS (50+). Paying customer renewal - don't measure churn
 * [Gustav Alstromer - How to get users and grow](https://www.youtube.com/watch?v=T9ikpoF2GH0)
   * If you don't have product market fit, don't do growth team yet
   * determining product market fit - first determine your one key metric. if it's retention, look at retention curve over time and see if it stabilizes or keeps dropping
