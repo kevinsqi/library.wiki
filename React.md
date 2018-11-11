@@ -10,6 +10,7 @@
 
 ## Misc
 
+* Absolute imports with create-react-app https://medium.com/@ktruong008/absolute-imports-with-create-react-app-4338fbca7e3d
 * Typescript with create-react-app https://levelup.gitconnected.com/typescript-and-react-using-create-react-app-a-step-by-step-guide-to-setting-up-your-first-app-6deda70843a4
 * General common patterns (HOCs, renderprops, and context provider): http://lucasmreis.github.io/blog/simple-react-patterns/
 * Useful article on higher order components: https://reactjs.org/docs/higher-order-components.html
