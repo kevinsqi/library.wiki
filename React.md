@@ -1,5 +1,6 @@
 ## React Internals
 
+* https://medium.com/dailyjs/the-how-and-why-on-reacts-usage-of-linked-list-in-fiber-67f1014d0eb7
 * Detailed review of React source https://github.com/SaeedMalikx/React-Fiber-Architecture
 * DIY guide to building your own React https://github.com/pomber/didact
 * How JSX works https://jasonformat.com/wtf-is-jsx/
