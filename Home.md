@@ -96,6 +96,7 @@ Compilers
   * brainstorming process - put everyone's idea on the board, eval easy/med/hard, reframe hard in easy way if possible, start from hard down and look at mixpanel to see which ones can move numbers
 * [Peter Reinhardt on Product Market Fit at Segment](https://www.youtube.com/watch?v=l-vfn97QTr0) - prequalify sales leads with 6 criteria, validate hypothesis early with a landing page, listen deeply to customers problems
 * Sam Altman's playbook: https://playbook.samaltman.com/
+* Thoughtbot's playbook: https://thoughtbot.com/playbook
 
 
 ## [[Completed articles]]
