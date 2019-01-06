@@ -23,6 +23,8 @@ Monolith/monorepo:
 
 ## Tools
 
+Programming
+
 * **Open source documentation using [Docusaurus](https://docusaurus.io/)**. See [babel-blade](https://github.com/sw-yx/babel-blade) for usage example
 * **[Mermaid](https://mermaidjs.github.io/mermaid-live-editor/)** for diagramming
 * [mitmproxy]( https://mitmproxy.org/) - view all network traffic
@@ -31,6 +33,10 @@ Monolith/monorepo:
 `
 * Use [Carbon](https://carbon.now.sh/?bg=rgba(171,%20184,%20195,%201)&t=seti&l=auto&ds=true&wc=true&wa=true&pv=48px&ph=32px&ln=false) to create code screenshots
 * Use ngrok to expose a localhost service to the public web
+
+Company-level tools
+
+
 
 Collections
 
@@ -89,6 +95,7 @@ Compilers
   * build specs into the product features, need to measure from the outset and know what metrics you want to improve
   * brainstorming process - put everyone's idea on the board, eval easy/med/hard, reframe hard in easy way if possible, start from hard down and look at mixpanel to see which ones can move numbers
 * [Peter Reinhardt on Product Market Fit at Segment](https://www.youtube.com/watch?v=l-vfn97QTr0) - prequalify sales leads with 6 criteria, validate hypothesis early with a landing page, listen deeply to customers problems
+* Sam Altman's playbook: https://playbook.samaltman.com/
 
 
 ## [[Completed articles]]
