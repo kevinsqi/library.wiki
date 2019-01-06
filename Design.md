@@ -1,8 +1,3 @@
-
-#### Personal sites and resumes
-
-
-
 #### Design examples and inspiration
 
 * Bulma https://bulma.io/
