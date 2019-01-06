@@ -5,38 +5,6 @@ Current
   * Try react UI libraries from [this thread](https://www.reddit.com/r/reactjs/comments/9fhxj0/what_are_some_of_the_ui_libraries_you_used_for/) - Bulma, Reactstrap, Semantic UI
   * Bootswatch for nice pre-built bootstrap 4 themes: https://bootswatch.com/
 * Healthcare data reference: http://rohtas.space/2018-05-25-hackers-guide-to-healthcare-data
-* [[Public speaking]]
-
-Tools
-
-* **Open source documentation using [Docusaurus](https://docusaurus.io/)**. See [babel-blade](https://github.com/sw-yx/babel-blade) for usage example
-* **[Mermaid](https://mermaidjs.github.io/mermaid-live-editor/)** for diagramming
-* [mitmproxy]( https://mitmproxy.org/) - view all network traffic
-* [termtosvg](https://github.com/nbedos/termtosvg) to record terminal sessions for presentations, instead of live coding 
-* Nice [color picker](http://www.flatuicolorpicker.com/)
-`
-* Use [Carbon](https://carbon.now.sh/?bg=rgba(171,%20184,%20195,%201)&t=seti&l=auto&ds=true&wc=true&wa=true&pv=48px&ph=32px&ln=false) to create code screenshots
-* Use ngrok to expose a localhost service to the public web
-
-Team tools
-
-* https://github.com/cjbarber/ToolsOfTheTrade
-* Source - https://www.reddit.com/r/Entrepreneur/comments/9d5s9h/what_tools_or_services_are_you_using_and_love/
-
-Localization tools
-
-* https://crowdin.com/
-* https://localizejs.com/
-* https://www.smartling.com/
-
-Compilers
-
-* [Leetcode problems](https://gist.github.com/yangshun/f84ce5a1e759a9a998622c8d5e66611a)
-* [Babel plugin handbook](https://github.com/jamiebuilds/babel-handbook/blob/master/translations/en/plugin-handbook.md)
-* **[A Compiler From Scratch](https://www.destroyallsoftware.com/screencasts/catalog/a-compiler-from-scratch)** with [sample python implementation](https://github.com/tartley/compiler-from-scratch)
-* [A prettier printer](https://homepages.inf.ed.ac.uk/wadler/papers/prettier/prettier.pdf)
-* Simple babel examples like [transform-react-remove-prop-types](https://github.com/oliviertassinari/babel-plugin-transform-react-remove-prop-types/blob/master/src/index.js)
-* [Super tiny compiler](https://github.com/jamiebuilds/the-super-tiny-compiler/blob/master/the-super-tiny-compiler.js)
 
 ## Tools, process, and design
 
@@ -48,11 +16,32 @@ Compilers
 
 * Open/closed principle, want to be able to "close" a class and just extend its behavior (e.g. Reconciliation class) https://en.wikipedia.org/wiki/Open/closed_principle
 
-
 Monolith/monorepo:
 
 * Spectrum: monorepo example https://github.com/withspectrum/spectrum
 * Monolith first: https://news.ycombinator.com/item?id=14778685
+
+## Tools
+
+* **Open source documentation using [Docusaurus](https://docusaurus.io/)**. See [babel-blade](https://github.com/sw-yx/babel-blade) for usage example
+* **[Mermaid](https://mermaidjs.github.io/mermaid-live-editor/)** for diagramming
+* [mitmproxy]( https://mitmproxy.org/) - view all network traffic
+* [termtosvg](https://github.com/nbedos/termtosvg) to record terminal sessions for presentations, instead of live coding 
+* Nice [color picker](http://www.flatuicolorpicker.com/)
+`
+* Use [Carbon](https://carbon.now.sh/?bg=rgba(171,%20184,%20195,%201)&t=seti&l=auto&ds=true&wc=true&wa=true&pv=48px&ph=32px&ln=false) to create code screenshots
+* Use ngrok to expose a localhost service to the public web
+
+Collections
+
+* https://github.com/cjbarber/ToolsOfTheTrade
+* [Reddit thread](https://www.reddit.com/r/Entrepreneur/comments/9d5s9h/what_tools_or_services_are_you_using_and_love/)
+
+Localization tools
+
+* https://crowdin.com/
+* https://localizejs.com/
+* https://www.smartling.com/
 
 ## Testing
 
@@ -60,8 +49,20 @@ Monolith/monorepo:
 * Write tests, not too many, mostly integration: https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c
 * Gary Bernhardt's "Boundaries": [blog post](https://medium.com/@kevin_qi/three-programming-talks-that-changed-the-way-i-think-116bcb6d198d)
 
+## Public speaking / presentations
+
+* [[Public speaking]]
+
 ## CS Theory
 
+Compilers
+
+* [Leetcode problems](https://gist.github.com/yangshun/f84ce5a1e759a9a998622c8d5e66611a)
+* [Babel plugin handbook](https://github.com/jamiebuilds/babel-handbook/blob/master/translations/en/plugin-handbook.md)
+* **[A Compiler From Scratch](https://www.destroyallsoftware.com/screencasts/catalog/a-compiler-from-scratch)** with [sample python implementation](https://github.com/tartley/compiler-from-scratch)
+* [A prettier printer](https://homepages.inf.ed.ac.uk/wadler/papers/prettier/prettier.pdf)
+* Simple babel examples like [transform-react-remove-prop-types](https://github.com/oliviertassinari/babel-plugin-transform-react-remove-prop-types/blob/master/src/index.js)
+* [Super tiny compiler](https://github.com/jamiebuilds/the-super-tiny-compiler/blob/master/the-super-tiny-compiler.js)
 
 ## Startups
 
