@@ -14,6 +14,7 @@ Current
 
 ## System design and architecture
 
+* Deploying software: https://zachholman.com/posts/deploying-software
 * Open/closed principle, want to be able to "close" a class and just extend its behavior (e.g. Reconciliation class) https://en.wikipedia.org/wiki/Open/closed_principle
 
 Monolith/monorepo:
@@ -34,20 +35,14 @@ Programming
 * Use [Carbon](https://carbon.now.sh/?bg=rgba(171,%20184,%20195,%201)&t=seti&l=auto&ds=true&wc=true&wa=true&pv=48px&ph=32px&ln=false) to create code screenshots
 * Use ngrok to expose a localhost service to the public web
 
-Company-level tools
+Services
 
-
+* Localization: [Crowdin](https://crowdin.com/), [LocalizeJS](https://localizejs.com/), [Smartling](https://www.smartling.com/)
 
 Collections
 
 * https://github.com/cjbarber/ToolsOfTheTrade
 * [Reddit thread](https://www.reddit.com/r/Entrepreneur/comments/9d5s9h/what_tools_or_services_are_you_using_and_love/)
-
-Localization tools
-
-* https://crowdin.com/
-* https://localizejs.com/
-* https://www.smartling.com/
 
 ## Testing
 
