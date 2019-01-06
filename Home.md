@@ -46,14 +46,22 @@ Compilers
 
 ## System design and architecture
 
-* Dependency injection allows easier testing, don't have to mock a complex structure
 * Open/closed principle, want to be able to "close" a class and just extend its behavior (e.g. Reconciliation class) https://en.wikipedia.org/wiki/Open/closed_principle
-* Write tests, not too many, mostly integration: https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c
+
 
 Monolith/monorepo:
 
 * Spectrum: monorepo example https://github.com/withspectrum/spectrum
 * Monolith first: https://news.ycombinator.com/item?id=14778685
+
+## Testing
+
+* Dependency injection allows easier testing, don't have to mock a complex structure
+* Write tests, not too many, mostly integration: https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c
+* Gary Bernhardt's "Boundaries": [blog post](https://medium.com/@kevin_qi/three-programming-talks-that-changed-the-way-i-think-116bcb6d198d)
+
+## CS Theory
+
 
 ## Startups
 
