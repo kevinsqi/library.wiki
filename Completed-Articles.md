@@ -11,6 +11,8 @@ Unity
 
 General
 
+* * Healthcare data reference: http://rohtas.space/2018-05-25-hackers-guide-to-healthcare-data
+
 * CSS Block Element Modifier (BEM) http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
 * MobX https://mobxjs.github.io/mobx/getting-started.html
 * Flexbox exercises http://flexboxfroggy.com/
