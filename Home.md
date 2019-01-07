@@ -1,16 +1,3 @@
-Current
-
-* UI
-  * Try https://tailwindcss.com/
-  * Try react UI libraries from [this thread](https://www.reddit.com/r/reactjs/comments/9fhxj0/what_are_some_of_the_ui_libraries_you_used_for/) - Bulma, Reactstrap, Semantic UI
-  * Bootswatch for nice pre-built bootstrap 4 themes: https://bootswatch.com/
-* Healthcare data reference: http://rohtas.space/2018-05-25-hackers-guide-to-healthcare-data
-
-## Tools, process, and design
-
-* [[Process and Tools Playbook]]
-* [[Presentations and Docs]]
-* [[Design]]
 
 ## System design and architecture
 
@@ -94,6 +81,10 @@ Compilers
 * Thoughtbot's playbook: https://thoughtbot.com/playbook
 
 ## [[Design]]
+
+* Try https://tailwindcss.com/
+* Try react UI libraries from [this thread](https://www.reddit.com/r/reactjs/comments/9fhxj0/what_are_some_of_the_ui_libraries_you_used_for/) - Bulma, Reactstrap, Semantic UI
+* Bootswatch for nice pre-built bootstrap 4 themes: https://bootswatch.com/
 
 ## [[Completed articles]]
 
