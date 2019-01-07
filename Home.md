@@ -93,6 +93,7 @@ Compilers
 * Sam Altman's playbook: https://playbook.samaltman.com/
 * Thoughtbot's playbook: https://thoughtbot.com/playbook
 
+## [[Design]]
 
 ## [[Completed articles]]
 
