@@ -1,14 +1,3 @@
-
-## System design and architecture
-
-* Deploying software: https://zachholman.com/posts/deploying-software
-* Open/closed principle, want to be able to "close" a class and just extend its behavior (e.g. Reconciliation class) https://en.wikipedia.org/wiki/Open/closed_principle
-
-Monolith/monorepo:
-
-* Spectrum: monorepo example https://github.com/withspectrum/spectrum
-* Monolith first: https://news.ycombinator.com/item?id=14778685
-
 ## Tools
 
 Programming
@@ -39,7 +28,10 @@ Collections
 
 ## Public speaking / presentations
 
-* [[Public speaking]]
+* **[Gary Bernhardt - How to prepare a talk](https://www.deconstructconf.com/blog/how-to-prepare-a-talk)**
+* Nerdwriter - various videos which have great talks supported by visual text/animation
+* David Eagleman Senses talk - https://www.youtube.com/watch?v=4c1lqFXHvqI
+
 
 ## CS Theory
 
@@ -86,6 +78,19 @@ Compilers
 * Try react UI libraries from [this thread](https://www.reddit.com/r/reactjs/comments/9fhxj0/what_are_some_of_the_ui_libraries_you_used_for/) - Bulma, Reactstrap, Semantic UI
 * Bootswatch for nice pre-built bootstrap 4 themes: https://bootswatch.com/
 
+
+## System design and architecture
+
+* Deploying software: https://zachholman.com/posts/deploying-software
+* Open/closed principle, want to be able to "close" a class and just extend its behavior (e.g. Reconciliation class) https://en.wikipedia.org/wiki/Open/closed_principle
+
+Monolith/monorepo:
+
+* Spectrum: monorepo example https://github.com/withspectrum/spectrum
+* Monolith first: https://news.ycombinator.com/item?id=14778685
+
+## [[Machine learning]]
+
 ## [[Completed articles]]
 
 ## Development
@@ -107,10 +112,6 @@ Web topics:
 * [[SEO]]
 * [[DNS]]
 * [[Performance]]
-
-Machine learning:
-
-* [[Machine learning]]
 
 Mobile:
 
