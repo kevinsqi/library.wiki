@@ -86,8 +86,9 @@ Compilers
 
 Monolith/monorepo:
 
-* Spectrum: monorepo example https://github.com/withspectrum/spectrum
 * Monolith first: https://news.ycombinator.com/item?id=14778685
+* Monorepos: https://news.ycombinator.com/item?id=18855660
+* Spectrum: monorepo example https://github.com/withspectrum/spectrum
 
 ## [[Machine learning]]
 
