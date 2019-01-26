@@ -92,6 +92,14 @@ Monolith/monorepo:
 
 ## [[Machine learning]]
 
+[Statistics for Hackers - Jake Vanderplas](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
+
+* P value explanation excellent - null hypothesis is the "skeptic" view
+* Figure out how to generate a distribution to be able to calculate how likely or outlier any result is  
+* Shuffling to figure out test difference significant
+* Bootstrap sampling
+* 31:41 slide on further things to watch
+
 ## [[Completed articles]]
 
 ## Development
