@@ -129,7 +129,8 @@ Mobile:
 
 Tools:
 
-* [[Vim]]
+* **[[Vim]]**
+* [[VSCode]]
 * [[Chrome]]
 * [[Git]]
 * [[Sublime Text]]
