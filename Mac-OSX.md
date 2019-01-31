@@ -1,4 +1,17 @@
+### Programs/utilities
+
 * Use `caffeinate` in terminal to keep screen awake [source](https://www.howtogeek.com/245683/how-to-prevent-your-mac-from-sleeping-with-no-additional-software/)
+* Transmission - torrent app
+* Gifox - gif creator
+* Disk utility - use to encrypt folders into .dmg
+* Be Focused - pomodoro app
+* White Noise Lite - white noise app
+* fzf - command line ctrlp
+* **Paragon** - driver to be able to write to NTFS drives (bought)
+* MacDown - markdown editor http://macdown.uranusjr.com/
+* Postico - GUI for postgresql
+* Use Photos app to crop with specific aspect ratios and resize images
+* Color picker for xcode: http://download.panic.com/picker/
 
 ### Homebrew packages
 
@@ -104,16 +117,3 @@ iTerm2:
     * Make custom settings for XCode, increase scroll lines
 * Finder: go to Finder preferences, change "New finder windows show" to be home folder
 
-### Programs/utilities
-
-* Transmission - torrent app
-* Gifox - gif creator
-* Disk utility - use to encrypt folders into .dmg
-* Be Focused - pomodoro app
-* White Noise Lite - white noise app
-* fzf - command line ctrlp
-* **Paragon** - driver to be able to write to NTFS drives (bought)
-* MacDown - markdown editor http://macdown.uranusjr.com/
-* Postico - GUI for postgresql
-* Use Photos app to crop with specific aspect ratios and resize images
-* Color picker for xcode: http://download.panic.com/picker/
