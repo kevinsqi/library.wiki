@@ -1,3 +1,5 @@
+* Use `caffeinate` in terminal to keep screen awake [source](https://www.howtogeek.com/245683/how-to-prevent-your-mac-from-sleeping-with-no-additional-software/)
+
 ### Homebrew packages
 
 Add to https://github.com/iqnivek/dotfiles/blob/master/install.sh
