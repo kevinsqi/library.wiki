@@ -1,9 +1,6 @@
-## Reference
-
 [Interview reference](https://github.com/iqnivek/interviews/wiki/Javascript)
 
-## Other
-
+* [[JSConf Hawaii 2019]] conference notes
 * Async/await reference https://javascript.info/async-await
 * Use `npx` instead of `npm install -g` (e.g. for create-react-app)
 * Converting old modules to being importable using imports-loader and exports-loader: https://medium.com/webpack/how-to-cope-with-broken-modules-in-webpack-4c0427fb23a
