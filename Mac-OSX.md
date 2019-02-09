@@ -1,6 +1,7 @@
 ### Programs/utilities
 
-* Use `caffeinate` in terminal to keep screen awake [source](https://www.howtogeek.com/245683/how-to-prevent-your-mac-from-sleeping-with-no-additional-software/)
+* Use https://github.com/mattingalls/Soundflower with Quicktime to make screen recordings with audio
+* Use `caffeinate` in terminal to keep screen awake? [source](https://www.howtogeek.com/245683/how-to-prevent-your-mac-from-sleeping-with-no-additional-software/)
 * Transmission - torrent app
 * Gifox - gif creator
 * Disk utility - use to encrypt folders into .dmg
