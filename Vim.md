@@ -1,4 +1,4 @@
-
+* **To paste LAST COPIED instead of LAST DELETED text, use `"0p` instead of `p`. [See this](https://stackoverflow.com/a/1504373/341512).** Can also assign pastes to different registers.
 * Run tests on save: `:autocmd BufWritePost * !run_tests.sh` (view with `:autocmd BufWritePost *`)
 * **To replace selected search matches from `*`, do `%s//newtext/g` which uses last searched pattern [(source)](https://www.reddit.com/r/vim/comments/19sm9v/replace_all_instances_of_currently_highlighted/)**
 * **To copy into system clipboard, select text with visual mode and then type `"+y"`** https://stackoverflow.com/a/7747906/341512 - this requires `+xterm_clipboard` https://stackoverflow.com/questions/20418957/how-to-change-vim-from-xterm-clipboard-to-xterm-clipboard-in-mac-os-x-10-9
