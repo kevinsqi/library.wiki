@@ -90,6 +90,10 @@ Monolith/monorepo:
 * Monorepos: https://news.ycombinator.com/item?id=18855660
 * Spectrum: monorepo example https://github.com/withspectrum/spectrum
 
+## Interviews
+
+* [[User registration design interview]]
+
 ## [[Machine learning]]
 
 [Statistics for Hackers - Jake Vanderplas](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
