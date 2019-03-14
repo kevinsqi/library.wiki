@@ -1,3 +1,4 @@
+* **To open current file in Sublime(etc) for easier copy/paste: `:! subl %`***
 * **To paste LAST COPIED instead of LAST DELETED text, use `"0p` instead of `p`. [See this](https://stackoverflow.com/a/1504373/341512).** Can also assign pastes to different registers.
 * Run tests on save: `:autocmd BufWritePost * !run_tests.sh` (view with `:autocmd BufWritePost *`)
 * **To replace selected search matches from `*`, do `%s//newtext/g` which uses last searched pattern [(source)](https://www.reddit.com/r/vim/comments/19sm9v/replace_all_instances_of_currently_highlighted/)**
