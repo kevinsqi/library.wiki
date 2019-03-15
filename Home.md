@@ -93,8 +93,8 @@ Monolith/monorepo:
 ## Interviews
 
 * [[User registration design interview]]
-* Behavioral question: If you wanted to make a larger architectural change that would impact the whole team, how would you try to get that done?
-  * Hope to see: get buy-in, write proposal detailing motivation (why it's worth doing) + approach + migration plan, solicit feedback.
+* Behavioral question: “If you wanted to make a large technical change that would impact the whole team, how would you try to get that done? An example could be like: migrating vanilla JS codebase to typescript, or refactoring an important part of the database schema.”
+  * Look for: try to get team buy-in, write proposal detailing why it’s worth doing (technical cost, business value) & technical approach & gradual migration plan, share proposal and solicit feedback from team, and then maybe find ways to schedule the work to make it actually happen (work it into existing product initiatives?).
 
 ## [[Machine learning]]
 
