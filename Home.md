@@ -93,6 +93,8 @@ Monolith/monorepo:
 ## Interviews
 
 * [[User registration design interview]]
+* Behavioral question: If you wanted to make a larger architectural change that would impact the whole team, how would you try to get that done?
+  * Hope to see: get buy-in, write proposal detailing motivation (why it's worth doing) + approach + migration plan, solicit feedback.
 
 ## [[Machine learning]]
 
