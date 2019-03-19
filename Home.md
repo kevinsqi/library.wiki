@@ -2,6 +2,7 @@
 
 Programming
 
+* **Dash** for offline documentation
 * **Open source documentation using [Docusaurus](https://docusaurus.io/)**. See [babel-blade](https://github.com/sw-yx/babel-blade) for usage example
 * **[Mermaid](https://mermaidjs.github.io/mermaid-live-editor/)** for diagramming
 * [mitmproxy]( https://mitmproxy.org/) - view all network traffic
