@@ -57,6 +57,11 @@ This is an extension of the login screen spec. The candidate may mention that we
   * `POST /reset-password { email, password, resetToken }`
   * Matches email + resetToken combo, and then sets password if it matches.
 
+### (Optional) Logging out
+
+* Click "log out" - what happens?
+* What does endpoint look like?
+* How is the session invalidated?
 
 ## Additional interview questions
 
