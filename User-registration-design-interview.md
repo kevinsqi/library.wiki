@@ -42,9 +42,9 @@ After clicking the verification link, should be brought to login screen.
 * How can the user stay logged in?
   * Store session token in a cookie
 * After logging in, what happens?
-  * Brought to logged-in homepage
+  * Brought to logged-in homepage 🎉
 
-### Forgot password flow
+### (Optional) Forgot password flow
 
 This is an extension of the login screen spec. The candidate may mention that we can have a "Forgot password" link, and we can dig into it. It's actually quite similar to the email verification flow, so it's somewhat optional - but can be a useful exercise if the candidate didn't nail the email verification flow, to see if they can re-apply those concepts.
 
