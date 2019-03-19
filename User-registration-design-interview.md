@@ -31,11 +31,9 @@ We want to be able to support users registering and logging into our website. Le
 
 After clicking the verification link, should be brought to login screen.
 
-* What does this endpoint look like? What does it do?
+* What does this endpoint look like? What does it do? What does it respond with?
   * `POST /login { email, password }`
-  * Matches email and hashed/salted password combo. If successful, 
-* What data does this endpoint respond with?
-  * Returns a session token
+  * Matches email and hashed/salted password combo. If successful, creates a session token for the user and returns it.
 * How do we persist session tokens in the DB?
   * User.session_token, or sessions table
   * What if we want sessions to expire in 30 mins? What if that changes to 90 mins? (add session.expires_at)
