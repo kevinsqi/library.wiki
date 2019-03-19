@@ -67,6 +67,10 @@ This is an extension of the login screen spec. The candidate may mention that we
 
 If time permits, can extend the conversation in different ways:
 
-* **Error handling**: Can pose the general question as, "what kind of errors can occur and how would you handle them?" For example, what happens if a user types the wrong password or email, or the email is taken, or the verification token expires? How does the frontend flow handle it?
+* **Error handling**: Can pose the general question as, "what kind of errors can occur and how would you handle them?" This can cover both frontend UI and backend. Examples:
+  * In login, what happens if a user is unverified?
+  * In login, what happens if a user types the wrong password or email?
+  * In registration, what if the email is taken?
+  * In verification, what if the verification token expires?
 * **DB design knowledge**: what are the column datatypes? Foreign keys? Indexes?
 * **Access control question**: How would we implement access control (roles/permissions)?
