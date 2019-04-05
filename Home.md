@@ -73,6 +73,10 @@ Compilers
 * Sam Altman's playbook: https://playbook.samaltman.com/
 * Thoughtbot's playbook: https://thoughtbot.com/playbook
 
+General business
+
+* https://www.reddit.com/r/Entrepreneur/comments/b9erk0/300kyear_selling_framed_tweets/
+
 ## [[Design]]
 
 * Try https://tailwindcss.com/
