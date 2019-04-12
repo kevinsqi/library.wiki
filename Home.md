@@ -86,14 +86,15 @@ General business
 
 ## System design and architecture
 
+* Dry runs - make it possible to preview an operation before committing to it
+* Data lake, storing the original data and then transforming it
+  * Audit logging - tracking all user actions in original sequence
+* Using UUID "unguessable tokens", for sessions, temp reset links, etc
+* Useful concept: using public/private key asymmetric encryption (ssh, https)
 * Deploying software: https://zachholman.com/posts/deploying-software
 * Open/closed principle, want to be able to "close" a class and just extend its behavior (e.g. Reconciliation class) https://en.wikipedia.org/wiki/Open/closed_principle
-
-Monolith/monorepo:
-
 * Monolith first: https://news.ycombinator.com/item?id=14778685
-* Monorepos: https://news.ycombinator.com/item?id=18855660
-* Spectrum: monorepo example https://github.com/withspectrum/spectrum
+* Monorepos: https://news.ycombinator.com/item?id=18855660, Spectrum is a [monorepo example](https://github.com/withspectrum/spectrum)
 
 ## Interviews
 
