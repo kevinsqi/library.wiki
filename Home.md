@@ -96,6 +96,10 @@ General business
 * Monolith first: https://news.ycombinator.com/item?id=14778685
 * Monorepos: https://news.ycombinator.com/item?id=18855660, Spectrum is a [monorepo example](https://github.com/withspectrum/spectrum)
 
+## Devops & infrastructure
+
+* [Production-grade infrastructure checklist](https://blog.gruntwork.io/5-lessons-learned-from-writing-over-300-000-lines-of-infrastructure-code-36ba7fadeac1)
+
 ## Interviews
 
 * [[User registration design interview]]
