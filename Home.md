@@ -147,7 +147,8 @@ Mobile:
 Tools:
 
 * **[[Vim]]**
-* [[VSCode]]
+* **[[VSCode]]**
+* [[Bash]]
 * [[Chrome]]
 * [[Git]]
 * [[Sublime Text]]
