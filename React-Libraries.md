@@ -1,5 +1,7 @@
 ## Examples to look at when building/configuring a react lib
 
+* Typescript + Rollup https://hackernoon.com/building-and-publishing-a-module-with-typescript-and-rollup-js-faa778c85396
+
 To try:
 
 * Creating new react npm libs: use nwb, or https://stackoverflow.com/a/43916281/341512
