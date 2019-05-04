@@ -14,4 +14,5 @@ F12 (fn + F12)   # Go to definition
 
 Themes:
 
+* Solarized Light
 * https://marketplace.visualstudio.com/items?itemName=uloco.theme-bluloco-light&ssr=false#review-details
