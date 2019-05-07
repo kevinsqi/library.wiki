@@ -12,6 +12,12 @@ cmd + d   # While highlighting a token, to find and select the next occurrence f
 cmd + b   # Toggle left sidebar
 ```
 
+Vim specific shortcuts:
+
+```
+gd    # Jump to definition
+```
+
 Themes:
 
 * Solarized Light
