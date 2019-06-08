@@ -1,5 +1,8 @@
 ### Programs/utilities
 
+* Capo - use for music transcription (click and drag handle to play note)
+* Dash - offline docs
+* Mochi.cards - spaced repetition
 * Use Soundflower + Quicktime to make screen recordings with audio https://www.christianengvall.se/record-audio-soundflower/
 * Use `caffeinate` in terminal to keep screen awake? [source](https://www.howtogeek.com/245683/how-to-prevent-your-mac-from-sleeping-with-no-additional-software/)
 * Transmission - torrent app
