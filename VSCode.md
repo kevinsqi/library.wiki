@@ -6,7 +6,9 @@
 Common keyboard shortcuts [source](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf):
 
 ```
+
 cmd + /   # Toggle comment
+F8        # Go to next error
 F12 (fn + F12)   # Go to definition
 cmd + d   # While highlighting a token, to find and select the next occurrence for editing
 cmd + b   # Toggle left sidebar
