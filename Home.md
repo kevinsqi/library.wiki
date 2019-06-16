@@ -51,6 +51,7 @@ Compilers
 * TODO: YC interview guide
   * https://www.atrium.co/blog/yc-interview-guide/
   * https://hackernoon.com/the-ultimate-guide-to-ycombinator-interview-preparation-8372628154c3
+* [Find, Vet and Close the Best Product Managers](https://www.youtube.com/watch?v=MoQk-iHJjEE&feature=youtu.be&app=desktop)
 * Startup school https://www.startupschool.org/library
 * David Rusenko - Product market fit
   * Early most helpful tools are: 5-10 customer interviews, 3 UX testing sessions, metrics
