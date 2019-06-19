@@ -1,0 +1,1 @@
+* `space + mouse drag` to pan the canvas without a trackpad
