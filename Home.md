@@ -153,6 +153,7 @@ Tools:
 * [[Chrome]]
 * [[Git]]
 * [[Sublime Text]]
+* [[Sketch]]
 * [[Photoshop|Photoshop-Tips]]
 
 OS:
