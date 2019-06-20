@@ -126,7 +126,7 @@ Web:
 * [[Rails|Rails-Tips]] - [[Ubuntu setup|Rails-Setup]], [[VPS deployment|Deploying Rails to a VPS]]
 * [[Python]] - [[Flask]]
 * [[Postgres|Postgres-Tips]]
-* [[Javascript]] - [[React]], [[React Libraries]], [[Redux]], [[Express]], [[Flow]]
+* [[Javascript]] - [[React]], [[React Libraries]], [[Redux]], [[Express]], [[Flow]], [[Typescript]]
 * [[Docker]]
 * [[ElasticSearch]]
 * GraphQL - [[GraphQL Postgres talk]]
