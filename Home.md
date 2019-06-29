@@ -51,6 +51,7 @@ Compilers
 * TODO: YC interview guide
   * https://www.atrium.co/blog/yc-interview-guide/
   * https://hackernoon.com/the-ultimate-guide-to-ycombinator-interview-preparation-8372628154c3
+* Debugging your startup - https://www.atrium.co/blog/debugging-your-startup/
 * [Find, Vet and Close the Best Product Managers](https://www.youtube.com/watch?v=MoQk-iHJjEE&feature=youtu.be&app=desktop)
 * Startup school https://www.startupschool.org/library
 * David Rusenko - Product market fit
