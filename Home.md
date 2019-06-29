@@ -45,6 +45,15 @@ Compilers
 * Simple babel examples like [transform-react-remove-prop-types](https://github.com/oliviertassinari/babel-plugin-transform-react-remove-prop-types/blob/master/src/index.js)
 * [Super tiny compiler](https://github.com/jamiebuilds/the-super-tiny-compiler/blob/master/the-super-tiny-compiler.js)
 
+Personal programming principles
+
+* Repeat yourself if necessary
+* Don't add too much abstraction/indirection
+* Colocate all the things
+* Flatten directory hierarchies for discoverability
+* Error loudly
+* Log/audit everything - track source events if possible. Data lake
+
 ## Startups
 
 * TODO: investor metrics https://andrewchen.co/investor-metrics-deck/
