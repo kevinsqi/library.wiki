@@ -1,5 +1,6 @@
 #### Design examples and inspiration
 
+* FramerX https://www.framer.com/
 * https://mochi.cards/
 * voiceflow
 * sentry.io
