@@ -1,5 +1,6 @@
 #### Design examples and inspiration
 
+* Robinhood
 * FramerX https://www.framer.com/
 * https://mochi.cards/
 * voiceflow
