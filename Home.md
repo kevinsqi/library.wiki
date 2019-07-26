@@ -110,7 +110,7 @@ General business
 
 ## Devops & infrastructure
 
-* [Operating a large, distributed system in a reliable way](https://blog.pragmaticengineer.com/operating-a-high-scale-distributed-system/)
+* [Operating a large, distributed system in a reliable way](https://blog.pragmaticengineer.com/operating-a-high-scale-distributed-system/) - covers monitoring, oncall, anomaly detection, failovers, outages, etc
 * [Production-grade infrastructure checklist](https://blog.gruntwork.io/5-lessons-learned-from-writing-over-300-000-lines-of-infrastructure-code-36ba7fadeac1)
 
 ## Interviews
