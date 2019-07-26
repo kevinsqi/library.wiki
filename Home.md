@@ -110,6 +110,7 @@ General business
 
 ## Devops & infrastructure
 
+* [Operating a large, distributed system in a reliable way](https://github.com/kevinsqi/library/wiki)
 * [Production-grade infrastructure checklist](https://blog.gruntwork.io/5-lessons-learned-from-writing-over-300-000-lines-of-infrastructure-code-36ba7fadeac1)
 
 ## Interviews
