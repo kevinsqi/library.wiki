@@ -1,4 +1,4 @@
-* **Rename current file: `:Gmove <ctrl-r>%`**
+* **Rename current file: `:Gmove <ctrl-r>%`** [source](https://stackoverflow.com/a/13501814/341512)
 * **To open current file in Sublime(etc) for easier copy/paste: `:! subl %`**
 * **To paste LAST COPIED instead of LAST DELETED text, use `"0p` instead of `p`. [See this](https://stackoverflow.com/a/1504373/341512).** Can also assign pastes to different registers.
 * Run tests on save: `:autocmd BufWritePost * !run_tests.sh` (view with `:autocmd BufWritePost *`)
