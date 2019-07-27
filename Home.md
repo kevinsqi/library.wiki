@@ -98,6 +98,7 @@ General business
 
 ## System design and architecture
 
+* [Book] [[Designing data-intensive applications]]
 * Dry runs - make it possible to preview an operation before committing to it
 * Data lake, storing the original data and then transforming it
   * Audit logging - tracking all user actions in original sequence
@@ -108,7 +109,7 @@ General business
 * Monolith first: https://news.ycombinator.com/item?id=14778685
 * Monorepos: https://news.ycombinator.com/item?id=18855660, Spectrum is a [monorepo example](https://github.com/withspectrum/spectrum)
 
-## Devops & infrastructure
+Devops & infrastructure
 
 * [Operating a large, distributed system in a reliable way](https://blog.pragmaticengineer.com/operating-a-high-scale-distributed-system/) - covers monitoring, oncall, anomaly detection, failovers, outages, etc
 * [Production-grade infrastructure checklist](https://blog.gruntwork.io/5-lessons-learned-from-writing-over-300-000-lines-of-infrastructure-code-36ba7fadeac1)
