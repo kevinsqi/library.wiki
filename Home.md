@@ -98,7 +98,7 @@ General business
 
 ## System design and architecture
 
-* [Book] [[Designing data-intensive applications]]
+* **[[Designing data-intensive applications]]**
 * Dry runs - make it possible to preview an operation before committing to it
 * Data lake, storing the original data and then transforming it
   * Audit logging - tracking all user actions in original sequence
