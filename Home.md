@@ -27,8 +27,9 @@ Collections
 * Write tests, not too many, mostly integration: https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c
 * Gary Bernhardt's "Boundaries": [blog post](https://medium.com/@kevin_qi/three-programming-talks-that-changed-the-way-i-think-116bcb6d198d)
 
-## Public speaking / presentations
+## Talks & presentations
 
+* [Preparing for a tech talk](https://overreacted.io/preparing-for-tech-talk-part-3-content/) by Dan Abramov - do a top-down pass with a bulleted outline, then do a bottom-up pass of slide details and focusing on the "high energy" part - a moment when the crucial idea is explained
 * **[Gary Bernhardt - How to prepare a talk](https://www.deconstructconf.com/blog/how-to-prepare-a-talk)**
 * Nerdwriter - various videos which have great talks supported by visual text/animation
 * David Eagleman Senses talk - https://www.youtube.com/watch?v=4c1lqFXHvqI
