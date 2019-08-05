@@ -99,6 +99,7 @@ General business
 
 ## System design and architecture
 
+* [Seeding data in development DBs](https://dev.to/jaredsilver/how-do-you-populate-your-development-databases-e8e) - really good thread about different approaches (production snapshots vs. generating your own data)
 * **[[Designing data-intensive applications]]**
 * Dry runs - make it possible to preview an operation before committing to it
 * Data lake, storing the original data and then transforming it
