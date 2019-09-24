@@ -1,5 +1,6 @@
 #### Design examples and inspiration
 
+* Shuttle https://getshuttle.co/
 * Robinhood
 * FramerX https://www.framer.com/
 * https://mochi.cards/
