@@ -61,6 +61,8 @@ Personal programming principles
 * TODO: YC interview guide
   * https://www.atrium.co/blog/yc-interview-guide/
   * https://hackernoon.com/the-ultimate-guide-to-ycombinator-interview-preparation-8372628154c3
+* NFX The Brief - a tool to create startup briefs for VCs https://thecompanybrief.com/
+* NFX Signal - a tool to find and connect with VCs https://signal.nfx.com
 * Creating your pitch deck https://drive.google.com/file/d/1Q_YWPvHBKP7f5VbcrYtGSYrgsbUrfGlc/view?ts=5d363f70
 * Debugging your startup - https://www.atrium.co/blog/debugging-your-startup/
 * [Find, Vet and Close the Best Product Managers](https://www.youtube.com/watch?v=MoQk-iHJjEE&feature=youtu.be&app=desktop)
