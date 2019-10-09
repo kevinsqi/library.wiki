@@ -92,15 +92,10 @@ iTerm2:
 * Preferences > Trackpad
   * Point & Click - disable force click
   * More Gestures - disable "Swipe between pages"
-* Magnet for window snapping
+* **Magnet for window snapping**
   * Remove "Up" shortcut
   * Set "Maximize" to be "control + option + alt"
-* **OLD** ShiftIt for window snapping: https://github.com/fikovnik/ShiftIt/releases
-  * `control + option + command + left/right`
-  * rebind `control + option + command + up` to maximize (need to remove that keybinding from "up")
-  * `control + option + command + -/=` to increase/decrease size
-  * `control + option + command + n` to move window to other screen (for multiple monitors)
-  * Alternative: https://github.com/eczarny/spectacle
+  * Preferences -> Uncheck "Snap windows by dragging"
 * Key repeat rate
   * Use default keyboard preferences switcher (disable karabiner key repeat)
   * Key Repeat: fastest
