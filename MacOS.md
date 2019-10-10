@@ -85,10 +85,12 @@ iTerm2:
   * Preferences > Color Scheme > Solarized (Light)
 * Chrome
   * Enable 'Warn before quitting' under Chrome menu
-* Finder
+* **Finder**
   * Show hidden files in finder: `defaults write com.apple.finder AppleShowAllFiles YES && killall Finder`
   * Preferences > Advanced: [change finder search to search folder](http://osxdaily.com/2013/03/12/change-finder-search-to-look-in-current-folder-rather-than-everywhere-in-mac-os-x/)
   * Preferences > Advanced: Show file extensions
+  * Preferences > Advanced: Uncheck "Show warning before changing an extension"
+  * Preferences > change "New finder windows show" to be home folder
 * Preferences > Trackpad
   * Point & Click - disable force click
   * More Gestures - disable "Swipe between pages"
@@ -114,5 +116,4 @@ iTerm2:
   * USB overdrive
     * configure wheel up and wheel down
     * Make custom settings for XCode, increase scroll lines
-* Finder: go to Finder preferences, change "New finder windows show" to be home folder
 
