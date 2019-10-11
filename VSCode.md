@@ -1,4 +1,4 @@
-
+* Enable `code` CLI command: https://stackoverflow.com/a/40129135
 * Hold `option` (alt) and click to add multiple cursors
 * Indent/format a JSON file by naming it `<something>.json`, hitting `cmd + shift + p` to open commands, and selecting "Format Document"
 * Install settings + keybindings: https://github.com/kevinsqi/dotfiles/blob/master/vscode/
