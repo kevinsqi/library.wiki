@@ -175,7 +175,7 @@ Tools:
 
 OS:
 
-* **[[Mac OSX]]**
+* [[MacOS]]
 * [[Ubuntu|Ubuntu-Tips]]
 * [[Windows]]
 
