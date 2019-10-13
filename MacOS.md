@@ -75,30 +75,24 @@ iTerm2:
 
 * 1Password
   * In preferences, disable `cmd + \` shortcut, conflicts with gmail/docs
-* Copied
-  * Preferences -> Interface -> Tone = None
 * iTerm2
   * Preferences -> Profiles -> General -> Working Directory: "Reuse previous session's directory" to have new tabs open previous directory
   * Preferences -> Profiles -> Terminal -> Silence bell
 * SSH - [fix prompt for SSH password](https://github.com/jirsbek/SSH-keys-in-macOS-Sierra-keychain#solutions)
-* Sublime text
-  * Preferences > Color Scheme > Solarized (Light)
-* Chrome
-  * Enable 'Warn before quitting' under Chrome menu
 * **Finder**
   * Show hidden files in finder: `defaults write com.apple.finder AppleShowAllFiles YES && killall Finder`
   * Preferences > Advanced: [change finder search to search folder](http://osxdaily.com/2013/03/12/change-finder-search-to-look-in-current-folder-rather-than-everywhere-in-mac-os-x/)
   * Preferences > Advanced: Show file extensions
   * Preferences > Advanced: Uncheck "Show warning before changing an extension"
   * Preferences > change "New finder windows show" to be home folder
-* Preferences > Trackpad
+* **Preferences > Trackpad**
   * Point & Click - disable force click
   * More Gestures - disable "Swipe between pages"
 * **Magnet for window snapping**
   * Remove "Up" shortcut
   * Set "Maximize" to be "control + option + alt"
   * Preferences -> Uncheck "Snap windows by dragging"
-* Key repeat rate
+* **Key repeat rate**
   * Use default keyboard preferences switcher (disable karabiner key repeat)
   * Key Repeat: fastest
   * Delay until repeat: 2 notches left of "short"
@@ -110,10 +104,15 @@ iTerm2:
   * Smoothmouse - DEPRECATED - http://smoothmouse.com
     * Acceleration: "like in windows"
     * Velocity: 5th tick from the right
-* Fix mouse wheel scrolling
-  * Steermouse (purchased)
+* **Fix mouse wheel scrolling**
+  * **Steermouse (purchased)**
     * wheel up/down: 3x (lines)
   * USB overdrive
     * configure wheel up and wheel down
     * Make custom settings for XCode, increase scroll lines
-
+* Keyboard pinyin input
+  * Keyboard -> Input Sources -> Add Chinese pinyin input, and check "Use caps lock key to switch"
+* Sublime text
+  * Preferences > Color Scheme > Solarized (Light)
+* Chrome
+  * Enable 'Warn before quitting' under Chrome menu
