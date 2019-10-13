@@ -63,6 +63,10 @@ Personal programming principles
   * https://hackernoon.com/the-ultimate-guide-to-ycombinator-interview-preparation-8372628154c3
 * NFX The Brief - a tool to create startup briefs for VCs https://thecompanybrief.com/
 * NFX Signal - a tool to find and connect with VCs https://signal.nfx.com
+* [Jared Friedman Advice for Hard Tech and Biotech](https://www.youtube.com/watch?v=C1DlZWfI6rk)
+  * Prove market interest before building expensive product - this could be through getting LOIs (letters of intent) [14m10s]
+  * Build what you can to prove yourself without building the actual product - can be smaller prototypes, etc
+  * Don't try to raise 50m on your first go. Raise a bunch of seed, make progress and keep raising in increments.
 * Creating your pitch deck https://drive.google.com/file/d/1Q_YWPvHBKP7f5VbcrYtGSYrgsbUrfGlc/view?ts=5d363f70
 * Debugging your startup - https://www.atrium.co/blog/debugging-your-startup/
 * [Find, Vet and Close the Best Product Managers](https://www.youtube.com/watch?v=MoQk-iHJjEE&feature=youtu.be&app=desktop)
