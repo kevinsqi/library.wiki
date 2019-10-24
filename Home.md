@@ -61,6 +61,10 @@ Personal programming principles
 * TODO: YC interview guide
   * https://www.atrium.co/blog/yc-interview-guide/
   * https://hackernoon.com/the-ultimate-guide-to-ycombinator-interview-preparation-8372628154c3
+* WIP: [Modern Startup Financing](https://www.youtube.com/watch?v=9qWZALyGSmg)
+  * Convertible securities == the right to get stock later
+  * Investors care about valuation and dilution, and communication
+  * Old way of series A financing - preferred stock financing (priced round)
 * NFX The Brief - a tool to create startup briefs for VCs https://thecompanybrief.com/
 * NFX Signal - a tool to find and connect with VCs https://signal.nfx.com
 * [Jared Friedman Advice for Hard Tech and Biotech](https://www.youtube.com/watch?v=C1DlZWfI6rk)
