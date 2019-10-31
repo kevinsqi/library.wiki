@@ -75,9 +75,10 @@ iTerm2:
 
 * 1Password
   * In preferences, disable `cmd + \` shortcut, conflicts with gmail/docs
-* iTerm2
+* **iTerm2**
   * Preferences -> Profiles -> General -> Working Directory: "Reuse previous session's directory" to have new tabs open previous directory
   * Preferences -> Profiles -> Terminal -> Silence bell
+  * Preferences -> Profiles -> Terminal -> Unlimited Scrollback
 * SSH - [fix prompt for SSH password](https://github.com/jirsbek/SSH-keys-in-macOS-Sierra-keychain#solutions)
 * **Finder**
   * Show hidden files in finder: `defaults write com.apple.finder AppleShowAllFiles YES && killall Finder`
