@@ -1,6 +1,6 @@
 #### Design examples and inspiration
 
-* https://mdo.fm/
+* https://mdo.fm/ [screenshot](https://i.imgur.com/FRGBJa0.png)
 * Shuttle https://getshuttle.co/
 * Robinhood
 * FramerX https://www.framer.com/
