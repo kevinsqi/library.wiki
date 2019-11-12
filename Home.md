@@ -65,6 +65,7 @@ Personal programming principles
   * Convertible securities == the right to get stock later
   * Investors care about valuation and dilution, and communication
   * Old way of series A financing - preferred stock financing (priced round)
+* Analytics stacks: https://news.ycombinator.com/item?id=21513566
 * NFX The Brief - a tool to create startup briefs for VCs https://thecompanybrief.com/
 * NFX Signal - a tool to find and connect with VCs https://signal.nfx.com
 * [Jared Friedman Advice for Hard Tech and Biotech](https://www.youtube.com/watch?v=C1DlZWfI6rk)
