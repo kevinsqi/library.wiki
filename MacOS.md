@@ -82,7 +82,6 @@ iTerm2:
 * SSH - [fix prompt for SSH password](https://github.com/jirsbek/SSH-keys-in-macOS-Sierra-keychain#solutions)
 * **Finder**
   * Preferences > Advanced: [change finder search to search folder](http://osxdaily.com/2013/03/12/change-finder-search-to-look-in-current-folder-rather-than-everywhere-in-mac-os-x/)
-  * Preferences > Advanced: Show file extensions
   * Preferences > Advanced: Uncheck "Show warning before changing an extension"
   * Preferences > change "New finder windows show" to be home folder
 * **Preferences > Trackpad**
@@ -92,11 +91,7 @@ iTerm2:
   * Remove "Up" shortcut
   * Set "Maximize" to be "control + option + alt"
   * Preferences -> Uncheck "Snap windows by dragging"
-* **Key repeat rate**
-  * Use default keyboard preferences switcher (disable karabiner key repeat)
-  * Key Repeat: fastest
-  * Delay until repeat: 2 notches left of "short"
-* Keyboard remapping for external keyboards
+* (Optional) Keyboard remapping for external keyboards
   * [Karabiner-elements settings (post-macOS 10.12)](http://i.imgur.com/hw3nnKc.png)
   * [Karabiner settings (OLD pre-macOS 10.12)](http://i.imgur.com/8zvoIuv.png)
 * Remove mouse acceleration
