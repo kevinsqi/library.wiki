@@ -1,3 +1,5 @@
+**If possible, remove from this file and add to https://github.com/kevinsqi/dotfiles/blob/master/install.sh**
+
 ### Programs/utilities
 
 * Capo - use for music transcription (click and drag handle to play note)
