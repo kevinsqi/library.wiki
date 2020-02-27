@@ -71,6 +71,8 @@ iTerm2:
 
 ## Preferences
 
+**TODO: script preferences with `defaults`: https://pawelgrzybek.com/change-macos-user-preferences-via-command-line/ and https://github.com/pawelgrzybek/dotfiles/blob/master/setup-macos.sh**
+
 * 1Password
   * In preferences, disable `cmd + \` shortcut, conflicts with gmail/docs
 * **iTerm2**
@@ -79,7 +81,6 @@ iTerm2:
   * Preferences -> Profiles -> Terminal -> Unlimited Scrollback
 * SSH - [fix prompt for SSH password](https://github.com/jirsbek/SSH-keys-in-macOS-Sierra-keychain#solutions)
 * **Finder**
-  * Show hidden files in finder: `defaults write com.apple.finder AppleShowAllFiles YES && killall Finder`
   * Preferences > Advanced: [change finder search to search folder](http://osxdaily.com/2013/03/12/change-finder-search-to-look-in-current-folder-rather-than-everywhere-in-mac-os-x/)
   * Preferences > Advanced: Show file extensions
   * Preferences > Advanced: Uncheck "Show warning before changing an extension"
