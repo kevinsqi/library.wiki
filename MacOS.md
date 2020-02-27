@@ -109,5 +109,3 @@ iTerm2:
   * Keyboard -> Input Sources -> Add Chinese pinyin input, and check "Use caps lock key to switch"
 * Sublime text
   * Preferences > Color Scheme > Solarized (Light)
-* Chrome
-  * Enable 'Warn before quitting' under Chrome menu
