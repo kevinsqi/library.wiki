@@ -19,6 +19,10 @@
 * Use Photos app to crop with specific aspect ratios and resize images
 * Color picker for xcode: http://download.panic.com/picker/
 
+### Tips
+
+* Resize dmg disk image - `hdiutil resize -size 2g ~/image.dmg`
+
 ### Keyboard shortcuts
 
 * Use `cmd + ctrl + shift + 4` (instead of usual `cmd + shift + 4`) to screenshot and copy to clipboard, and then you can `cmd + v` to paste directly into github/slack
