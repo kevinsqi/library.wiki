@@ -77,6 +77,8 @@ iTerm2:
 
 **TODO: script preferences with `defaults`: https://pawelgrzybek.com/change-macos-user-preferences-via-command-line/ and https://github.com/pawelgrzybek/dotfiles/blob/master/setup-macos.sh**
 
+* Screenshot.app
+  * Options -> Disable "Show Floating Thumbnail"
 * 1Password
   * In preferences, disable `cmd + \` shortcut, conflicts with gmail/docs
 * **iTerm2**
