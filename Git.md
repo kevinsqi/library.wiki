@@ -1,5 +1,9 @@
 ## Git
 
+* Forcefully replacing a remote branch (A) with another branch (B)
+  * Backup and delete local version of A
+  * Rename branch B to match branch A's name with `git branch -m <A>`
+  * Force push the renamed branch with `git push -f origin <A>`
 * **Checking out a forked repo's branch**:
   * `git fetch git@github.com:theirusername/reponame.git theirbranch:ournameforbranch`
   * Pushing modifications back: `git push git@github.com:theirusername/reponame.git ournameforbranch:theirbranch`
